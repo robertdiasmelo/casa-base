@@ -18,7 +18,7 @@ Valores de referência em BRL, dez/2026, região Sudeste. Ajuste pela sua regiã
 | Contingência 10% | R$ 29.204,70 | |
 | **Total geral** | **R$ 321.251,70** | |
 
-- Custo por m² da casa: **R$ 3.414,67/m²**
+- Custo por m² da casa: **R$ 3.566,29/m²**
 - Custo por m² coberto: **R$ 1.897,31/m²**
 
 > Orçamento de referência. Não inclui terreno, projeto, taxas legais, móveis, eletrodomésticos, ar-condicionado (equipamentos) e imprevistos além da contingência.

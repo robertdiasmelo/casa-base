@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="220mm" height="150mm" viewBox="0 0 220 150" preserveAspectRatio="xMidYMid meet">
+<style>text{white-space:pre} .dim{font-family:'IBM Plex Mono', 'Courier New', monospace}</style>
+
+<rect x="0" y="0" width="220" height="150" fill="#f6f1e7"/>
+<rect x="7.000" y="7.000" width="206.000" height="136.000" rx="0" fill="none" stroke="#211f1c" stroke-width="0.4"/>
+<line x1="7.000" y1="25.000" x2="213.000" y2="25.000" stroke="#211f1c" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="12.000" y="14.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="4.0" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">13</text>
+<text x="24.000" y="14.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.99" fill="#211f1c" text-anchor="start" font-weight="700" letter-spacing="0.2" dominant-baseline="middle">INFRA DE AR-CONDICIONADO</text>
+<text x="12.000" y="21.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.02" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Sleeve, linha, dreno e energia</text>
+<text x="208.000" y="14.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.69" fill="#6d6357" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">ESQUEMÁTICO</text>
+<text x="12.000" y="139.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.69" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">CASA BASE  •  MANUAL DE OBRA  •  MEDIDAS EM METROS</text>
+<rect x="25.000" y="40.000" width="10.000" height="70.000" rx="0" fill="#d8cbb6" stroke="#211f1c" stroke-width="0.3"/>
+<rect x="25.000" y="58.000" width="10.000" height="8.000" rx="0" fill="#f6f1e7" stroke="#b4552d" stroke-width="0.4"/>
+<text x="38.000" y="60.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.3" fill="#b4552d" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">sleeve 70 mm
+com caimento</text>
+<line x1="35.000" y1="62.000" x2="85.000" y2="62.000" stroke="#b4552d" stroke-width="0.7" stroke-linecap="butt" stroke-dasharray="1 1"/>
+<line x1="85.000" y1="62.000" x2="85.000" y2="85.000" stroke="#b4552d" stroke-width="0.7" stroke-linecap="butt" stroke-dasharray="1 1"/>
+<line x1="35.000" y1="70.000" x2="80.000" y2="70.000" stroke="#7b5ea7" stroke-width="0.5" stroke-linecap="butt" stroke-dasharray="0.8 0.8"/>
+<line x1="35.000" y1="52.000" x2="70.000" y2="52.000" stroke="#6d8992" stroke-width="0.4" stroke-linecap="butt" stroke-dasharray="0.8 0.8"/>
+<rect x="70.000" y="48.000" width="7.000" height="7.000" rx="0" fill="#f6f1e7" stroke="#6d8992" stroke-width="0.3"/>
+<rect x="120.000" y="78.000" width="55.000" height="30.000" rx="0" fill="none" stroke="#b4552d" stroke-width="0.45" stroke-dasharray="1 1"/>
+<text x="147.000" y="90.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.43" fill="#b4552d" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">CONDENSADORA</text>
+<text x="147.000" y="95.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.3" fill="#6d6357" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">30 cm de folga</text>
+<rect x="80.000" y="42.000" width="40.000" height="10.000" rx="0" fill="none" stroke="#b4552d" stroke-width="0.4"/>
+<text x="100.000" y="39.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.3" fill="#b4552d" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">evaporadora</text>
+<text x="12.000" y="132.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.89" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Tudo antes do forro: sleeve, linha 1/4 + 3/8, dreno 25 mm com 1%, eletroduto e circuito 220 V dedicado.</text>
+</svg>

@@ -20,7 +20,7 @@ A Casa Base concentra as áreas molhadas (cozinha, lavanderia e banheiro) para r
 ### Pontos
 
 - cozinha: pia, filtro/bebedouro, máquina de lavar louça (futuro);
-- banheiro: vaso, lavatório, box, chuveiro;
+- banheiro: vaso, bancada dupla com duas cubas, box, chuveiro e banheira;
 - lavanderia: tanque, máquina de lavar, freezer (não precisa água), torneira;
 - externa: jardim, limpeza, carro;
 - cisterna: bomba e irrigação.
@@ -30,7 +30,8 @@ A Casa Base concentra as áreas molhadas (cozinha, lavanderia e banheiro) para r
 | Ponto | Altura |
 |---|---:|
 | Torneira de pia | 0,55–0,60 m acima do piso |
-| Torneira de lavatório | 0,60–0,70 m |
+| Torneira de lavatório | 0,60–0,70 m (bancada a 0,85 m) |
+| Misturador da banheira | 0,70–0,80 m |
 | Chuveiro | 2,00–2,20 m |
 | Caixa de descarga | 1,00–1,20 m |
 | Torneira de tanque | 0,90–1,00 m |
@@ -38,7 +39,7 @@ A Casa Base concentra as áreas molhadas (cozinha, lavanderia e banheiro) para r
 
 ## Água quente
 
-- **Solar térmico:** coletores no telhado, boiler de 200 L, backup elétrico ou gás.
+- **Solar térmico:** coletores no telhado, boiler de **300 L** (a banheira consome mais), backup elétrico ou gás.
 - **Distribuição:** PPR/PEX com isolamento; tubos de água quente não podem ficar em contato com o solo.
 - **Recirculação:** opcional; reduz o desperdício de água fria no chuveiro.
 - **Proteção:** válvula de alívio, vaso de expansão, sensor de temperatura.
@@ -51,7 +52,7 @@ Se o orçamento apertar, deixe a **infraestrutura** pronta (tubulação, eletrod
 ### Sistema
 
 - **Vaso sanitário:** tubo de 100 mm, caimento 2%.
-- **Lavatório/box/tanque/máquina:** 40/50 mm, caimento 2%.
+- **Lavatório/box/tanque/máquina/banheira:** 40/50 mm, caimento 2%.
 - **Pia de cozinha:** 50 mm + caixa de gordura.
 - **Caixa de sabão:** lavanderia.
 - **Caixa de inspeção:** a cada mudança de direção, a cada 15 m e antes da saída.

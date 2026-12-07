@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="220mm" height="150mm" viewBox="0 0 220 150" preserveAspectRatio="xMidYMid meet">
+<style>text{white-space:pre} .dim{font-family:'IBM Plex Mono', 'Courier New', monospace}</style>
+
+<rect x="0" y="0" width="220" height="150" fill="#f6f1e7"/>
+<rect x="7.000" y="7.000" width="206.000" height="136.000" rx="0" fill="none" stroke="#211f1c" stroke-width="0.4"/>
+<line x1="7.000" y1="25.000" x2="213.000" y2="25.000" stroke="#211f1c" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="12.000" y="14.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="4.0" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">23</text>
+<text x="24.000" y="14.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.99" fill="#211f1c" text-anchor="start" font-weight="700" letter-spacing="0.2" dominant-baseline="middle">FERRAMENTAS ESSENCIAIS</text>
+<text x="12.000" y="21.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.02" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Comprar, alugar ou compartilhar</text>
+<text x="208.000" y="14.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.69" fill="#6d6357" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">ESQUEMÁTICO</text>
+<text x="12.000" y="139.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.69" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">CASA BASE  •  MANUAL DE OBRA  •  MEDIDAS EM METROS</text>
+<rect x="24.000" y="45.000" width="26.000" height="22.000" rx="0" fill="none" stroke="#8f8476" stroke-width="0.35"/>
+<text x="37.000" y="55.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="2.6" fill="#b4552d" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">T</text>
+<text x="37.000" y="62.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.3" fill="#6d6357" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">trena</text>
+<rect x="60.000" y="45.000" width="26.000" height="22.000" rx="0" fill="none" stroke="#8f8476" stroke-width="0.35"/>
+<text x="73.000" y="55.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="2.6" fill="#b4552d" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">N</text>
+<text x="73.000" y="62.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.3" fill="#6d6357" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">nível</text>
+<rect x="96.000" y="45.000" width="26.000" height="22.000" rx="0" fill="none" stroke="#8f8476" stroke-width="0.35"/>
+<text x="109.000" y="55.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="2.6" fill="#b4552d" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">P</text>
+<text x="109.000" y="62.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.3" fill="#6d6357" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">prumo</text>
+<rect x="132.000" y="45.000" width="26.000" height="22.000" rx="0" fill="none" stroke="#8f8476" stroke-width="0.35"/>
+<text x="145.000" y="55.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="2.6" fill="#b4552d" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">E</text>
+<text x="145.000" y="62.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.3" fill="#6d6357" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">esquadro</text>
+<rect x="168.000" y="45.000" width="26.000" height="22.000" rx="0" fill="none" stroke="#8f8476" stroke-width="0.35"/>
+<text x="181.000" y="55.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="2.6" fill="#b4552d" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">C</text>
+<text x="181.000" y="62.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.3" fill="#6d6357" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">colher</text>
+<rect x="24.000" y="85.000" width="26.000" height="22.000" rx="0" fill="none" stroke="#8f8476" stroke-width="0.35"/>
+<text x="37.000" y="95.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="2.6" fill="#b4552d" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">D</text>
+<text x="37.000" y="102.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.3" fill="#6d6357" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">desempenadeira</text>
+<rect x="60.000" y="85.000" width="26.000" height="22.000" rx="0" fill="none" stroke="#8f8476" stroke-width="0.35"/>
+<text x="73.000" y="95.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="2.6" fill="#b4552d" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">B</text>
+<text x="73.000" y="102.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.3" fill="#6d6357" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">betoneira</text>
+<rect x="96.000" y="85.000" width="26.000" height="22.000" rx="0" fill="none" stroke="#8f8476" stroke-width="0.35"/>
+<text x="109.000" y="95.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="2.6" fill="#b4552d" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">S</text>
+<text x="109.000" y="102.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.3" fill="#6d6357" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">serra</text>
+<rect x="132.000" y="85.000" width="26.000" height="22.000" rx="0" fill="none" stroke="#8f8476" stroke-width="0.35"/>
+<text x="145.000" y="95.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="2.6" fill="#b4552d" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">F</text>
+<text x="145.000" y="102.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.3" fill="#6d6357" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">furadeira</text>
+<rect x="168.000" y="85.000" width="26.000" height="22.000" rx="0" fill="none" stroke="#8f8476" stroke-width="0.35"/>
+<text x="181.000" y="95.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="2.6" fill="#b4552d" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">EPI</text>
+<text x="181.000" y="102.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.3" fill="#6d6357" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">EPI</text>
+<text x="12.000" y="132.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.89" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Alugue betoneira, compactador, andaime, policorte e polidora. Compre trena, nível, prumo, colher e EPI. Ferramenta limpa dura mais.</text>
+</svg>

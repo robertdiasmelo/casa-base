@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="220mm" height="150mm" viewBox="0 0 220 150" preserveAspectRatio="xMidYMid meet">
+<style>text{white-space:pre} .dim{font-family:'IBM Plex Mono', 'Courier New', monospace}</style>
+
+<rect x="0" y="0" width="220" height="150" fill="#f6f1e7"/>
+<rect x="7.000" y="7.000" width="206.000" height="136.000" rx="0" fill="none" stroke="#211f1c" stroke-width="0.4"/>
+<line x1="7.000" y1="25.000" x2="213.000" y2="25.000" stroke="#211f1c" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="12.000" y="14.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="4.0" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">01</text>
+<text x="24.000" y="14.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.99" fill="#211f1c" text-anchor="start" font-weight="700" letter-spacing="0.2" dominant-baseline="middle">REPLANTEIO E ESQUADRO 3-4-5</text>
+<text x="12.000" y="21.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.02" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Marcar a casa no lote antes de escavar</text>
+<text x="208.000" y="14.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.69" fill="#6d6357" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">ESQUEMÁTICO</text>
+<text x="12.000" y="139.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.69" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">CASA BASE  •  MANUAL DE OBRA  •  MEDIDAS EM METROS</text>
+<rect x="25.000" y="35.000" width="110.000" height="88.000" rx="0" fill="#f3eadb" stroke="#211f1c" stroke-width="0.4"/>
+<rect x="38.000" y="47.000" width="82.000" height="64.000" rx="0" fill="#e7dfd0" stroke="#b4552d" stroke-width="0.45" stroke-dasharray="2 1"/>
+<polygon points="38.000,101.000 68.000,101.000 68.000,69.000" fill="none" stroke="#b4552d" stroke-width="0.7"/>
+<text x="52.000" y="98.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.43" fill="#b4552d" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">3 m</text>
+<text x="70.000" y="86.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.43" fill="#b4552d" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle" transform="rotate(-90 70 86)">4 m</text>
+<text x="53.000" y="83.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.43" fill="#b4552d" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" transform="rotate(-33 53 83)">5 m</text>
+<circle cx="38.000" cy="101.000" r="1.200" fill="#211f1c" stroke="none" stroke-width="0.3"/>
+<text x="39.500" y="99.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.37" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">P</text>
+<circle cx="68.000" cy="101.000" r="1.200" fill="#211f1c" stroke="none" stroke-width="0.3"/>
+<text x="69.500" y="99.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.37" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">P</text>
+<circle cx="68.000" cy="69.000" r="1.200" fill="#211f1c" stroke="none" stroke-width="0.3"/>
+<text x="69.500" y="67.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.37" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">P</text>
+<circle cx="120.000" cy="101.000" r="1.200" fill="#211f1c" stroke="none" stroke-width="0.3"/>
+<text x="121.500" y="99.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.37" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">P</text>
+<circle cx="120.000" cy="47.000" r="1.200" fill="#211f1c" stroke="none" stroke-width="0.3"/>
+<text x="121.500" y="45.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.37" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">P</text>
+<circle cx="38.000" cy="47.000" r="1.200" fill="#211f1c" stroke="none" stroke-width="0.3"/>
+<text x="39.500" y="45.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.37" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">P</text>
+<line x1="38.000" y1="101.000" x2="120.000" y2="101.000" stroke="#211f1c" stroke-width="0.35" stroke-linecap="butt" stroke-dasharray="2 1"/>
+<line x1="120.000" y1="101.000" x2="120.000" y2="47.000" stroke="#211f1c" stroke-width="0.35" stroke-linecap="butt" stroke-dasharray="2 1"/>
+<text x="78.000" y="38.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.08" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">LOTE 12 × 24 m</text>
+<text x="79.000" y="42.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.62" fill="#6d6357" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">recuos e casa locados com linha de nylon</text>
+<text x="130.000" y="70.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.76" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">gabarito
+de madeira</text>
+<line x1="126.000" y1="70.000" x2="120.000" y2="92.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="130.000" y="95.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.62" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">conferir as
+diagonais</text>
+<line x1="126.000" y1="95.000" x2="120.000" y2="101.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="12.000" y="132.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.89" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">3-4-5: o esquadro nasce do triângulo. Meça 3 m em uma linha, 4 m na outra e ajuste até a diagonal dar 5 m.</text>
+</svg>

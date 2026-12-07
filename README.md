@@ -16,23 +16,27 @@ Este repositório reúne um **anteprojeto completo**, um **manual de construçã
 
 | Pasta | Conteúdo |
 |---|---|
-| `projeto/` | 8 pranchas em SVG, memorial descritivo, quadro de áreas, esquadrias, AC e lista de materiais. |
-| `manual/` | Manual em 16 capítulos, do terreno à manutenção. |
+| `projeto/` | 8 pranchas em SVG, 24 diagramas didáticos, memorial descritivo, quadro de áreas, esquadrias, AC e lista de materiais. |
+| `manual/` | Manual de projeto em 16 capítulos, do terreno à manutenção. |
+| `manual-obra/` | Manual de Obra em 14 capítulos: o passo a passo da execução para pedreiro iniciante. |
 | `orcamento/` | Orçamento detalhado em CSV, resumo por etapa e cenários. |
 | `site/` | Aplicativo-guia (HTML/CSS/JS) com planta interativa, roteiro, calculadora de orçamento, materiais, decisões e checklists. |
 | `tools/` | Scripts que geram as pranchas, o orçamento e o site. |
 
 ## A casa em números
 
-- **Área construída:** 94,08 m²
-- **3 quartos** (10,9 m² / 10,9 m² / 10,2 m²)
-- **1 banheiro** (6,2 m²) + lavanderia (8,7 m²)
-- **Sala + hall:** 17,5 m²
+- **Área construída:** 90,08 m²
+- **3 quartos** (9,20 m² / 9,46 m² / 9,10 m²)
+- **1 banheiro** (9,10 m²) com banheira, box 1,20 × 1,20 m, vaso e bancada dupla
+- **Lavanderia:** 8,7 m²
+- **Sala + hall:** 15,4 m²
 - **Cozinha:** 10,6 m²
+- **Pátio de entrada:** 4,00 m² (2,00 × 2,00 m), recuado na fachada, com clarabóia
 - **Varanda perimetral:** 60,24 m² (2,20 m na frente, 1,20 m nas laterais, 1,50 m no fundo)
 - **Carport:** 15,00 m² (3,00 × 5,00 m)
 - **Pé direito:** 3,20 m
-- **Cobertura:** duas águas, estrutura de aço, telha metálica termoacústica
+- **Cobertura:** duas águas, estrutura de aço, telha metálica termoacústica, beiral de 2,20 m na frente
+- **Fachada:** pátio recuado, empena de madeira, bloco aparente, vidro laminado e aço
 - **Fundação:** radier de concreto armado com acabamento polido
 - **Alvenaria:** estrutural em bloco de concreto 14×19×39
 - **Climatização:** infraestrutura completa para ar-condicionado em sala e 3 quartos
@@ -43,7 +47,7 @@ Este repositório reúne um **anteprojeto completo**, um **manual de construçã
 **R$ 292.047,00 diretos + 10% de contingência = R$ 321.251,70**  
 (Base dez/2026, Sudeste; não inclui terreno, projeto, taxas legais, móveis, eletrodomésticos e equipamentos de AC.)
 
-- Custo por m² da casa: **R$ 3.414,67/m²**
+- Custo por m² da casa: **R$ 3.566,29/m²**
 - Custo por m² coberto: **R$ 1.897,31/m²**
 - Cenários: econômico com mutirão (R$ 250–290 mil), conforto (R$ 330–390 mil), premium (R$ 450–550 mil).
 
@@ -53,7 +57,8 @@ Este repositório reúne um **anteprojeto completo**, um **manual de construçã
 2. Abra o site: `site/index.html` (ou rode um servidor local, veja abaixo).
 3. Veja a planta baixa em `projeto/planta-baixa.svg` e o PDF em `site/assets/pranchas-casa-base.pdf`.
 4. Leia o orçamento e o cronograma antes de comprar qualquer material.
-5. Contrate um arquiteto/engenheiro para o **projeto executivo** e o **projeto estrutural** com ART/RRT. Este material é um **anteprojeto** para estudo e contratação — não substitui o projeto legal.
+5. Leia o **Manual de Obra** antes de executar cada etapa: replanteio, radier, alvenaria, cobertura, instalações, impermeabilização e acabamentos.
+6. Contrate um arquiteto/engenheiro para o **projeto executivo** e o **projeto estrutural** com ART/RRT. Este material é um **anteprojeto** para estudo e contratação — não substitui o projeto legal.
 
 ### Rodar o site localmente
 
@@ -68,9 +73,11 @@ python3 -m http.server 8765
 ```bash
 python3 tools/gerar_projeto.py      # planta baixa
 python3 tools/pranchas.py           # cobertura, implantação, cortes, fachadas, elétrica, hidráulica, detalhes
+python3 tools/gerar_3d.py           # perspectiva 3D vetorial da fachada
+python3 tools/gerar_diagramas.py    # 24 diagramas didáticos do Manual de Obra
 python3 tools/gerar_hero.py         # ilustração da fachada para o site
 python3 tools/gerar_orcamento.py    # orçamento CSV, resumo e JSON
-python3 tools/build_site.py         # capítulos HTML, cópias, PDFs e índice
+python3 tools/build_site.py         # capítulos HTML, Manual de Obra, PDFs e índices
 ```
 
 ### Publicação

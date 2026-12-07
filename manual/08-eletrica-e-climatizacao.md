@@ -82,7 +82,7 @@ Uma entrada monofásica de 63 A / 220 V atende com folga; confirme com o eletric
 | Campainha | 1,30 m |
 | Tomada externa | 1,10 m com tampa |
 
-**Dica:** deixe tomadas nos quatro cantos da sala, dos quartos e da cozinha. A casa de 94 m² parece maior quando não falta tomada. Evite extensões e “benjamins”.
+**Dica:** deixe tomadas nos quatro cantos da sala, dos quartos e da cozinha. A casa de 90 m² parece maior quando não falta tomada. Evite extensões e “benjamins”.
 
 ## Pontos por ambiente
 
@@ -121,8 +121,8 @@ Uma entrada monofásica de 63 A / 220 V atende com folga; confirme com o eletric
 
 ### Banheiro
 
-- tomada com DR (1,10 m, longe do box);
-- iluminação sobre o espelho;
+- tomada com DR (1,10 m, longe do box e da banheira);
+- iluminação sobre a bancada dupla e ponto de espelho;
 - exaustor;
 - ponto para chuveiro elétrico (backup) com DR;
 - ponto para secador/barbeador;

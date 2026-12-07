@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="220mm" height="150mm" viewBox="0 0 220 150" preserveAspectRatio="xMidYMid meet">
+<style>text{white-space:pre} .dim{font-family:'IBM Plex Mono', 'Courier New', monospace}</style>
+
+<rect x="0" y="0" width="220" height="150" fill="#f6f1e7"/>
+<rect x="7.000" y="7.000" width="206.000" height="136.000" rx="0" fill="none" stroke="#211f1c" stroke-width="0.4"/>
+<line x1="7.000" y1="25.000" x2="213.000" y2="25.000" stroke="#211f1c" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="12.000" y="14.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="4.0" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">17</text>
+<text x="24.000" y="14.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.99" fill="#211f1c" text-anchor="start" font-weight="700" letter-spacing="0.2" dominant-baseline="middle">INSTALAÇÃO DE ESQUADRIA</text>
+<text x="12.000" y="21.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.02" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Prumo, flashing e vedação</text>
+<text x="208.000" y="14.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.69" fill="#6d6357" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">ESQUEMÁTICO</text>
+<text x="12.000" y="139.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.69" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">CASA BASE  •  MANUAL DE OBRA  •  MEDIDAS EM METROS</text>
+<rect x="30.000" y="40.000" width="15.000" height="75.000" rx="0" fill="#d8cbb6" stroke="#211f1c" stroke-width="0.3"/>
+<rect x="150.000" y="40.000" width="15.000" height="75.000" rx="0" fill="#d8cbb6" stroke="#211f1c" stroke-width="0.3"/>
+<rect x="45.000" y="55.000" width="105.000" height="45.000" rx="0" fill="#c7d7d8" stroke="#211f1c" stroke-width="0.35"/>
+<line x1="97.000" y1="55.000" x2="97.000" y2="100.000" stroke="#211f1c" stroke-width="0.3" stroke-linecap="butt"/>
+<polygon points="45.000,100.000 150.000,100.000 150.000,104.000 45.000,104.000" fill="#b9ada0" stroke="#211f1c" stroke-width="0.25"/>
+<line x1="45.000" y1="55.000" x2="45.000" y2="100.000" stroke="#b4552d" stroke-width="0.6" stroke-linecap="butt"/>
+<text x="52.000" y="52.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.3" fill="#b4552d" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">silicone / fita</text>
+<polygon points="55.000,102.000 59.000,102.000 59.000,106.000 55.000,106.000" fill="#a9744f" stroke="#211f1c" stroke-width="0.2"/>
+<polygon points="140.000,102.000 144.000,102.000 144.000,106.000 140.000,106.000" fill="#a9744f" stroke="#211f1c" stroke-width="0.2"/>
+<text x="12.000" y="132.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.89" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Esquadria boa mal instalada vaza. Confira prumo, nível, cunhas, flashing, silicone e drenagem do batente.</text>
+</svg>

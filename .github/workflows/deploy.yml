@@ -5,6 +5,11 @@ on:
     branches: [main]
     paths:
       - 'site/**'
+      - 'manual/**'
+      - 'manual-obra/**'
+      - 'projeto/**'
+      - 'orcamento/**'
+      - 'tools/**'
       - '.github/workflows/deploy.yml'
   workflow_dispatch:
 
@@ -21,6 +26,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Montar site
+        run: python3 tools/build_site.py
 
       - name: Verificar credenciais Cloudflare
         id: check

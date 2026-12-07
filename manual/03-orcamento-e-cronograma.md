@@ -8,7 +8,7 @@ O orçamento da Casa Base foi montado de baixo para cima: quantidade × preço u
 
 ## O orçamento de referência
 
-Com base no anteprojeto de 94,08 m², varanda de 60,24 m² e carport de 15 m², em valores de **dezembro/2026, região Sudeste**:
+Com base no anteprojeto de 90,08 m², varanda de 60,24 m² e carport de 15 m², em valores de **dezembro/2026, região Sudeste**:
 
 | Etapa | Valor | % |
 |---|---:|---:|
@@ -26,7 +26,7 @@ Com base no anteprojeto de 94,08 m², varanda de 60,24 m² e carport de 15 m², 
 | Contingência 10% | R$ 29.204,70 | |
 | **Total geral** | **R$ 321.251,70** | |
 
-- **Custo por m² da casa:** R$ 3.414,67/m²
+- **Custo por m² da casa:** R$ 3.566,29/m²
 - **Custo por m² coberto:** R$ 1.897,31/m²
 - **Não inclui:** terreno, projeto, taxas legais, móveis, eletrodomésticos, equipamentos de ar-condicionado, decoração e imprevistos acima da contingência.
 
@@ -113,7 +113,7 @@ Para quem vai construir com amigos, o modelo **mão de obra + material por etapa
 
 ## O cronograma
 
-Uma casa de 94 m², com equipe pequena e material disponível, leva cerca de **8 a 12 meses**. Em regime de fins de semana, **12 a 18 meses**. O cronograma abaixo é uma referência:
+Uma casa de 90 m², com equipe pequena e material disponível, leva cerca de **8 a 12 meses**. Em regime de fins de semana, **12 a 18 meses**. O cronograma abaixo é uma referência:
 
 | Fase | Duração | O que acontece | % do custo |
 |---|---|---:|---:|

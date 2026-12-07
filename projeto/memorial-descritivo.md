@@ -3,8 +3,8 @@
 **Projeto:** Casa Base — residência unifamiliar térrea  
 **Local:** terreno plano de referência 12,00 × 24,00 m (288,00 m²)  
 **Frente:** sul (projeto pode ser espelhado)  
-**Área construída:** 94,08 m²  
-**Área coberta total:** 169,32 m² (casa + varanda + carport)  
+**Área construída:** 90,08 m²  
+**Área coberta total:** 169,32 m² (casa + varanda + pátio + carport)  
 **Pé direito:** 3,20 m  
 **Fase:** anteprojeto para estudo, orçamento e contratação de projeto executivo  
 **Data-base:** dezembro/2026
@@ -17,6 +17,8 @@
 
 A casa parte de uma planta simples — sala, cozinha, banheiro, três quartos, lavanderia e carport — e resolve o essencial com uma **varanda perimetral** que protege as paredes, sombreia as janelas e amplia a área de convivência. O telhado aparente em duas águas, com beirais generosos, dá “cara de casa” e permite ventilação do forro.
 
+Na fachada, um **pátio de entrada recuado de 2,00 × 2,00 m** quebra a caixa retangular: cria sombra, privacidade e um espaço utilizável antes da porta, com clarabóia, árvore de pequeno porte e banco. A empena de madeira e o ripado vertical dão escala e aconchego ao volume.
+
 A materialidade combina **bloco de concreto aparente pintado**, **madeira tratada**, **vidro laminado**, **aço preto fosco** e **paisagismo nativo**. A geometria é reta, sem excesso de curvas ou ornamentos; o conforto vem do desenho, não do acabamento caro.
 
 ## 2. Implantação
@@ -26,6 +28,7 @@ A materialidade combina **bloco de concreto aparente pintado**, **madeira tratad
 - Casa: 8,40 × 11,20 m.
 - Varanda: 2,20 m na frente, 1,20 m nas laterais e 1,50 m no fundo.
 - Carport: 3,00 × 5,00 m, na frente direita, com telheiro independente.
+- Pátio de entrada: 2,00 × 2,00 m, recuado no centro da fachada, coberto por clarabóia.
 - Acessos: portão social de 1,00 m e portão veicular de 3,00 m.
 - Área técnica de AC no fundo direito; cisterna no fundo esquerdo; fossa/filtro/sumidouro no fundo direito.
 - Jardim de chuva na frente esquerda; jardim permeável no entorno.
@@ -36,19 +39,21 @@ A materialidade combina **bloco de concreto aparente pintado**, **madeira tratad
 
 | Ambiente | Área | Dimensões |
 |---|---:|---|
-| Sala + hall | 17,51 m² | 3,30 × 4,80 m + hall 0,90 × 1,86 m |
+| Sala + hall | 15,39 m² | 3,30 × 4,80 m |
 | Cozinha | 10,56 m² | 3,30 × 3,20 m |
 | Lavanderia | 8,71 m² | 3,30 × 2,64 m |
-| Circulação | 8,15 m² | 0,90 × 9,06 m |
-| Quarto 1 | 10,92 m² | 3,64 × 3,00 m |
-| Quarto 2 | 10,92 m² | 3,64 × 3,00 m |
-| Banheiro | 6,19 m² | 3,64 × 1,70 m |
-| Quarto 3 | 10,19 m² | 3,64 × 2,80 m |
-| Área útil | 83,15 m² | |
-| Paredes | 10,93 m² | |
-| Área construída | 94,08 m² | 8,40 × 11,20 m |
+| Circulação | 8,33 m² | 0,90 × 9,06 m |
+| Quarto 1 | 9,20 m² | 3,64 × 2,90 m (com recorte do pátio) |
+| Quarto 2 | 9,46 m² | 3,64 × 2,60 m |
+| Banheiro | 9,10 m² | 3,64 × 2,50 m |
+| Quarto 3 | 9,10 m² | 3,64 × 2,50 m |
+| Área útil | 79,85 m² | |
+| Paredes | 10,23 m² | |
+| Área construída | 90,08 m² | 8,40 × 11,20 m |
 | Varanda | 60,24 m² | 2,20 / 1,20 / 1,50 m |
 | Carport | 15,00 m² | 3,00 × 5,00 m |
+| Pátio de entrada | 4,00 m² | 2,00 × 2,00 m (recorte coberto) |
+| **Área coberta total** | **169,32 m²** | Casa + varanda + pátio + carport |
 
 ## 4. Sistema construtivo
 
@@ -84,14 +89,14 @@ A materialidade combina **bloco de concreto aparente pintado**, **madeira tratad
 ## 5. Esquadrias
 
 - Alumínio preto fosco, vidro laminado 6+6 mm.
-- Janelas conforme quadro de esquadrias: 10 unidades, 16,4 m².
+- Janelas conforme quadro de esquadrias: 10 unidades, 16,0 m².
 - Portas internas semi-ocas de 0,80/0,90 × 2,10 m; entrada em madeira maciça; serviço em alumínio.
 - Vão de 1,60 m entre sala e cozinha, com porta de correr opcional.
 - Peitoris com caimento, rufos e flashing; instalação com espuma, silicone e prumo.
 
 ## 6. Impermeabilização
 
-- Banheiro: piso e paredes do box até 1,80 m; demais paredes até 30 cm; caimento 1% para o ralo; teste de 72 h.
+- Banheiro: piso e paredes do box até 1,80 m; demais paredes até 30 cm; piso sob a banheira e 30 cm da borda; 30 cm atrás da bancada dupla; caimento 1% para o ralo; teste de 72 h.
 - Cozinha e lavanderia: piso e 30 cm das paredes; teste.
 - Cobertura: rufos, calhas, encontros, clarabóia e parafusos.
 - Varanda e carport: piso com caimento e junta de dilatação.
@@ -112,7 +117,7 @@ A materialidade combina **bloco de concreto aparente pintado**, **madeira tratad
 ## 8. Hidráulica, sanitário, pluvial e gás
 
 - Água fria: PVC soldável/PEX, caixa d'água de 1.000 L sobre a lavanderia, registros por setor.
-- Água quente: solar térmico com boiler 200 L e backup elétrico; PPR/PEX isolado.
+- Água quente: solar térmico com boiler **300 L** (banheira e bancada dupla) e backup elétrico; PPR/PEX isolado.
 - Esgoto: PVC 40/50/100 mm, caimento 2%, ventilação, caixa de gordura (cozinha), caixa de sabão (lavanderia) e caixas de inspeção.
 - Fossa séptica + filtro anaeróbio + sumidouro (se não houver rede), longe de poço/cisterna.
 - Pluvial: calhas, condutores, cisterna 5.000 L com filtro, descarte das primeiras chuvas, extravasor e bomba.
@@ -126,7 +131,7 @@ A materialidade combina **bloco de concreto aparente pintado**, **madeira tratad
 - Paredes: bloco aparente pintado; massa fina onde necessário; pintura acrílica premium; hidrofugante externo.
 - Forro: drywall com isolamento; madeira na varanda.
 - Cozinha: bancada em porcelanato/granito, armários modulados, pia sob a janela, fogão com exaustor.
-- Banheiro: box de vidro laminado, porcelanato antiderrapante, ralo sifonado, bancada e espelho.
+- Banheiro: box de vidro laminado 1,20 × 1,20 m, banheira 1,75 × 0,80 m, porcelanato antiderrapante, ralo sifonado, bancada dupla com duas cubas e espelho iluminado.
 - Iluminação: LED, 3000–4000 K, luz geral + tarefa; dimmer na sala/quartos; luz externa com sensor.
 - Cores: off-white, madeira, preto fosco, terracota e verde.
 
@@ -152,7 +157,7 @@ A materialidade combina **bloco de concreto aparente pintado**, **madeira tratad
 ## 12. Orçamento e cronograma
 
 - Orçamento de referência: R$ 292.047,00 diretos + 10% de contingência = **R$ 321.251,70** (dez/2026, Sudeste).
-- Custo por m² da casa: R$ 3.414,67/m².
+- Custo por m² da casa: R$ 3.566,29/m².
 - Custo por m² coberto: R$ 1.897,31/m².
 - Não inclui terreno, projeto, taxas legais, móveis, eletrodomésticos e equipamentos de ar-condicionado.
 - Prazo de obra: 8–12 meses com equipe; 12–18 meses em fins de semana.

@@ -1,6 +1,6 @@
 {
   "base": "dez/2026 — Sudeste",
-  "areaCasa": 94.08,
+  "areaCasa": 90.08,
   "areaCoberta": 169.32,
   "itens": [
     {
@@ -563,6 +563,6 @@
   "totalDireto": 292047.0,
   "contingencia": 29204.7,
   "totalGeral": 321251.7,
-  "custoM2Casa": 3414.67,
+  "custoM2Casa": 3566.29,
   "custoM2Coberto": 1897.31
 }

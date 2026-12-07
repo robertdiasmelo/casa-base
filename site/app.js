@@ -145,7 +145,7 @@
     const dialog = $("#room-dialog");
     if (!list || !dialog) return;
     const icons = {
-      sofa: "◒", pan: "◍", wash: "▤", bed: "▭", drop: "◉", arrow: "→", sun: "☼", car: "▰",
+      sofa: "◒", pan: "◍", wash: "▤", bed: "▭", drop: "◉", arrow: "→", sun: "☼", car: "▰", tree: "♧",
     };
     list.innerHTML = ROOMS.map((r, i) => `
       <button class="room-card" type="button" data-room="${r.id}">

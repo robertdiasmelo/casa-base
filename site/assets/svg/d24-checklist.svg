@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="220mm" height="150mm" viewBox="0 0 220 150" preserveAspectRatio="xMidYMid meet">
+<style>text{white-space:pre} .dim{font-family:'IBM Plex Mono', 'Courier New', monospace}</style>
+
+<rect x="0" y="0" width="220" height="150" fill="#f6f1e7"/>
+<rect x="7.000" y="7.000" width="206.000" height="136.000" rx="0" fill="none" stroke="#211f1c" stroke-width="0.4"/>
+<line x1="7.000" y1="25.000" x2="213.000" y2="25.000" stroke="#211f1c" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="12.000" y="14.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="4.0" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">24</text>
+<text x="24.000" y="14.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.99" fill="#211f1c" text-anchor="start" font-weight="700" letter-spacing="0.2" dominant-baseline="middle">INSPEÇÃO ANTES DE FECHAR</text>
+<text x="12.000" y="21.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.02" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Se não está no checklist, não está pronto</text>
+<text x="208.000" y="14.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.69" fill="#6d6357" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">ESQUEMÁTICO</text>
+<text x="12.000" y="139.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.69" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">CASA BASE  •  MANUAL DE OBRA  •  MEDIDAS EM METROS</text>
+<rect x="25.000" y="50.000" width="50.000" height="20.000" rx="0" fill="none" stroke="#8f8476" stroke-width="0.35"/>
+<text x="30.000" y="58.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.56" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">PRUMO</text>
+<text x="30.000" y="65.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.56" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">±3 mm/m</text>
+<rect x="85.000" y="50.000" width="50.000" height="20.000" rx="0" fill="none" stroke="#8f8476" stroke-width="0.35"/>
+<text x="90.000" y="58.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.56" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">NÍVEL</text>
+<text x="90.000" y="65.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.56" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">±3 mm/m</text>
+<rect x="145.000" y="50.000" width="50.000" height="20.000" rx="0" fill="none" stroke="#8f8476" stroke-width="0.35"/>
+<text x="150.000" y="58.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.56" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">ESQUADRO</text>
+<text x="150.000" y="65.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.56" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">±5 mm</text>
+<rect x="25.000" y="80.000" width="50.000" height="20.000" rx="0" fill="none" stroke="#8f8476" stroke-width="0.35"/>
+<text x="30.000" y="88.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.56" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">MEDIDAS</text>
+<text x="30.000" y="95.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.56" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">conferidas</text>
+<rect x="85.000" y="80.000" width="50.000" height="20.000" rx="0" fill="none" stroke="#8f8476" stroke-width="0.35"/>
+<text x="90.000" y="88.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.56" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">SLEEVES</text>
+<text x="90.000" y="95.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.56" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">livres</text>
+<rect x="145.000" y="80.000" width="50.000" height="20.000" rx="0" fill="none" stroke="#8f8476" stroke-width="0.35"/>
+<text x="150.000" y="88.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.56" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">FOTOS</text>
+<text x="150.000" y="95.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.56" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">arquivadas</text>
+<text x="25.000" y="118.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.82" fill="#211f1c" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">□ prumo   □ nível   □ esquadro   □ medidas   □ fotos</text>
+<text x="12.000" y="132.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.89" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Antes de fechar parede ou forro: confira, fotografe e assine o checklist. Retrabalho escondido é o mais caro.</text>
+</svg>

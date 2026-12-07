@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="220mm" height="150mm" viewBox="0 0 220 150" preserveAspectRatio="xMidYMid meet">
+<style>text{white-space:pre} .dim{font-family:'IBM Plex Mono', 'Courier New', monospace}</style>
+
+<rect x="0" y="0" width="220" height="150" fill="#f6f1e7"/>
+<rect x="7.000" y="7.000" width="206.000" height="136.000" rx="0" fill="none" stroke="#211f1c" stroke-width="0.4"/>
+<line x1="7.000" y1="25.000" x2="213.000" y2="25.000" stroke="#211f1c" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="12.000" y="14.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="4.0" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">18</text>
+<text x="24.000" y="14.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.99" fill="#211f1c" text-anchor="start" font-weight="700" letter-spacing="0.2" dominant-baseline="middle">CANTEIRO LIMPO E ORGANIZADO</text>
+<text x="12.000" y="21.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.02" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Cada material no seu lugar</text>
+<text x="208.000" y="14.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.69" fill="#6d6357" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">ESQUEMÁTICO</text>
+<text x="12.000" y="139.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.69" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">CASA BASE  •  MANUAL DE OBRA  •  MEDIDAS EM METROS</text>
+<rect x="20.000" y="35.000" width="100.000" height="90.000" rx="0" fill="#e7eadb" stroke="#211f1c" stroke-width="0.35"/>
+<rect x="25.000" y="40.000" width="22.000" height="18.000" rx="0" fill="#d8cbb6" stroke="#211f1c" stroke-width="0.3"/>
+<text x="36.000" y="50.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.3" fill="#6d6357" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">barracão</text>
+<rect x="55.000" y="40.000" width="22.000" height="18.000" rx="0" fill="#c9bda9" stroke="#211f1c" stroke-width="0.25"/>
+<text x="66.000" y="50.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.3" fill="#6d6357" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">areia</text>
+<rect x="80.000" y="40.000" width="22.000" height="18.000" rx="0" fill="#9f9587" stroke="#211f1c" stroke-width="0.25"/>
+<text x="91.000" y="50.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.3" fill="#f6f1e7" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">brita</text>
+<rect x="110.000" y="40.000" width="8.000" height="5.000" rx="0" fill="#d8cbb6" stroke="#211f1c" stroke-width="0.2"/>
+<rect x="110.000" y="46.000" width="8.000" height="5.000" rx="0" fill="#d8cbb6" stroke="#211f1c" stroke-width="0.2"/>
+<rect x="110.000" y="52.000" width="8.000" height="5.000" rx="0" fill="#d8cbb6" stroke="#211f1c" stroke-width="0.2"/>
+<rect x="25.000" y="100.000" width="25.000" height="15.000" rx="0" fill="#b9ada0" stroke="#211f1c" stroke-width="0.3"/>
+<text x="37.000" y="108.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.3" fill="#6d6357" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">entulho</text>
+<line x1="55.000" y1="130.000" x2="120.000" y2="130.000" stroke="#b4552d" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="88.000" y="127.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.3" fill="#b4552d" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">acesso / portão 3 m</text>
+<circle cx="45.000" cy="80.000" r="3.000" fill="#6d8992" stroke="#211f1c" stroke-width="0.25"/>
+<text x="50.000" y="81.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.3" fill="#6d8992" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">água</text>
+<rect x="85.000" y="75.000" width="8.000" height="8.000" rx="0" fill="#f6f1e7" stroke="#b4552d" stroke-width="0.3"/>
+<text x="97.000" y="80.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.3" fill="#b4552d" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">energia + DR</text>
+<text x="12.000" y="132.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.89" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Separe areia, brita, blocos e entulho. Material coberto, piso limpo, acesso livre e caçamba longe do vento.</text>
+</svg>

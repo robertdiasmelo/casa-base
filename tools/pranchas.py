@@ -151,7 +151,6 @@ def prancha_cortes():
     # ------------------------------------------------------------------ A-A
     x0, y0 = 30, 28
     sec = Sec(svg, scale=20, ox=x0, oy=y0, xmin=-2.5, zmax=5.5)
-    # solo e radier
     sec.rect_m(-2.5, -0.60, 16.0, 0.35, fill=soil, stroke="none")
     sec.line_m(-2.5, -0.25, 13.5, -0.25, stroke=INK, sw=0.4)
     sec.rect_m(0, -0.25, 11.2, 0.13, fill=conc, stroke=INK, sw=0.3)
@@ -160,50 +159,38 @@ def prancha_cortes():
     sec.rect_m(-2.2, -0.20, 2.2, 0.08, fill=conc, stroke=INK, sw=0.25)
     sec.rect_m(11.2, -0.20, 1.5, 0.08, fill=conc, stroke=INK, sw=0.25)
     sec.line_m(-2.2, 0, 13.0, 0, stroke=INK, sw=0.5)
-    # paredes / aberturas
     sec_wall_with_openings(sec, 0.00, 3.20, [(0.90, 2.30, "window")])
     sec_wall_with_openings(sec, 4.94, 3.20, [(0.00, 2.10, "door")])
     sec_wall_with_openings(sec, 8.28, 3.20, [])
     sec_wall_with_openings(sec, 11.06, 3.20, [(1.10, 2.10, "window")])
-    # forro e telhado
     sec.line_m(0.14, 3.20, 11.06, 3.20, stroke=INK, sw=0.6)
     sec.rect_m(0.14, 3.20, 10.92, 0.08, fill="#e1d6c3", stroke=INK, sw=0.25)
     roof_band(sec, -2.2, 4.25, 12.7, 4.25, 0.16)
-    # beirais / calhas
     for ex, ez in [(-2.2, 4.25), (12.7, 4.25)]:
         sec.line_m(ex, ez - 0.18, ex, ez, stroke=ACCENT, sw=0.8)
         sec.circle_m(ex, ez - 0.28, 0.10, fill=GLASS, stroke=INK, sw=0.2)
-    # caixa d'água sobre a lavanderia
     sec.rect_m(9.2, 4.30, 1.2, 0.06, fill=conc, stroke=INK, sw=0.25)
     sec.rect_m(9.2, 4.36, 1.2, 1.0, fill="#f7f2e7", stroke=INK, sw=0.35, dash="1.2 0.8")
-    sec.text_m(9.8, 4.85, "1.000 L", size=1.4, anchor="middle", weight=700,
-               family=MONO)
+    sec.text_m(9.8, 4.85, "1.000 L", size=1.4, anchor="middle", weight=700, family=MONO)
     sec.text_m(9.8, 4.55, "CAIXA D'ÁGUA", size=1.2, anchor="middle", fill=DIM)
-    # esquadrias / fundo oeste (janelas em elevação)
     sec.rect_m(0.60, 2.20, 1.20, 0.60, fill=GLASS, stroke=GLASS, sw=0.2)
     sec.rect_m(5.80, 1.20, 1.50, 1.00, fill=GLASS, stroke=GLASS, sw=0.2)
     sec.rect_m(9.20, 1.40, 1.00, 0.60, fill=GLASS, stroke=GLASS, sw=0.2)
-    # mobiliário (posições em y, visão oeste)
     sofá(sec, 1.05, 0.0, 2.10, 0.95, 3.15)
     mesa(sec, 3.30, 3.30, 4.10, 4.10)
-    # bancada da cozinha (fundo oeste)
     sec.rect_m(5.20, 0.0, 2.90, 0.90, fill="#f7f2e7", stroke=LINE, sw=0.25)
     sec.rect_m(5.20, 0.90, 2.90, 0.05, fill=INK, stroke=INK, sw=0.1)
     sec.rect_m(6.30, 0.80, 0.60, 0.10, fill=GLASS, stroke=GLASS, sw=0.2)
-    # lavanderia
     sec.rect_m(8.55, 0.0, 0.60, 0.85, fill="#f7f2e7", stroke=LINE, sw=0.25)
     sec.rect_m(8.63, 0.25, 0.44, 0.44, fill="none", stroke=GLASS, sw=0.2)
     sec.rect_m(9.25, 0.0, 0.50, 0.75, fill="#f7f2e7", stroke=LINE, sw=0.25)
     sec.rect_m(10.25, 0.0, 0.65, 0.80, fill="#f7f2e7", stroke=LINE, sw=0.25)
-    # AC da sala (parede oeste, em elevação)
     sec.rect_m(2.20, 2.45, 0.90, 0.28, fill="none", stroke=ACCENT, sw=0.35, dash="0.9 0.7")
     sec.text_m(2.65, 2.86, "AC 12k", size=1.2, fill=ACCENT, weight=700, halo=True)
-    # cotas verticais
     for z, label in [(-0.25, "-0,25"), (0.0, "0,00"), (3.20, "3,20"),
                      (4.25, "4,25"), (4.80, "4,80")]:
         sec.line_m(-2.4, z, -2.1, z, stroke=DIM, sw=0.2)
         sec.text_m(-2.55, z, label, size=1.5, anchor="end", fill=DIM, family=MONO)
-    # cotas horizontais
     for xa, xb, label in [(-2.2, 0, "2,20"), (0, 4.80, "4,80"),
                           (4.80, 8.00, "3,20"), (8.00, 10.64, "2,64"),
                           (10.64, 12.14, "1,50")]:
@@ -212,15 +199,13 @@ def prancha_cortes():
         sec.line_m(xb, -0.70, xb, -0.40, stroke=DIM, sw=0.2)
         sec.text_m((xa + xb) / 2, -0.80, label, size=1.5, anchor="middle",
                    fill=DIM, family=MONO)
-    # título do corte
     sec.text_m(-2.4, 5.20, "CORTE A-A  •  SALA / COZINHA / LAVANDERIA  •  OLHANDO OESTE",
                size=2.4, weight=700, ls=0.3)
     sec.text_m(10.9, 5.20, "1:50", size=2.0, anchor="end", fill=DIM, family=MONO)
 
     # ------------------------------------------------------------------ B-B
-    y0 = 178
+    y0 = 158
     sec = Sec(svg, scale=20, ox=x0, oy=y0, xmin=-1.5, zmax=5.5)
-    # solo e radier
     sec.rect_m(-1.5, -0.60, 11.3, 0.35, fill=soil, stroke="none")
     sec.line_m(-1.5, -0.25, 9.8, -0.25, stroke=INK, sw=0.4)
     sec.rect_m(0, -0.25, 8.4, 0.13, fill=conc, stroke=INK, sw=0.3)
@@ -229,58 +214,124 @@ def prancha_cortes():
     sec.rect_m(-1.2, -0.20, 1.2, 0.08, fill=conc, stroke=INK, sw=0.25)
     sec.rect_m(8.4, -0.20, 1.2, 0.08, fill=conc, stroke=INK, sw=0.25)
     sec.line_m(-1.2, 0, 9.6, 0, stroke=INK, sw=0.5)
+    # pátio rebaixado + parede de fundo com a porta
+    sec.rect_m(3.20, 0, 2.0, 0.08, fill=conc, stroke=INK, sw=0.2, dash="1.0 0.7")
+    sec.rect_m(3.20, 0, 2.0, 3.20, fill="#e9e3d7", stroke="none")
+    sec.rect_m(3.55, 0, 0.90, 2.10, fill=WOOD, stroke=INK, sw=0.3)
+    sec.rect_m(4.45, 2.10, 0.55, 0.35, fill=GLASS, stroke=GLASS, sw=0.35)
+    sec.text_m(4.72, 2.28, "JANELA", size=1.0, anchor="middle", fill=DIM, family=MONO)
+    sec.text_m(4.25, 1.0, "PORTA", size=1.0, anchor="middle", fill=WOOD, family=MONO)
     # paredes
-    sec_wall_with_openings(sec, 0.00, 3.20, [])
-    sec_wall_with_openings(sec, 4.48, 3.20, [])
-    sec_wall_with_openings(sec, 8.26, 3.20, [(0.90, 2.30, "window")])
-    # forro
-    sec.line_m(0.14, 3.20, 8.26, 3.20, stroke=INK, sw=0.6)
-    # telhado em duas águas
+    sec_wall_with_openings(sec, 0.00, 3.20, [(2.20, 2.80, "window")])
+    sec.rect_m(3.20, 0.0, 0.14, 3.20, fill=WALL, stroke=WALL, sw=0.15)
+    sec.rect_m(5.06, 0.0, 0.14, 3.20, fill=WALL, stroke=WALL, sw=0.15)
+    sec_wall_with_openings(sec, 8.26, 3.20, [(0.90, 2.20, "window")])
+    sec.line_m(0.14, 3.20, 3.20, 3.20, stroke=INK, sw=0.6)
+    sec.line_m(5.20, 3.20, 8.26, 3.20, stroke=INK, sw=0.6)
+    # telhado e clarabóia
     roof_band(sec, -1.2, 3.45, 4.2, 4.80, 0.16)
     roof_band(sec, 4.2, 4.80, 9.6, 3.45, 0.16)
-    # beirais / calhas
+    sec.rect_m(3.80, 4.55, 1.0, 0.14, fill="#f7f2e7", stroke=ACCENT, sw=0.45)
+    sec.text_m(4.30, 4.78, "CLARABÓIA", size=1.0, anchor="middle", fill=ACCENT,
+               weight=700, family=MONO, halo=True)
     for ex, ez in [(-1.2, 3.45), (9.6, 3.45)]:
         sec.line_m(ex, ez - 0.18, ex, ez, stroke=ACCENT, sw=0.8)
         sec.circle_m(ex, ez - 0.28, 0.10, fill=GLASS, stroke=INK, sw=0.2)
-    # painel solar (previsão) na água leste
+    # solar
     sec.line_m(5.0, 4.60, 7.1, 4.13, stroke=GREEN, sw=0.6)
     sec.line_m(5.0, 4.66, 7.1, 4.19, stroke=GREEN, sw=0.3)
-    sec.text_m(6.0, 4.72, "SOLAR", size=1.25, fill=GREEN, weight=700, family=MONO)
+    sec.text_m(6.0, 4.72, "SOLAR", size=1.1, fill=GREEN, weight=700, family=MONO)
     # AC Q1
     sec.rect_m(8.06, 2.45, 0.18, 0.28, fill="none", stroke=ACCENT, sw=0.35, dash="0.9 0.7")
     sec.line_m(8.15, 2.73, 8.15, 3.15, stroke=ACCENT, sw=0.3, dash="0.7 0.5")
     sec.line_m(8.15, 3.15, 8.90, 3.15, stroke=ACCENT, sw=0.3, dash="0.7 0.5")
-    sec.text_m(8.10, 2.86, "AC 9k", size=1.2, fill=ACCENT, weight=700, halo=True)
-    sec.text_m(8.55, 3.28, "LINHA FRIGORÍGENA NO FORRO", size=1.0, fill=ACCENT,
-               family=MONO, halo=True)
-    # muxarabi
-    sec.line_m(9.50, 0.10, 9.50, 2.20, stroke=WOOD, sw=0.6, dash="1.0 0.7")
-    sec.text_m(9.55, 1.15, "MUXARABI", size=1.1, fill=WOOD, family=MONO,
-               transform=f"rotate(-90 {sec.X(9.55):.3f} {sec.Z(1.15):.3f})")
-    # mobiliário
-    sofá(sec, 0.25, 0.0, 1.05, 0.95, 3.15)
+    sec.text_m(8.10, 2.86, "AC 9k", size=1.1, fill=ACCENT, weight=700, halo=True)
+    # mobiliário / pátio
     cama(sec, 5.55, 0.0, 6.95, 0.65)
-    sec.rect_m(7.05, 0.0, 1.15, 2.20, fill="#f2ece0", stroke=LINE, sw=0.25)
-    for xx in (7.17, 7.57, 7.97):
-        sec.line_m(xx, 0.0, xx, 2.20, stroke=LINE, sw=0.15)
-    # cotas verticais
+    sec.rect_m(7.05, 0.0, 1.15, 1.20, fill="#f2ece0", stroke=LINE, sw=0.25)
+    sec.rect_m(3.38, 0.0, 0.22, 0.45, fill=WOOD, stroke=INK, sw=0.25)
+    sec.circle_m(4.56, 1.05, 0.30, fill="#c9d6bd", stroke=GREEN, sw=0.3)
+    sec.rect_m(4.30, 0.0, 0.52, 0.40, fill="none", stroke=GREEN, sw=0.25)
+    sec.text_m(4.30, 1.42, "ÁRVORE", size=1.0, anchor="middle", fill=GREEN,
+               family=MONO, halo=True)
+    # cotas
     for z, label in [(-0.25, "-0,25"), (0.0, "0,00"), (3.20, "3,20"),
                      (3.45, "3,45"), (4.80, "4,80")]:
         sec.line_m(-1.45, z, -1.15, z, stroke=DIM, sw=0.2)
         sec.text_m(-1.60, z, label, size=1.5, anchor="end", fill=DIM, family=MONO)
-    # cotas horizontais
-    for xa, xb, label in [(-1.2, 0, "1,20"), (0, 3.30, "3,30"),
-                          (3.30, 4.20, "0,90"), (4.20, 7.84, "3,64"),
-                          (7.84, 9.04, "1,20")]:
+    for xa, xb, label in [(-1.2, 0, "1,20"), (0, 3.20, "3,20"),
+                          (3.20, 5.20, "2,00"), (5.20, 8.40, "3,20"),
+                          (8.40, 9.60, "1,20")]:
         sec.line_m(xa, -0.55, xb, -0.55, stroke=DIM, sw=0.2)
         sec.line_m(xa, -0.70, xa, -0.40, stroke=DIM, sw=0.2)
         sec.line_m(xb, -0.70, xb, -0.40, stroke=DIM, sw=0.2)
         sec.text_m((xa + xb) / 2, -0.80, label, size=1.5, anchor="middle",
                    fill=DIM, family=MONO)
-    # título
-    sec.text_m(-1.45, 5.20, "CORTE B-B  •  SALA / CIRCULAÇÃO / QUARTO 1  •  OLHANDO NORTE",
-               size=2.4, weight=700, ls=0.3)
-    sec.text_m(9.4, 5.20, "1:50", size=2.0, anchor="end", fill=DIM, family=MONO)
+    sec.text_m(-1.45, 5.20, "CORTE B-B  •  ENTRADA / PÁTIO / QUARTO 1  •  OLHANDO NORTE",
+               size=2.2, weight=700, ls=0.25)
+    sec.text_m(9.4, 5.20, "1:50", size=1.8, anchor="end", fill=DIM, family=MONO)
+
+    # ------------------------------------------------------------------ C-C
+    y0 = 292
+    sec = Sec(svg, scale=20, ox=x0, oy=y0, xmin=-1.5, zmax=5.5)
+    sec.rect_m(-1.5, -0.60, 11.3, 0.35, fill=soil, stroke="none")
+    sec.line_m(-1.5, -0.25, 9.8, -0.25, stroke=INK, sw=0.4)
+    sec.rect_m(0, -0.25, 8.4, 0.13, fill=conc, stroke=INK, sw=0.3)
+    sec.rect_m(0, -0.45, 0.20, 0.33, fill=conc, stroke=INK, sw=0.25)
+    sec.rect_m(8.2, -0.45, 0.20, 0.33, fill=conc, stroke=INK, sw=0.25)
+    sec.rect_m(-1.2, -0.20, 1.2, 0.08, fill=conc, stroke=INK, sw=0.25)
+    sec.rect_m(8.4, -0.20, 1.2, 0.08, fill=conc, stroke=INK, sw=0.25)
+    sec.line_m(-1.2, 0, 9.6, 0, stroke=INK, sw=0.5)
+    sec_wall_with_openings(sec, 0.00, 3.20, [(1.20, 2.20, "window")])
+    sec_wall_with_openings(sec, 3.44, 3.20, [])
+    sec_wall_with_openings(sec, 4.48, 3.20, [(0.00, 2.10, "door")])
+    sec_wall_with_openings(sec, 8.26, 3.20, [(1.80, 2.40, "window")])
+    sec.line_m(0.14, 3.20, 3.44, 3.20, stroke=INK, sw=0.6)
+    sec.line_m(3.58, 3.20, 4.48, 3.20, stroke=INK, sw=0.6)
+    sec.line_m(4.62, 3.20, 8.26, 3.20, stroke=INK, sw=0.6)
+    roof_band(sec, -1.2, 3.45, 4.2, 4.80, 0.16)
+    roof_band(sec, 4.2, 4.80, 9.6, 3.45, 0.16)
+    for ex, ez in [(-1.2, 3.45), (9.6, 3.45)]:
+        sec.line_m(ex, ez - 0.18, ex, ez, stroke=ACCENT, sw=0.8)
+        sec.circle_m(ex, ez - 0.28, 0.10, fill=GLASS, stroke=INK, sw=0.2)
+    # cozinha
+    sec.rect_m(0.14, 0.0, 0.60, 0.90, fill="#f7f2e7", stroke=LINE, sw=0.25)
+    sec.rect_m(0.14, 0.90, 0.60, 0.05, fill=INK, stroke=INK, sw=0.1)
+    sec.rect_m(0.30, 0.80, 0.35, 0.10, fill=GLASS, stroke=GLASS, sw=0.2)
+    sec.text_m(0.45, 1.15, "BANCADA", size=0.95, fill=DIM, family=MONO, halo=True)
+    # banheiro: box e banheira em corte
+    sec.rect_m(7.00, 0.0, 1.20, 0.08, fill="#e8e0d0", stroke=INK, sw=0.2)
+    sec.rect_m(7.00, 0.0, 0.06, 2.10, fill=GLASS, stroke=GLASS, sw=0.35)
+    sec.text_m(7.10, 2.18, "BOX", size=1.0, fill=GLASS, family=MONO, halo=True)
+    sec.rect_m(6.45, 0.0, 1.75, 0.55, fill="#f7f2e7", stroke=LINE, sw=0.3)
+    sec.text_m(7.30, 0.35, "BANHEIRA", size=1.0, anchor="middle", fill=DIM,
+               family=MONO, halo=True)
+    # pia / vaso em elevação
+    sec.rect_m(4.80, 0.0, 1.60, 0.85, fill="#f7f2e7", stroke=LINE, sw=0.25)
+    sec.rect_m(4.80, 0.85, 1.60, 0.05, fill=INK, stroke=INK, sw=0.1)
+    for cx in (5.20, 6.00):
+        sec.circle_m(cx, 0.88, 0.13, fill="none", stroke=GLASS, sw=0.2)
+    sec.text_m(5.60, 1.12, "BANCADA DUPLA", size=0.9, anchor="middle", fill=DIM,
+               family=MONO, halo=True)
+    # AC no forro
+    sec.text_m(8.40, 3.30, "LINHA AC NO FORRO", size=0.95, fill=ACCENT,
+               family=MONO, halo=True)
+    # cotas
+    for z, label in [(-0.25, "-0,25"), (0.0, "0,00"), (3.20, "3,20"),
+                     (3.45, "3,45"), (4.80, "4,80")]:
+        sec.line_m(-1.45, z, -1.15, z, stroke=DIM, sw=0.2)
+        sec.text_m(-1.60, z, label, size=1.5, anchor="end", fill=DIM, family=MONO)
+    for xa, xb, label in [(-1.2, 0, "1,20"), (0, 3.44, "3,44"),
+                          (3.44, 4.48, "1,04"), (4.48, 8.40, "3,92"),
+                          (8.40, 9.60, "1,20")]:
+        sec.line_m(xa, -0.55, xb, -0.55, stroke=DIM, sw=0.2)
+        sec.line_m(xa, -0.70, xa, -0.40, stroke=DIM, sw=0.2)
+        sec.line_m(xb, -0.70, xb, -0.40, stroke=DIM, sw=0.2)
+        sec.text_m((xa + xb) / 2, -0.80, label, size=1.5, anchor="middle",
+                   fill=DIM, family=MONO)
+    sec.text_m(-1.45, 5.20, "CORTE C-C  •  COZINHA / CIRCULAÇÃO / BANHEIRO  •  OLHANDO NORTE",
+               size=2.2, weight=700, ls=0.25)
+    sec.text_m(9.4, 5.20, "1:50", size=1.8, anchor="end", fill=DIM, family=MONO)
 
     # --------------------------------------------------------------- notas
     nx = 355
@@ -301,7 +352,7 @@ def prancha_cortes():
         yy += 5.0
     svg.line(nx, yy - 2.4, nx + 140, yy - 2.4, stroke=LINE, sw=0.25)
 
-    svg.text(nx, 85, "O QUE ESTE CORTE MOSTRA", size=2.4, weight=700, ls=0.4)
+    svg.text(nx, 85, "O QUE ESTES CORTES MOSTRAM", size=2.4, weight=700, ls=0.4)
     notes = [
         "Pé direito livre de 3,20 m — 50 cm acima do padrão de 2,70 m.",
         "Radier de 12 cm sobre base compactada, com impermeabilização",
@@ -309,14 +360,13 @@ def prancha_cortes():
         "Alvenaria estrutural de 14 cm; cintas e vergas em concreto.",
         "Cobertura metálica em duas águas, telha sanduíche de 30 mm,",
         "beirais de 1,20 m nas laterais e 2,20 m na frente.",
+        "Pátio de entrada de 2,00 × 2,00 m, recuado, com árvore,",
+        "banco, porta de madeira e clarabóia de 1,00 × 1,00 m.",
+        "Banheiro de 9,10 m² com banheira, box, vaso e bancada dupla.",
         "Forro com isolamento térmico e attic ventilado.",
-        "Clarabóia sobre a circulação e cumeeira ventilada.",
+        "Clarabóias sobre a circulação e sobre o pátio.",
         "Infra de ar-condicionado: evaporadora alta, linha frigorígena,",
         "dreno e circuito elétrico dedicado.",
-        "Caixa d'água de 1.000 L sobre a lavanderia, com base",
-        "estrutural independente e acesso para manutenção.",
-        "Solar: previsão no plano leste; avalie também o telheiro",
-        "do carport ou estrutura no quintal voltada ao norte.",
         "",
         "Todas as alturas e espessuras são de anteprojeto.",
         "O projeto executivo e o cálculo estrutural prevalecem.",
@@ -326,8 +376,8 @@ def prancha_cortes():
         if line == "":
             yy += 2.2
             continue
-        svg.text(nx, yy, line, size=1.75, fill=DIM)
-        yy += 4.5
+        svg.text(nx, yy, line, size=1.7, fill=DIM)
+        yy += 4.4
 
     svg.text(nx, 205, "MATERIAIS / ACABAMENTOS", size=2.4, weight=700, ls=0.4)
     pal = [
@@ -343,11 +393,10 @@ def prancha_cortes():
         svg.text(nx + 25, yy, v, size=1.7, fill=DIM)
         yy += 6.0
 
-    # carimbo
-    title_block(svg, 400, 330, 176, 72, "04/08", "Cortes A-A e B-B", "1:50",
+    title_block(svg, 400, 330, 176, 72, "04/08", "Cortes A-A, B-B e C-C", "1:50",
                 area="PÉ DIREITO 3,20 m • CUMEEIRA 4,80 m",
                 extra="RADIER 12 cm • ALVENARIA 14 cm • COBERTURA METÁLICA")
-    scale_bar(svg, 30, 320, scale=20, meters=(0, 1, 2, 5))
+    scale_bar(svg, 30, 410, scale=20, meters=(0, 1, 2, 5))
     svg.save(os.path.join(OUT, "cortes.svg"))
     print("ok cortes.svg")
 
@@ -420,29 +469,38 @@ def prancha_fachadas():
     sec.line_m(-1.5, -0.25, 9.8, -0.25, stroke=INK, sw=0.4)
     sec.rect_m(-1.2, -0.20, 10.8, 0.20, fill="#efe6d6", stroke="none")
     sec.line_m(-1.2, 0, 9.6, 0, stroke=INK, sw=0.55)
-    # parede frontal
-    sec.rect_m(0, 0, 8.4, 3.20, fill="#e9e3d7", stroke=INK, sw=0.4)
-    block_texture(sec, 0, 0, 8.4, 3.20)
-    # sala: janela e porta
+    # volumes: sala, pátio recuado e quarto 1
+    sec.rect_m(0, 0, 3.20, 3.20, fill="#e9e3d7", stroke=INK, sw=0.4)
+    block_texture(sec, 0, 0, 3.20, 3.20)
     glass_panel(sec, 0.40, 0.90, 1.70, 1.40, mullions=2)
-    sec.rect_m(2.35, 0.0, 0.90, 2.10, fill=WOOD, stroke=INK, sw=0.35)
-    sec.rect_m(2.42, 0.05, 0.76, 1.98, fill="none", stroke="#7a5a3e", sw=0.25)
-    # quarto 1: painel de madeira atrás do carport
-    wood_slats(sec, 5.35, 0.25, 1.55, 2.55, step=0.14)
-    sec.rect_m(5.35, 0.25, 1.55, 2.55, fill="none", stroke=WOOD, sw=0.35)
+    # pátio rebaixado: parede de fundo, door, sidelight, sombra
+    sec.rect_m(3.20, 0, 2.00, 3.20, fill="#dfd7c9", stroke="none")
+    sec.rect_m(3.20, 0, 2.00, 3.20, fill="#2b2722", stroke="none", opacity=0.13)
+    sec.rect_m(3.55, 0, 0.90, 2.10, fill=WOOD, stroke=INK, sw=0.35)
+    sec.rect_m(3.62, 0.05, 0.76, 1.98, fill="none", stroke="#7a5a3e", sw=0.22)
+    glass_panel(sec, 4.50, 2.10, 0.50, 0.35, mullions=1)
+    # paredes laterais do pátio
+    sec.rect_m(3.20, 0, 0.14, 3.20, fill="#b9b0a2", stroke=INK, sw=0.25)
+    sec.rect_m(5.06, 0, 0.14, 3.20, fill="#b9b0a2", stroke=INK, sw=0.25)
+    # árvore e banco dentro do pátio
+    sec.rect_m(4.33, 0.0, 0.52, 0.35, fill="#b9a58a", stroke=INK, sw=0.25)
+    sec.circle_m(4.59, 1.05, 0.34, fill="#c9d6bd", stroke=GREEN, sw=0.3)
+    sec.circle_m(4.59, 1.05, 0.04, fill=GREEN)
+    sec.rect_m(3.38, 0.0, 0.22, 0.42, fill=WOOD, stroke=INK, sw=0.2)
+    # quarto 1 + carport
+    sec.rect_m(5.20, 0, 3.20, 3.20, fill="#e9e3d7", stroke=INK, sw=0.4)
+    block_texture(sec, 5.20, 0, 3.20, 3.20)
+    wood_slats(sec, 5.38, 0.22, 1.55, 2.55, step=0.14)
+    sec.rect_m(5.38, 0.22, 1.55, 2.55, fill="none", stroke=WOOD, sw=0.35)
     # carport
-    sec.rect_m(5.20, 0.0, 3.00, 2.80, fill="none", stroke="none")
     sec.line_m(5.20, 2.80, 8.20, 2.80, stroke=INK, sw=0.7)
     sec.line_m(5.20, 2.72, 8.20, 2.72, stroke=DIM, sw=0.3)
     for px in (5.20, 8.20):
         sec.rect_m(px - 0.06, 0.0, 0.12, 2.80, fill=WOOD, stroke=INK, sw=0.3)
-    # carro
     sec.rect_m(5.65, 0.10, 1.85, 1.20, fill="#f1ece1", stroke=LINE, sw=0.3, rx=0.3)
     sec.rect_m(5.95, 0.72, 1.20, 0.48, fill="none", stroke=LINE, sw=0.25)
     carro_rodas(sec, 5.95, 7.15, 0.28)
-    # varanda / piso
-    sec.line_m(-1.2, 0.0, 5.20, 0.0, stroke=INK, sw=0.5)
-    # pilares principais do galpão
+    # pilares principais
     for px in (-1.20, 9.60):
         sec.rect_m(px - 0.07, 0.0, 0.14, 3.45, fill="#2c2b29", stroke=INK, sw=0.3)
     # telhado em duas águas
@@ -452,7 +510,6 @@ def prancha_fachadas():
     # tímpano de madeira
     sec.poly_m([(-1.2, 3.45), (4.2, 4.80), (9.6, 3.45)], fill="#e9e3d7",
                stroke="none")
-    # ripado dentro do tímpano (respeitando a inclinação)
     for i in range(30):
         xx = -1.1 + i * 0.18
         if xx < 4.1:
@@ -462,27 +519,23 @@ def prancha_fachadas():
         if xx2 < 9.5:
             ztop = 4.80 - (xx2 - 4.2) / 5.4 * 1.35
             sec.line_m(xx2, 3.47, xx2, ztop - 0.04, stroke=WOOD, sw=0.3)
-    # janela alta do tímpano
     glass_panel(sec, 2.55, 3.62, 1.10, 0.60, mullions=2)
     # treliça aparente
-    sec.line_m(-1.2, 3.45, 4.2, 4.80, stroke="#2c2b29", sw=0.35)
-    sec.line_m(4.2, 4.80, 9.6, 3.45, stroke="#2c2b29", sw=0.35)
-    sec.line_m(4.2, 3.45, 4.2, 4.80, stroke="#2c2b29", sw=0.30)
-    sec.line_m(1.4, 3.45, 4.2, 4.25, stroke="#2c2b29", sw=0.22)
-    sec.line_m(7.0, 3.45, 4.2, 4.25, stroke="#2c2b29", sw=0.22)
-    # calhas / condutores
+    for x1, z1, x2, z2 in [(-1.2, 3.45, 4.2, 4.80), (4.2, 4.80, 9.6, 3.45),
+                           (4.2, 3.45, 4.2, 4.80), (1.4, 3.45, 4.2, 4.25),
+                           (7.0, 3.45, 4.2, 4.25)]:
+        sec.line_m(x1, z1, x2, z2, stroke="#2c2b29", sw=0.3)
     for px in (-1.2, 9.6):
         sec.circle_m(px, 3.28, 0.10, fill=GLASS, stroke=INK, sw=0.2)
     # varanda: banco e vasos
     sec.rect_m(-0.95, 0.0, 0.42, 0.45, fill=WOOD, stroke=INK, sw=0.25)
     shrub(sec, -0.4, 0.0, 0.35)
     shrub(sec, 0.7, 0.0, 0.30)
-    shrub(sec, 4.7, 0.0, 0.35)
-    # textos
-    sec.text_m(-1.4, 5.20, "FACHADA FRONTAL  •  SUL  •  ESCALA 1:50", size=2.4,
+    shrub(sec, 3.05, 0.0, 0.28)
+    # textos / cotas
+    sec.text_m(-1.4, 5.20, "FACHADA FRONTAL  •  SUL  •  1:50", size=2.4,
                weight=700, ls=0.3)
     sec.text_m(9.4, 5.20, "1:50", size=2.0, anchor="end", fill=DIM, family=MONO)
-    # cotas
     for xa, xb, label in [(-1.2, 9.6, "10,80"), (0, 8.4, "8,40")]:
         sec.line_m(xa, 5.02, xb, 5.02, stroke=DIM, sw=0.2)
         sec.text_m((xa + xb) / 2, 5.10, label, size=1.7, anchor="middle",
@@ -490,53 +543,50 @@ def prancha_fachadas():
     for z, label in [(0, "0,00"), (3.20, "3,20"), (4.80, "4,80")]:
         sec.line_m(-1.45, z, -1.15, z, stroke=DIM, sw=0.2)
         sec.text_m(-1.55, z, label, size=1.5, anchor="end", fill=DIM, family=MONO)
-    # callouts de materiais
+    sec.text_m(4.20, 3.02, "PÁTIO 2,00 × 2,00", size=1.3, anchor="middle",
+               fill=ACCENT, weight=700, family=MONO, halo=True)
+    # callouts
     callout(svg, sec, 1.2, 2.45, "bloco aparente", -0.1, 4.0)
-    callout(svg, sec, 3.3, 1.35, "vidro laminado", 2.6, 3.0)
-    callout(svg, sec, 2.8, 0.8, "porta madeira", 1.6, 2.55)
-    callout(svg, sec, 6.2, 1.6, "madeira", 6.2, 3.05)
+    callout(svg, sec, 1.4, 1.55, "vidro laminado", 0.4, 3.05)
+    callout(svg, sec, 3.9, 1.1, "porta madeira", 2.8, 2.55)
+    callout(svg, sec, 4.6, 1.4, "árvore no pátio", 5.8, 1.9)
+    callout(svg, sec, 6.2, 1.6, "ripado madeira", 7.0, 3.05)
     callout(svg, sec, 7.0, 2.85, "aço", 8.0, 3.7)
 
     # ---------------------------------------------------------- lateral leste
-    sec = Sec(svg, scale=20, ox=30, oy=178, xmin=-2.5, zmax=5.35)
+    sec = Sec(svg, scale=20, ox=30, oy=185, xmin=-2.5, zmax=5.35)
     sec.rect_m(-2.5, -0.30, 15.5, 0.30, fill="#e7eadb", stroke="none")
     sec.line_m(-2.5, -0.25, 13.0, -0.25, stroke=INK, sw=0.4)
     sec.rect_m(-2.2, -0.20, 14.9, 0.20, fill="#efe6d6", stroke="none")
     sec.line_m(-2.2, 0, 12.7, 0, stroke=INK, sw=0.55)
-    # parede leste
     sec.rect_m(0, 0, 11.2, 3.20, fill="#e9e3d7", stroke=INK, sw=0.4)
     block_texture(sec, 0, 0, 11.2, 3.20)
-    # janelas
-    glass_panel(sec, 0.60, 0.90, 1.80, 1.40, mullions=3)
-    glass_panel(sec, 3.60, 0.90, 1.80, 1.40, mullions=3)
-    glass_panel(sec, 6.80, 1.80, 0.80, 0.60, mullions=2)
+    # janelas do quarto 1, quarto 2, banheiro e quarto 3
+    glass_panel(sec, 0.60, 0.90, 1.60, 1.40, mullions=3)
+    glass_panel(sec, 3.60, 0.90, 1.60, 1.40, mullions=3)
+    glass_panel(sec, 6.30, 1.80, 1.00, 0.60, mullions=2)
     glass_panel(sec, 8.80, 0.90, 1.60, 1.40, mullions=3)
     # ar-condicionado (evaporadoras sobre as janelas)
-    for ax, ay in [(1.0, 2.45), (4.0, 2.45), (9.2, 2.45)]:
-        sec.rect_m(ax, ay, 0.85, 0.28, fill="none", stroke=ACCENT, sw=0.35,
+    for ax, ay in [(0.85, 2.45), (3.85, 2.45), (9.05, 2.45)]:
+        sec.rect_m(ax, ay, 0.80, 0.28, fill="none", stroke=ACCENT, sw=0.35,
                    dash="0.9 0.7")
-        sec.text_m(ax + 0.42, ay + 0.14, "AC", size=1.2, fill=ACCENT, weight=700,
+        sec.text_m(ax + 0.40, ay + 0.14, "AC", size=1.15, fill=ACCENT, weight=700,
                    anchor="middle")
-    # condensadoras e muxarabi
-    # as condensadoras ficam na área técnica aos fundos (ver implantação)
-    sec.text_m(8.0, 0.55, "CONDENSADORAS → ÁREA TÉCNICA (FUNDOS)", size=1.2,
+    sec.text_m(7.6, 0.55, "CONDENSADORAS → ÁREA TÉCNICA (FUNDOS)", size=1.15,
                fill=ACCENT, family=MONO, halo=True)
     # telhado: plano leste (faixa) e beiral
     sec.poly_m([(-2.2, 3.45), (12.7, 3.45), (12.7, 4.80), (-2.2, 4.80)],
                fill="#e4d9c6", stroke=INK, sw=0.35)
     sec.line_m(-2.2, 3.45, 12.7, 3.45, stroke=INK, sw=0.7)
     sec.line_m(-2.2, 4.80, 12.7, 4.80, stroke=INK, sw=0.45)
-    # calhas / condutores
     for px in (-2.2, 12.7, 5.6):
         sec.circle_m(px, 3.28, 0.10, fill=GLASS, stroke=INK, sw=0.2)
         sec.line_m(px, 3.28, px, 0.0, stroke=GLASS, sw=0.45)
-    # varandas e vegetação
     shrub(sec, -1.9, 0.0, 0.35)
     shrub(sec, 11.9, 0.0, 0.35)
-    sec.text_m(-2.4, 5.20, "FACHADA LATERAL LESTE  •  ESCALA 1:50", size=2.4,
+    sec.text_m(-2.4, 5.20, "FACHADA LATERAL LESTE  •  1:50", size=2.4,
                weight=700, ls=0.3)
     sec.text_m(12.5, 5.20, "1:50", size=2.0, anchor="end", fill=DIM, family=MONO)
-    # cotas
     for xa, xb, label in [(-2.2, 12.7, "14,90"), (0, 11.2, "11,20")]:
         sec.line_m(xa, 5.02, xb, 5.02, stroke=DIM, sw=0.2)
         sec.text_m((xa + xb) / 2, 5.10, label, size=1.7, anchor="middle",
@@ -544,9 +594,8 @@ def prancha_fachadas():
     for z, label in [(0, "0,00"), (3.20, "3,20"), (4.80, "4,80")]:
         sec.line_m(-2.45, z, -2.15, z, stroke=DIM, sw=0.2)
         sec.text_m(-2.55, z, label, size=1.5, anchor="end", fill=DIM, family=MONO)
-    callout(svg, sec, 1.5, 1.6, "vidro", 3.0, 2.7)
-    
-    
+    callout(svg, sec, 1.4, 1.6, "vidro laminado", 2.8, 2.7)
+    callout(svg, sec, 6.8, 2.1, "janela alta banho", 7.6, 2.85)
 
     # ------------------------------------------------------------- notas
     nx = 360
@@ -570,16 +619,15 @@ def prancha_fachadas():
 
     svg.text(nx, 92, "INTENÇÃO DO PROJETO", size=2.4, weight=700, ls=0.4)
     notes = [
-        "A casa tem cara de casa: telhado aparente em duas águas,",
-        "empena frontal de madeira, beiral profundo e varanda.",
-        "O carport é um volume baixo, independente, que não",
-        "compete com a empena; a madeira aquece o bloco aparente.",
-        "O vidro traz luz sem abrir mão da segurança (laminado).",
-        "O paisagismo entra desde o primeiro desenho: árvores",
-        "de porte médio, arbustos nativos e jardim de chuva.",
+        "A fachada deixa de ser uma caixa: um pátio de 2,00 × 2,00 m",
+        "é recortado no centro, com árvore, banco, porta de madeira",
+        "recuada e clarabóia. O vão cria sombra, privacidade e um",
+        "lugar de chegada — não apenas um buraco na parede.",
         "",
-        "Cores: off-white, madeira natural, preto fosco e verde.",
-        "Evite excesso de texturas e de curvas: a geometria é reta.",
+        "A sala e o quarto 1 avançam como volumes; o carport baixo",
+        "à direita e a empena de madeira marcam a casa.",
+        "Materiais: bloco aparente, madeira, vidro laminado e aço.",
+        "O banheiro de 9,10 m² tem banheira, box e bancada dupla.",
         "",
         "ATENÇÃO: medidas e materiais são de anteprojeto.",
         "O projeto executivo define perfis, fixações e detalhes.",
@@ -589,10 +637,9 @@ def prancha_fachadas():
         if line == "":
             yy += 2.0
             continue
-        svg.text(nx, yy, line, size=1.7, fill=DIM)
+        svg.text(nx, yy, line, size=1.65, fill=DIM)
         yy += 4.5
 
-    # paleta
     svg.text(nx, 205, "PALETA", size=2.4, weight=700, ls=0.4)
     swatches = [
         ("#e9e3d7", "bloco / off-white"),
@@ -607,10 +654,9 @@ def prancha_fachadas():
         svg.text(nx + 18, yy, label, size=1.6, fill=DIM)
         yy += 8.0
 
-    # carimbo
     title_block(svg, 400, 330, 176, 72, "05/08", "Fachadas frontal e lateral",
                 "1:50", area="FRENTE SUL • LATERAL LESTE",
-                extra="BLOCO APARENTE • MADEIRA • VIDRO • AÇO • PAISAGISMO")
+                extra="PÁTIO RECUADO • BLOCO • MADEIRA • VIDRO • AÇO")
     svg.save(os.path.join(OUT, "fachadas.svg"))
     print("ok fachadas.svg")
 
@@ -676,18 +722,18 @@ def prancha_eletrica():
     # pontos de iluminação / tomadas / interruptores
     lights = [
         (1.0, 1.8), (2.6, 4.2), (1.6, 6.1), (2.4, 7.6), (1.7, 9.8),
-        (4.03, 3.4), (4.03, 6.2), (4.03, 8.7),
-        (6.4, 1.5), (6.4, 4.7), (6.4, 9.6), (5.8, 7.2),
-        (0.8, -1.2), (3.8, -1.2), (-0.6, 5.0), (9.0, 5.0),
+        (4.03, 3.4), (4.03, 6.2), (4.03, 9.0),
+        (6.4, 1.4), (6.4, 4.5), (6.4, 9.8), (6.0, 7.1),
+        (4.2, 1.0), (0.8, -1.2), (3.8, -1.2), (-0.6, 5.0), (9.0, 5.0),
         (4.0, 12.0), (6.7, -3.0), (1.2, 16.2), (8.6, 16.2),
     ]
     for lx, ly in lights:
         elec_light(p, lx, ly)
-    for fx, fy in [(1.6, 2.7), (6.4, 1.5), (6.4, 4.7), (6.4, 9.6), (2.2, -1.1)]:
+    for fx, fy in [(1.6, 2.7), (6.4, 1.4), (6.4, 4.5), (6.4, 9.8), (2.2, -1.1)]:
         elec_fan(p, fx, fy)
     switches = [
-        (3.26, 1.05), (4.42, 1.05), (0.32, 5.15), (0.32, 8.30),
-        (4.42, 6.70), (4.42, 9.90), (4.42, 2.95), (4.42, 5.55),
+        (3.26, 1.05), (4.42, 2.35), (4.42, 3.20), (0.32, 5.15), (0.32, 8.30),
+        (4.42, 6.20), (4.42, 9.00), (4.42, 7.40), (4.42, 5.60),
         (3.25, 8.35), (3.55, 9.10),
     ]
     for sx, sy in switches:
@@ -698,12 +744,13 @@ def prancha_eletrica():
         (0.30, 5.60, "T"), (0.30, 7.40, "T"), (2.86, 5.65, "T"),
         (2.86, 6.90, "T"), (3.10, 5.50, "G"), (2.55, 8.02, "F"),
         (0.35, 9.00, "T"), (1.05, 9.00, "T"), (2.85, 10.55, "F"),
-        (3.20, 8.90, "T"), (4.80, 6.65, "T"), (7.85, 6.60, "CH"),
-        (4.75, 0.55, "T"), (7.95, 2.80, "T"), (4.75, 2.70, "T"),
-        (4.75, 3.75, "T"), (7.95, 6.00, "T"), (4.75, 8.85, "T"),
-        (7.95, 10.55, "T"),
+        (3.20, 8.90, "T"), (4.80, 6.60, "T"), (7.90, 6.60, "CH"),
+        (4.80, 8.00, "T"),
+        (4.75, 0.55, "T"), (7.95, 2.55, "T"), (4.75, 2.60, "T"),
+        (4.75, 3.70, "T"), (7.95, 5.00, "T"), (4.75, 9.00, "T"),
+        (7.95, 10.50, "T"),
         (0.05, 4.55, "EX"), (9.25, 5.80, "EX"), (4.00, 11.95, "EX"),
-        (5.35, -0.35, "EV"), (6.70, -0.45, "PO"),
+        (3.45, 1.20, "EX"), (5.35, -0.35, "EV"), (6.70, -0.45, "PO"),
     ]
     for ox, oy, tag in outlets:
         color = "#2f6f7a"
@@ -726,10 +773,10 @@ def prancha_eletrica():
 
     # labels de ambientes (deslocados para não cobrir os pontos)
     label_pos = {
-        "sala": (2.55, 3.70), "hall": (4.03, 1.65), "cozinha": (2.60, 6.90),
-        "lavanderia": (2.55, 9.50), "circulacao": (4.03, 7.90),
-        "q1": (6.80, 2.70), "q2": (6.80, 5.80), "banho": (6.90, 7.55),
-        "q3": (6.80, 10.60),
+        "sala": (2.50, 2.75), "cozinha": (2.60, 6.90),
+        "lavanderia": (2.55, 9.50), "circulacao": (4.03, 8.00),
+        "q1": (5.20, 2.70), "q2": (5.20, 5.55), "banho": (6.90, 7.20),
+        "q3": (5.20, 10.55),
     }
     for r in gp.ROOMS:
         lx, ly = label_pos.get(r["id"], r["label"])
@@ -940,13 +987,14 @@ def prancha_hidraulica():
 
     # esgoto
     sewage = [
-        [(6.4, 7.5), (5.0, 7.5), (4.3, 8.5), (4.0, 11.5)],
-        [(7.7, 7.0), (6.4, 7.0), (6.4, 7.5)],
-        [(5.4, 6.8), (5.0, 6.8), (5.0, 7.5)],
+        [(6.11, 6.35), (5.0, 6.35), (4.3, 8.5), (4.0, 11.5)],
+        [(7.70, 6.80), (6.4, 6.80), (6.4, 6.35)],
+        [(5.60, 8.05), (5.0, 8.05), (5.0, 6.35)],
         [(0.5, 6.7), (0.3, 6.7), (0.3, 11.5), (2.0, 11.5)],
         [(0.6, 8.9), (0.3, 8.9), (0.3, 11.5)],
         [(1.5, 10.5), (1.5, 11.5)],
         [(6.0, 7.9), (6.0, 8.2), (6.0, 8.6)],
+        [(7.6, 7.8), (7.6, 8.2), (6.0, 8.2)],
     ]
     for pts in sewage:
         for (x1, y1), (x2, y2) in zip(pts, pts[1:]):
@@ -966,9 +1014,9 @@ def prancha_hidraulica():
              transform=f"rotate(-90 {p.X(4.3):.3f} {p.Y(10.2):.3f})")
 
     # dreno de AC
-    for y in (1.5, 4.5, 9.6):
+    for y in (0.8, 3.7, 8.9):
         p.line_m(8.05, y, 8.75, y, stroke=ACD, sw=0.45, dash="1.0 0.7")
-    p.line_m(8.75, 1.5, 8.75, 11.4, stroke=ACD, sw=0.45, dash="1.0 0.7")
+    p.line_m(8.75, 0.8, 8.75, 11.4, stroke=ACD, sw=0.45, dash="1.0 0.7")
     p.circle_m(8.75, 11.6, 0.22, fill="#eee6f4", stroke=ACD, sw=0.4)
     p.text_m(8.75, 11.6, "CD", size=0.95, anchor="middle", fill=ACD, weight=700,
              family=MONO)
@@ -995,10 +1043,10 @@ def prancha_hidraulica():
 
     # labels
     label_pos = {
-        "sala": (2.55, 3.7), "hall": (4.03, 1.65), "cozinha": (2.6, 6.6),
-        "lavanderia": (2.55, 8.75), "circulacao": (4.03, 7.9),
-        "q1": (6.8, 2.7), "q2": (6.8, 5.8), "banho": (6.9, 7.55),
-        "q3": (6.8, 10.6),
+        "sala": (2.50, 2.75), "cozinha": (2.6, 6.6),
+        "lavanderia": (2.55, 8.75), "circulacao": (4.03, 8.0),
+        "q1": (6.8, 1.4), "q2": (6.8, 4.6), "banho": (6.9, 7.2),
+        "q3": (6.8, 10.0),
     }
     for r in gp.ROOMS:
         lx, ly = label_pos.get(r["id"], r["label"])
@@ -1011,7 +1059,7 @@ def prancha_hidraulica():
     rows = [
         ("Água fria", "cozinha, banho, lavanderia, torneira externa"),
         ("Água quente", "cozinha e banho (solar + backup)"),
-        ("Esgoto", "vaso, lavatório, box, pia, tanque, máquina"),
+        ("Esgoto", "vaso, lavatório, box, banheira, pia, tanque, máquina"),
         ("Pluvial", "4 condutores → cisterna 5.000 L"),
         ("AC", "4 drenos 25 mm → caixa de condensado"),
         ("Gás", "fogão; abrigo ventilado na varanda"),
@@ -1207,44 +1255,61 @@ def prancha_detalhes():
 
     # ------------------------------------------------------- 3. banheiro
     x, y = 20, 240
-    detail_frame(svg, x, y, w, h, "3", "Banheiro + impermeabilização", "1:20")
-    pp = Plan(svg, scale=75, ox=x + 18, oy=y + 22, xmin=-0.1, ymax=2.2)
-    pp.rect_m(0, 0, 2.0, 1.7, fill="#eef0ea", stroke=INK, sw=0.4)
-    for xx, yy2, ww, hh in [(0, 0, 2.0, 0.12), (0, 1.58, 2.0, 0.12),
-                            (0, 0, 0.12, 1.7), (1.88, 0, 0.12, 1.7)]:
+    detail_frame(svg, x, y, w, h, "3", "Banheiro + impermeabilização", "1:25")
+    pp = Plan(svg, scale=40, ox=x + 20, oy=y + 30, xmin=-0.05, ymax=2.58)
+    # piso e paredes 3,64 x 2,50
+    pp.rect_m(0, 0, 3.64, 2.50, fill="#eef0ea", stroke=INK, sw=0.4)
+    for xx, yy2, ww, hh in [(0, 0, 3.64, 0.14), (0, 2.36, 3.64, 0.14),
+                            (0, 0, 0.14, 2.50), (3.50, 0, 0.14, 2.50)]:
         pp.rect_m(xx, yy2, ww, hh, fill=WALL, stroke=WALL, sw=0.1)
-    pp.rect_m(1.0, 0.55, 0.9, 1.0, fill="none", stroke=GLASS, sw=0.45)
-    pp.line_m(1.0, 0.55, 1.9, 1.55, stroke=GLASS, sw=0.2, dash="0.8 0.6")
-    pp.circle_m(1.75, 1.38, 0.08, fill=SEWER)
-    pp.rect_m(0.35, 0.30, 0.40, 0.58, fill="#f7f2e7", stroke=LINE, sw=0.3)
-    pp.circle_m(0.55, 0.48, 0.15, fill="none", stroke=LINE, sw=0.25)
-    pp.rect_m(0.35, 1.05, 0.95, 0.40, fill="#f7f2e7", stroke=LINE, sw=0.3)
-    pp.circle_m(0.80, 1.25, 0.14, fill="none", stroke=GLASS, sw=0.25)
-    for sx, sy in [(0.7, 0.7), (0.9, 0.9), (1.1, 1.1)]:
-        pp.line_m(sx, sy, 1.65, 1.30, stroke=RAIN, sw=0.2)
-    pp.text_m(0.95, 1.05, "1%", size=1.4, fill=RAIN, family=MONO, halo=True)
-    pp.text_m(1.35, 1.25, "ralo", size=1.2, fill=SEWER, family=MONO, halo=True)
-    pp.text_m(1.45, 0.15, "BOX", size=1.3, anchor="middle", fill=GLASS,
+    # banheira 1,75 x 0,80
+    pp.rect_m(1.55, 1.55, 1.75, 0.80, fill="#f7f2e7", stroke=LINE, sw=0.35)
+    pp.rect_m(1.60, 1.60, 1.65, 0.70, fill="none", stroke=GLASS, sw=0.22)
+    # box 1,20 x 1,20
+    pp.rect_m(2.30, 0.20, 1.20, 1.20, fill="none", stroke=GLASS, sw=0.5)
+    pp.line_m(2.30, 0.20, 3.50, 1.40, stroke=GLASS, sw=0.2, dash="0.8 0.6")
+    # vaso
+    pp.rect_m(1.82, 0.20, 0.42, 0.60, fill="#f7f2e7", stroke=LINE, sw=0.3)
+    pp.circle_m(2.03, 0.38, 0.14, fill="none", stroke=LINE, sw=0.25)
+    # bancada dupla
+    pp.rect_m(0.20, 0.15, 1.55, 0.45, fill="#f7f2e7", stroke=LINE, sw=0.3)
+    pp.circle_m(0.55, 0.37, 0.13, fill="none", stroke=GLASS, sw=0.25)
+    pp.circle_m(1.30, 0.37, 0.13, fill="none", stroke=GLASS, sw=0.25)
+    # porta e janela alta
+    pp.rect_m(0.0, 1.00, 0.14, 0.90, fill=PAPER, stroke=INK, sw=0.25)
+    pp.line_m(0.14, 1.00, 0.90, 1.45, stroke=DIM, sw=0.35)
+    pp.line_m(0.14, 1.90, 0.90, 1.90, stroke=DIM, sw=0.2, dash="0.8 0.6")
+    pp.rect_m(3.50, 1.55, 0.14, 0.70, fill=GLASS, stroke=INK, sw=0.22)
+    # caimento
+    for sx, sy in [(0.9, 0.9), (1.5, 0.8), (2.0, 0.7)]:
+        pp.line_m(sx, sy, 3.20, 0.45, stroke=RAIN, sw=0.2)
+    pp.text_m(2.10, 1.15, "1%", size=1.3, fill=RAIN, family=MONO, halo=True)
+    pp.text_m(2.42, 1.95, "BANHEIRA 1,75 x 0,80", size=1.05, anchor="middle",
+              fill=DIM, family=MONO, halo=True)
+    pp.text_m(2.90, 1.05, "BOX", size=1.2, anchor="middle", fill=GLASS,
               weight=700, halo=True)
-    pp.text_m(0.55, 0.78, "VASO", size=1.2, anchor="middle", fill=DIM,
+    pp.text_m(2.03, 0.86, "VASO", size=1.05, anchor="middle", fill=DIM,
               family=MONO, halo=True)
-    pp.text_m(0.80, 1.52, "BANCADA", size=1.2, anchor="middle", fill=DIM,
+    pp.text_m(0.98, 0.68, "BANCADA DUPLA", size=1.0, anchor="middle", fill=DIM,
               family=MONO, halo=True)
+    pp.text_m(3.25, 2.05, "JANELA", size=1.0, anchor="end", fill=GLASS,
+              family=MONO, halo=True)
+    pp.text_m(0.55, 1.75, "PORTA", size=1.0, fill=DIM, family=MONO, halo=True)
     notes = [
-        "Impermeabilização: 1,80 m nas paredes do box e 30 cm",
-        "além; piso inteiro. Teste de lâmina de água por 72 h.",
-        "Porcelanato antiderrapante; ralo sifonado; caimento 1%.",
-        "Soleira elevada e box com vidro laminado.",
+        "Impermeabilização: piso inteiro, 1,80 m no box e 30 cm",
+        "atrás da bancada. Teste de lâmina de água por 72 h.",
+        "Porcelanato antiderrapante, ralo sifonado, caimento 1%.",
+        "Banheira com dreno e transbordador; box de vidro laminado.",
     ]
-    yy = y + 170
+    yy = y + 158
     for line in notes:
-        svg.text(x + 8, yy, line, size=1.3, fill=DIM)
+        svg.text(x + 8, yy, line, size=1.25, fill=DIM)
         yy += 4.0
 
     # --------------------------------------------------------- 4. beiral
     x, y = 210, 240
     detail_frame(svg, x, y, w, h, "4", "Beiral, calha e ventilação", "1:20")
-    sec = Sec(svg, scale=85, ox=x + 18, oy=y + 24, xmin=-0.2, zmax=2.0)
+    sec = Sec(svg, scale=85, ox=x + 10, oy=y + 26, xmin=-1.2, zmax=2.0)
     sec.rect_m(0, 0, 0.14, 1.80, fill="#e9e3d7", stroke=INK, sw=0.3)
     block_texture(sec, 0, 0, 0.14, 1.80, step=0.20)
     sec.poly_m([(-1.1, 1.55), (0.14, 1.80), (0.14, 1.98), (-1.1, 1.73)],
@@ -1329,11 +1394,17 @@ def prancha_cobertura():
                  (-1.2, 5.6), (9.6, 5.6)]:
         p.circle_m(x, y, 0.11, fill=GLASS, stroke=INK, sw=0.2)
     # clarabóia
-    p.rect_m(3.6, 5.2, 0.8, 0.8, fill="#f7f2e7", stroke=ACCENT, sw=0.45)
-    p.line_m(3.6, 5.2, 4.4, 6.0, stroke=ACCENT, sw=0.25)
-    p.line_m(3.6, 6.0, 4.4, 5.2, stroke=ACCENT, sw=0.25)
-    p.text_m(4.55, 5.45, "CLARABÓIA", size=1.5, fill=ACCENT, weight=700, halo=True)
-    p.text_m(4.55, 5.85, "0,80 × 0,80", size=1.35, fill=ACCENT, family=MONO, halo=True)
+    p.rect_m(3.45, 5.2, 0.60, 0.80, fill="#f7f2e7", stroke=ACCENT, sw=0.45)
+    p.line_m(3.45, 5.2, 4.05, 6.0, stroke=ACCENT, sw=0.25)
+    p.line_m(3.45, 6.0, 4.05, 5.2, stroke=ACCENT, sw=0.25)
+    p.text_m(4.15, 5.45, "CLARABÓIA", size=1.5, fill=ACCENT, weight=700, halo=True)
+    p.text_m(4.15, 5.85, "0,60 × 0,80", size=1.35, fill=ACCENT, family=MONO, halo=True)
+    # clarabóia sobre o pátio de entrada
+    p.rect_m(3.35, 0.5, 0.80, 1.0, fill="#f7f2e7", stroke=ACCENT, sw=0.45)
+    p.line_m(3.35, 0.5, 4.15, 1.5, stroke=ACCENT, sw=0.25)
+    p.line_m(3.35, 1.5, 4.15, 0.5, stroke=ACCENT, sw=0.25)
+    p.text_m(4.30, 0.78, "CLARABÓIA", size=1.35, fill=ACCENT, weight=700, halo=True)
+    p.text_m(4.30, 1.08, "PÁTIO 0,80 × 1,00", size=1.2, fill=ACCENT, family=MONO, halo=True)
     # solar (previsão no plano leste)
     solar = [(5.1, 1.2), (6.25, 1.2), (5.1, 3.0), (6.25, 3.0),
              (5.1, 4.8), (6.25, 4.8), (5.1, 6.6), (6.25, 6.6)]
@@ -1383,7 +1454,7 @@ def prancha_cobertura():
         ("Beiral fundos", "1,50 m"),
         ("Calhas", "chapa galv. 25 cm"),
         ("Condutores", "PVC 100 mm"),
-        ("Clarabóia", "0,80 × 0,80 m"),
+        ("Clarabóias", "0,60 × 0,80 + 0,80 × 1,00 m"),
         ("Solar (previsão)", "4 a 6 kWp"),
         ("Reserva de água", "1.000 L + cisterna 5.000 L"),
     ]
@@ -1495,6 +1566,16 @@ def prancha_implantacao():
     p.text_m(10.9, 8.2, "VARANDA", size=1.4, weight=700, fill=DIM, halo=True,
              transform=f"rotate(-90 {p.X(10.9):.3f} {p.Y(8.2):.3f})")
     p.text_m(2.4, 17.3, "VARANDA", size=1.5, weight=700, fill=DIM, halo=True)
+    # pátio de entrada rebaixado (recorte da fachada)
+    p.rect_m(5.0, 5.5, 2.0, 2.0, fill="#e7ddcb", stroke=INK, sw=0.3)
+    p.line_m(5.35, 7.5, 6.25, 7.5, stroke=WOOD, sw=0.65)
+    p.circle_m(6.55, 6.85, 0.26, fill="#c9d6bd", stroke=GREEN, sw=0.3)
+    p.circle_m(6.55, 6.85, 0.04, fill=GREEN)
+    p.rect_m(5.15, 6.0, 0.18, 1.15, fill="#f7f2e7", stroke=LINE, sw=0.22)
+    p.text_m(6.0, 6.15, "PÁTIO", size=1.35, anchor="middle", fill=ACCENT, weight=700,
+             halo=True)
+    p.text_m(6.0, 6.45, "2,00 × 2,00", size=1.0, anchor="middle", fill=ACCENT,
+             family=MONO, halo=True)
     # carport
     p.rect_m(7.0, 0.5, 3.0, 5.0, fill="#e6dccb", stroke=LINE, sw=0.3)
     p.text_m(8.5, 2.7, "CARPORT", size=1.8, anchor="middle", weight=700,
@@ -1502,11 +1583,11 @@ def prancha_implantacao():
              transform=f"rotate(-90 {p.X(8.5):.3f} {p.Y(2.7):.3f})")
     # portões / muro
     p.line_m(0, 0, 12, 0, stroke=INK, sw=1.4)
-    p.line_m(4.15, 0, 5.15, 0, stroke=PAPER, sw=1.8)
+    p.line_m(5.20, 0, 6.20, 0, stroke=PAPER, sw=1.8)
     p.line_m(7.0, 0, 10.0, 0, stroke=PAPER, sw=1.8)
-    p.rect_m(4.05, -0.18, 1.20, 0.36, fill="none", stroke=INK, sw=0.3)
+    p.rect_m(5.10, -0.18, 1.20, 0.36, fill="none", stroke=INK, sw=0.3)
     p.rect_m(6.88, -0.18, 3.24, 0.36, fill="none", stroke=INK, sw=0.3)
-    p.text_m(4.65, -0.55, "PORTÃO SOCIAL", size=1.2, anchor="middle", fill=DIM,
+    p.text_m(5.70, -0.55, "PORTÃO SOCIAL", size=1.2, anchor="middle", fill=DIM,
              family=MONO, halo=True)
     p.text_m(8.5, -0.55, "PORTÃO VEICULAR 3,00", size=1.2, anchor="middle",
              fill=DIM, family=MONO, halo=True)
@@ -1515,8 +1596,8 @@ def prancha_implantacao():
     p.line_m(12, 0, 12, 24, stroke=INK, sw=0.9)
     p.line_m(0, 24, 12, 24, stroke=INK, sw=0.9)
     # caminho de pedestres
-    p.rect_m(4.15, 0.3, 1.0, 3.0, fill="#ded3c1", stroke="none")
-    p.rect_m(4.15, 3.3, 1.0, 2.2, fill="#d9cdbb", stroke="none")
+    p.rect_m(5.35, 0.3, 1.0, 3.0, fill="#ded3c1", stroke="none")
+    p.rect_m(5.35, 3.3, 1.0, 2.2, fill="#d9cdbb", stroke="none")
     # jardim de chuva
     p.poly_m([(0.5, 0.5), (3.0, 0.5), (3.3, 2.9), (0.5, 3.0)],
              fill="#dbe4d2", stroke=GREEN, sw=0.3, dash="1.4 0.9")
@@ -1584,8 +1665,9 @@ def prancha_implantacao():
              size=1.7, fill=DIM)
     rows = [
         ("Área do terreno", "288,00 m²"),
-        ("Área construída (casa)", "94,08 m²"),
+        ("Área construída (casa)", "90,08 m²"),
         ("Varanda perimetral", "60,24 m²"),
+        ("Pátio de entrada", "4,00 m²"),
         ("Carport", "15,00 m²"),
         ("Área coberta total", "169,32 m²"),
         ("Taxa de ocupação", "32,7%"),

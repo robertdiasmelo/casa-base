@@ -71,6 +71,8 @@ A impermeabilização não cola em superfície suja, solta ou úmida:
 1. **Caimento** de 1% para o ralo, feito no contrapiso.
 2. **Primer** e **membrana** em todo o piso e 30 cm das paredes.
 3. **Box:** membrana até 1,80 m; tela nos cantos e no encontro piso/parede.
+3b. **Banheira:** impermeabilizar o piso sob a banheira e 30 cm da borda; vedar o ralo e o transbordador com PU.
+3c. **Bancada dupla:** subir a membrana 30 cm atrás da bancada e selar os furos das cubas.
 4. **Ralo:** reforço com tela e colar; usar ralo com flange.
 5. **Tubos:** reforço ao redor de cada tubo; selar com PU.
 6. **Soleira:** impermeabilizar o vão; soleira com caimento para fora.

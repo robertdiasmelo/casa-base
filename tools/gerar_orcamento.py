@@ -138,7 +138,7 @@ def main():
         f.write(f"| **Total direto** | **R$ {brl(total)}** | 100% |\n")
         f.write(f"| Contingência 10% | R$ {brl(contingencia)} | |\n")
         f.write(f"| **Total geral** | **R$ {brl(geral)}** | |\n\n")
-        f.write(f"- Custo por m² da casa: **R$ {brl(geral/94.08)}/m²**\n")
+        f.write(f"- Custo por m² da casa: **R$ {brl(geral/90.08)}/m²**\n")
         f.write(f"- Custo por m² coberto: **R$ {brl(geral/169.32)}/m²**\n")
         f.write("\n> Orçamento de referência. Não inclui terreno, projeto, taxas legais, móveis, "
                 "eletrodomésticos, ar-condicionado (equipamentos) e imprevistos além da contingência.\n")
@@ -146,7 +146,7 @@ def main():
     # JSON para o site
     data = {
         "base": "dez/2026 — Sudeste",
-        "areaCasa": 94.08,
+        "areaCasa": 90.08,
         "areaCoberta": 169.32,
         "itens": rows,
         "etapas": [{"nome": k, "valor": round(v, 2), "pct": round(v/total*100, 1)}
@@ -154,7 +154,7 @@ def main():
         "totalDireto": round(total, 2),
         "contingencia": round(contingencia, 2),
         "totalGeral": round(geral, 2),
-        "custoM2Casa": round(geral/94.08, 2),
+        "custoM2Casa": round(geral/90.08, 2),
         "custoM2Coberto": round(geral/169.32, 2),
     }
     os.makedirs(os.path.join(ROOT, "site"), exist_ok=True)
@@ -163,7 +163,7 @@ def main():
 
     print(f"Total direto: R$ {total:,.2f}")
     print(f"Total geral (10%): R$ {geral:,.2f}")
-    print(f"Custo/m² casa: R$ {geral/94.08:,.2f}")
+    print(f"Custo/m² casa: R$ {geral/90.08:,.2f}")
     print(f"Custo/m² coberto: R$ {geral/169.32:,.2f}")
 
 

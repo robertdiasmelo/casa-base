@@ -57,11 +57,16 @@
 <circle cx="240.000" cy="26.000" r="2.200" fill="#6d8992" stroke="#211f1c" stroke-width="0.2"/>
 <circle cx="24.000" cy="168.000" r="2.200" fill="#6d8992" stroke="#211f1c" stroke-width="0.2"/>
 <circle cx="240.000" cy="168.000" r="2.200" fill="#6d8992" stroke="#211f1c" stroke-width="0.2"/>
-<rect x="120.000" y="160.000" width="16.000" height="16.000" rx="0" fill="#f7f2e7" stroke="#b4552d" stroke-width="0.45"/>
-<line x1="120.000" y1="176.000" x2="136.000" y2="160.000" stroke="#b4552d" stroke-width="0.25" stroke-linecap="butt"/>
-<line x1="120.000" y1="160.000" x2="136.000" y2="176.000" stroke="#b4552d" stroke-width="0.25" stroke-linecap="butt"/>
-<text x="139.000" y="171.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.5" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">CLARABÓIA</text>
-<text x="139.000" y="163.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.35" fill="#b4552d" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">0,80 × 0,80</text>
+<rect x="117.000" y="160.000" width="12.000" height="16.000" rx="0" fill="#f7f2e7" stroke="#b4552d" stroke-width="0.45"/>
+<line x1="117.000" y1="176.000" x2="129.000" y2="160.000" stroke="#b4552d" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="117.000" y1="160.000" x2="129.000" y2="176.000" stroke="#b4552d" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="131.000" y="171.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.5" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">CLARABÓIA</text>
+<text x="131.000" y="163.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.35" fill="#b4552d" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">0,60 × 0,80</text>
+<rect x="115.000" y="250.000" width="16.000" height="20.000" rx="0" fill="#f7f2e7" stroke="#b4552d" stroke-width="0.45"/>
+<line x1="115.000" y1="270.000" x2="131.000" y2="250.000" stroke="#b4552d" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="115.000" y1="250.000" x2="131.000" y2="270.000" stroke="#b4552d" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="134.000" y="264.400" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.35" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">CLARABÓIA</text>
+<text x="134.000" y="258.400" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.2" fill="#b4552d" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">PÁTIO 0,80 × 1,00</text>
 <rect x="150.000" y="223.000" width="21.000" height="33.000" rx="0" fill="none" stroke="#5b6650" stroke-width="0.3" stroke-dasharray="1.2 0.8"/>
 <line x1="151.600" y1="254.400" x2="169.400" y2="224.600" stroke="#5b6650" stroke-width="0.18" stroke-linecap="butt"/>
 <line x1="151.600" y1="224.600" x2="169.400" y2="254.400" stroke="#5b6650" stroke-width="0.18" stroke-linecap="butt"/>
@@ -142,8 +147,8 @@
 <text x="398.000" y="80.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.9" fill="#211f1c" text-anchor="end" font-weight="700" letter-spacing="0" dominant-baseline="middle">chapa galv. 25 cm</text>
 <text x="262.000" y="85.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.9" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Condutores</text>
 <text x="398.000" y="85.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.9" fill="#211f1c" text-anchor="end" font-weight="700" letter-spacing="0" dominant-baseline="middle">PVC 100 mm</text>
-<text x="262.000" y="90.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.9" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Clarabóia</text>
-<text x="398.000" y="90.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.9" fill="#211f1c" text-anchor="end" font-weight="700" letter-spacing="0" dominant-baseline="middle">0,80 × 0,80 m</text>
+<text x="262.000" y="90.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.9" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Clarabóias</text>
+<text x="398.000" y="90.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.9" fill="#211f1c" text-anchor="end" font-weight="700" letter-spacing="0" dominant-baseline="middle">0,60 × 0,80 + 0,80 × 1,00 m</text>
 <text x="262.000" y="95.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.9" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Solar (previsão)</text>
 <text x="398.000" y="95.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.9" fill="#211f1c" text-anchor="end" font-weight="700" letter-spacing="0" dominant-baseline="middle">4 a 6 kWp</text>
 <text x="262.000" y="100.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.9" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Reserva de água</text>

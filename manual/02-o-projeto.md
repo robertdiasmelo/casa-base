@@ -59,25 +59,26 @@ O ponto de partida foi a planta do vídeo de referência: sala, cozinha, banheir
 
 | Ambiente | Área | Dimensões |
 |---|---:|---|
-| Sala + hall | 17,51 m² | 3,30 × 4,80 m + hall 0,90 × 1,86 m |
+| Sala + hall | 15,39 m² | 3,30 × 4,80 m |
 | Cozinha | 10,56 m² | 3,30 × 3,20 m |
 | Lavanderia | 8,71 m² | 3,30 × 2,64 m |
-| Circulação | 8,15 m² | 0,90 × 9,06 m |
-| Quarto 1 | 10,92 m² | 3,64 × 3,00 m |
-| Quarto 2 | 10,92 m² | 3,64 × 3,00 m |
-| Banheiro | 6,19 m² | 3,64 × 1,70 m |
-| Quarto 3 | 10,19 m² | 3,64 × 2,80 m |
-| **Área útil** | **83,15 m²** | |
-| Paredes | 10,93 m² | |
-| **Área construída** | **94,08 m²** | |
+| Circulação | 8,33 m² | 0,90 × 9,06 m |
+| Quarto 1 | 9,20 m² | 3,64 × 2,90 m (com recorte do pátio) |
+| Quarto 2 | 9,46 m² | 3,64 × 2,60 m |
+| Banheiro | 9,10 m² | 3,64 × 2,50 m |
+| Quarto 3 | 9,10 m² | 3,64 × 2,50 m |
+| **Área útil** | **79,85 m²** | |
+| Paredes | 10,23 m² | |
+| **Área construída** | **90,08 m²** | |
 | Varanda | 60,24 m² | 2,20 m frente / 1,20 m lados / 1,50 m fundo |
 | Carport | 15,00 m² | 3,00 × 5,00 m |
+| Pátio de entrada | 4,00 m² | 2,00 × 2,00 m (recorte coberto) |
 | **Área coberta total** | **169,32 m²** | |
 
 ### O que mudou em relação à referência
 
 - **Corredor com 0,90 m** em vez de 1,00 m: ganho de 10 cm nos quartos, sem perder circulação.
-- **Banheiro com 1,70 m de profundidade e janela alta**: ventilação e luz natural, sem perder privacidade.
+- **Banheiro com 2,50 m de profundidade, banheira, box de 1,20 × 1,20 m e bancada dupla**: conforto de suíte em uma casa econômica, com janela alta para luz e privacidade.
 - **Lavanderia com porta para o quintal**: roupa, freezer, despensa e acesso à cisterna.
 - **Cozinha com abertura de 1,60 m para a sala**: luz e convivência; porta de correr opcional para conter cheiro.
 - **Varanda perimetral**: protege as paredes, sombreia as janelas e vira área de estar.
@@ -221,7 +222,7 @@ A casa agrupa cozinha, lavanderia e banheiro no mesmo lado para reduzir tubulaç
 
 ### Quanto custa projetar
 
-Para uma casa simples de 94 m², uma referência de mercado:
+Para uma casa simples de 90 m², uma referência de mercado:
 
 - **arquitetônico + executivo:** 2% a 4% do custo da obra;
 - **estrutural:** 0,8% a 1,5%;

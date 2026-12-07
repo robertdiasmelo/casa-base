@@ -25,7 +25,7 @@ Um lote bom não é o mais barato. É o que combina:
 
 A implantação deste anteprojeto foi desenhada para um lote plano de 12 × 24 m, frente sul, com:
 
-- casa de **94,08 m²**;
+- casa de **90,08 m²**;
 - varanda perimetral de **60,24 m²**;
 - carport de **15,00 m²**;
 - **área coberta total de 169,32 m²** (58,8% do lote);

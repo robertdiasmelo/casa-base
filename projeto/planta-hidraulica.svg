@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="594mm" viewBox="0 0 420 594" preserveAspectRatio="xMidYMid meet">
 <style>text{white-space:pre} .dim{font-family:'IBM Plex Mono', 'Courier New', monospace}</style>
-<defs><pattern id="p1" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="3.4" stroke="#d9cdb9" stroke-width="0.25"/></pattern><pattern id="p2" width="3.2" height="3.2" patternUnits="userSpaceOnUse"><path d="M 3.2 0 L 0 0 0 3.2" fill="none" stroke="#d5c8b3" stroke-width="0.25"/></pattern></defs>
+<defs><pattern id="p1" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="3.4" stroke="#d9cdb9" stroke-width="0.25"/></pattern><pattern id="p2" width="3.2" height="3.2" patternUnits="userSpaceOnUse"><path d="M 3.2 0 L 0 0 0 3.2" fill="none" stroke="#d5c8b3" stroke-width="0.25"/></pattern><pattern id="p3" width="2.4" height="2.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="2.4" stroke="#c9bda9" stroke-width="0.25"/></pattern></defs>
 <rect x="0" y="0" width="420" height="594" fill="#f6f1e7"/>
 <rect x="24.000" y="278.000" width="128.000" height="44.000" rx="0" fill="url(#p1)" stroke="none" stroke-width="0.3" opacity="0.55"/>
 <rect x="212.000" y="278.000" width="28.000" height="44.000" rx="0" fill="url(#p1)" stroke="none" stroke-width="0.3" opacity="0.55"/>
@@ -11,22 +11,27 @@
 <rect x="152.000" y="278.000" width="60.000" height="100.000" rx="0" fill="url(#p2)" stroke="none" stroke-width="0.3" opacity="0.55"/>
 <rect x="48.000" y="54.000" width="168.000" height="224.000" rx="0" fill="#fbf8f1" stroke="none" stroke-width="0.3"/>
 <rect x="50.800" y="56.800" width="66.000" height="52.800" rx="0" fill="#eef0ea" stroke="none" stroke-width="0.3"/>
-<rect x="140.400" y="115.600" width="72.800" height="34.000" rx="0" fill="#eef0ea" stroke="none" stroke-width="0.3"/>
+<rect x="140.400" y="109.600" width="72.800" height="50.000" rx="0" fill="#eef0ea" stroke="none" stroke-width="0.3"/>
+<rect x="112.000" y="238.000" width="40.000" height="40.000" rx="0" fill="url(#p3)" stroke="none" stroke-width="0.3" opacity="0.8"/>
 <rect x="48.000" y="54.000" width="168.000" height="224.000" rx="0" fill="none" stroke="#211f1c" stroke-width="0.25"/>
 <rect x="24.000" y="24.000" width="216.000" height="298.000" rx="0" fill="none" stroke="#6d6357" stroke-width="0.25" stroke-dasharray="2.4 1.6"/>
 <rect x="152.000" y="278.000" width="60.000" height="100.000" rx="0" fill="none" stroke="#6d6357" stroke-width="0.25" stroke-dasharray="2.4 1.6"/>
-<rect x="48.000" y="275.200" width="168.000" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="48.000" y="275.200" width="64.000" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="152.000" y="275.200" width="64.000" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
 <rect x="48.000" y="54.000" width="168.000" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
 <rect x="48.000" y="54.000" width="2.800" height="224.000" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
 <rect x="213.200" y="54.000" width="2.800" height="224.000" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
 <rect x="50.800" y="176.400" width="66.000" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
 <rect x="50.800" y="109.600" width="66.000" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
 <rect x="116.800" y="56.800" width="2.800" height="181.200" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
-<rect x="137.600" y="56.800" width="2.800" height="218.400" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
-<rect x="140.400" y="212.400" width="72.800" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
-<rect x="140.400" y="149.600" width="72.800" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
-<rect x="140.400" y="112.800" width="72.800" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
-<rect x="95.000" y="275.200" width="18.000" height="2.800" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="137.600" y="56.800" width="2.800" height="181.200" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="140.400" y="214.400" width="72.800" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="140.400" y="159.600" width="72.800" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="140.400" y="106.800" width="72.800" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="112.000" y="235.200" width="40.000" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="112.000" y="238.000" width="2.800" height="40.000" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="149.200" y="238.000" width="2.800" height="40.000" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="119.000" y="235.200" width="18.000" height="2.800" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
 <rect x="56.000" y="275.200" width="34.000" height="2.800" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
 <rect x="60.000" y="54.000" width="18.000" height="2.800" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
 <rect x="84.000" y="54.000" width="24.000" height="2.800" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
@@ -35,20 +40,21 @@
 <rect x="48.000" y="242.000" width="2.800" height="24.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
 <rect x="48.000" y="132.000" width="2.800" height="30.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
 <rect x="48.000" y="74.000" width="2.800" height="20.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
-<rect x="213.200" y="230.000" width="2.800" height="36.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
-<rect x="213.200" y="170.000" width="2.800" height="36.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
-<rect x="213.200" y="126.000" width="2.800" height="16.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="213.200" y="234.000" width="2.800" height="32.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="213.200" y="174.000" width="2.800" height="32.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="213.200" y="132.000" width="2.800" height="20.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
 <rect x="213.200" y="70.000" width="2.800" height="32.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
 <rect x="78.000" y="176.400" width="32.000" height="2.800" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
 <rect x="96.000" y="109.600" width="16.000" height="2.800" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
-<rect x="137.600" y="220.000" width="2.800" height="18.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
-<rect x="137.600" y="176.000" width="2.800" height="18.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
-<rect x="137.600" y="126.000" width="2.800" height="16.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
-<rect x="137.600" y="84.000" width="2.800" height="18.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
-<line x1="95.000" y1="278.000" x2="95.000" y2="275.200" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
-<line x1="113.000" y1="278.000" x2="113.000" y2="275.200" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
-<line x1="95.800" y1="275.200" x2="95.800" y2="258.800" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
-<path d="M 112.200 275.200 A 16.400 16.400 0 0 0 95.800 258.800" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
+<rect x="116.800" y="210.000" width="2.800" height="24.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="137.600" y="218.000" width="2.800" height="18.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="137.600" y="184.000" width="2.800" height="18.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="137.600" y="132.000" width="2.800" height="18.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="137.600" y="82.000" width="2.800" height="18.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<line x1="119.000" y1="238.000" x2="119.000" y2="235.200" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="137.000" y1="238.000" x2="137.000" y2="235.200" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="119.800" y1="235.200" x2="119.800" y2="218.800" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<path d="M 136.200 235.200 A 16.400 16.400 0 0 0 119.800 218.800" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
 <line x1="56.000" y1="278.000" x2="56.000" y2="275.200" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
 <line x1="90.000" y1="278.000" x2="90.000" y2="275.200" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
 <line x1="56.000" y1="277.300" x2="90.000" y2="277.300" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
@@ -94,23 +100,23 @@
 <line x1="50.100" y1="94.000" x2="50.100" y2="74.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
 <line x1="49.400" y1="92.400" x2="49.400" y2="75.600" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
 <line x1="213.200" y1="266.000" x2="216.000" y2="266.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
-<line x1="213.200" y1="230.000" x2="216.000" y2="230.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
-<line x1="213.900" y1="266.000" x2="213.900" y2="230.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
-<line x1="214.600" y1="266.000" x2="214.600" y2="230.000" stroke="#6d8992" stroke-width="0.38" stroke-linecap="butt"/>
-<line x1="215.300" y1="266.000" x2="215.300" y2="230.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
-<line x1="214.600" y1="264.400" x2="214.600" y2="231.600" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
+<line x1="213.200" y1="234.000" x2="216.000" y2="234.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="213.900" y1="266.000" x2="213.900" y2="234.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="214.600" y1="266.000" x2="214.600" y2="234.000" stroke="#6d8992" stroke-width="0.38" stroke-linecap="butt"/>
+<line x1="215.300" y1="266.000" x2="215.300" y2="234.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="214.600" y1="264.400" x2="214.600" y2="235.600" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
 <line x1="213.200" y1="206.000" x2="216.000" y2="206.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
-<line x1="213.200" y1="170.000" x2="216.000" y2="170.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
-<line x1="213.900" y1="206.000" x2="213.900" y2="170.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
-<line x1="214.600" y1="206.000" x2="214.600" y2="170.000" stroke="#6d8992" stroke-width="0.38" stroke-linecap="butt"/>
-<line x1="215.300" y1="206.000" x2="215.300" y2="170.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
-<line x1="214.600" y1="204.400" x2="214.600" y2="171.600" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
-<line x1="213.200" y1="142.000" x2="216.000" y2="142.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
-<line x1="213.200" y1="126.000" x2="216.000" y2="126.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
-<line x1="213.900" y1="142.000" x2="213.900" y2="126.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
-<line x1="214.600" y1="142.000" x2="214.600" y2="126.000" stroke="#6d8992" stroke-width="0.38" stroke-linecap="butt"/>
-<line x1="215.300" y1="142.000" x2="215.300" y2="126.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
-<line x1="214.600" y1="140.400" x2="214.600" y2="127.600" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
+<line x1="213.200" y1="174.000" x2="216.000" y2="174.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="213.900" y1="206.000" x2="213.900" y2="174.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="214.600" y1="206.000" x2="214.600" y2="174.000" stroke="#6d8992" stroke-width="0.38" stroke-linecap="butt"/>
+<line x1="215.300" y1="206.000" x2="215.300" y2="174.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="214.600" y1="204.400" x2="214.600" y2="175.600" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
+<line x1="213.200" y1="152.000" x2="216.000" y2="152.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="213.200" y1="132.000" x2="216.000" y2="132.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="213.900" y1="152.000" x2="213.900" y2="132.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="214.600" y1="152.000" x2="214.600" y2="132.000" stroke="#6d8992" stroke-width="0.38" stroke-linecap="butt"/>
+<line x1="215.300" y1="152.000" x2="215.300" y2="132.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="214.600" y1="150.400" x2="214.600" y2="133.600" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
 <line x1="213.200" y1="102.000" x2="216.000" y2="102.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
 <line x1="213.200" y1="70.000" x2="216.000" y2="70.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
 <line x1="213.900" y1="102.000" x2="213.900" y2="70.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
@@ -125,22 +131,26 @@
 <line x1="112.000" y1="112.400" x2="112.000" y2="109.600" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
 <line x1="96.800" y1="109.600" x2="96.800" y2="93.200" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
 <path d="M 113.200 109.600 A 16.400 16.400 0 0 0 96.800 93.200" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
-<line x1="137.600" y1="238.000" x2="140.400" y2="238.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
-<line x1="137.600" y1="220.000" x2="140.400" y2="220.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
-<line x1="140.400" y1="237.200" x2="156.800" y2="237.200" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
-<path d="M 140.400 220.800 A 16.400 16.400 0 0 1 156.800 237.200" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
-<line x1="137.600" y1="194.000" x2="140.400" y2="194.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
-<line x1="137.600" y1="176.000" x2="140.400" y2="176.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
-<line x1="140.400" y1="193.200" x2="156.800" y2="193.200" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
-<path d="M 140.400 176.800 A 16.400 16.400 0 0 1 156.800 193.200" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
-<line x1="137.600" y1="142.000" x2="140.400" y2="142.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
-<line x1="137.600" y1="126.000" x2="140.400" y2="126.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
-<line x1="140.400" y1="141.200" x2="156.800" y2="141.200" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
-<path d="M 140.400 124.800 A 16.400 16.400 0 0 1 156.800 141.200" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
-<line x1="137.600" y1="102.000" x2="140.400" y2="102.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
-<line x1="137.600" y1="84.000" x2="140.400" y2="84.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
-<line x1="140.400" y1="101.200" x2="156.800" y2="101.200" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
-<path d="M 140.400 84.800 A 16.400 16.400 0 0 1 156.800 101.200" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
+<line x1="116.800" y1="234.000" x2="119.600" y2="234.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="116.800" y1="210.000" x2="119.600" y2="210.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="117.780" y1="233.000" x2="117.780" y2="221.520" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<line x1="118.704" y1="222.480" x2="118.704" y2="211.000" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<line x1="137.600" y1="236.000" x2="140.400" y2="236.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="137.600" y1="218.000" x2="140.400" y2="218.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="140.400" y1="235.200" x2="156.800" y2="235.200" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<path d="M 140.400 218.800 A 16.400 16.400 0 0 1 156.800 235.200" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
+<line x1="137.600" y1="202.000" x2="140.400" y2="202.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="137.600" y1="184.000" x2="140.400" y2="184.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="140.400" y1="201.200" x2="156.800" y2="201.200" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<path d="M 140.400 184.800 A 16.400 16.400 0 0 1 156.800 201.200" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
+<line x1="137.600" y1="150.000" x2="140.400" y2="150.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="137.600" y1="132.000" x2="140.400" y2="132.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="140.400" y1="149.200" x2="156.800" y2="149.200" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<path d="M 140.400 132.800 A 16.400 16.400 0 0 1 156.800 149.200" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
+<line x1="137.600" y1="100.000" x2="140.400" y2="100.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="137.600" y1="82.000" x2="140.400" y2="82.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="140.400" y1="99.200" x2="156.800" y2="99.200" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<path d="M 140.400 82.800 A 16.400 16.400 0 0 1 156.800 99.200" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
 <circle cx="80.000" cy="82.000" r="10.400" fill="#e3eef0" stroke="#2f6f7a" stroke-width="0.5"/>
 <text x="80.000" y="82.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.4" fill="#2f6f7a" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">1.000 L</text>
 <text x="80.000" y="98.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.2" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">CAIXA D&#x27;ÁGUA</text>
@@ -169,13 +179,13 @@
 <line x1="112.000" y1="116.000" x2="106.000" y2="116.000" stroke="#b4552d" stroke-width="0.45" stroke-linecap="butt" stroke-dasharray="1.4 0.9"/>
 <line x1="106.000" y1="116.000" x2="106.000" y2="124.000" stroke="#b4552d" stroke-width="0.45" stroke-linecap="butt" stroke-dasharray="1.4 0.9"/>
 <text x="115.000" y="111.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.0" fill="#b4552d" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">AQ</text>
-<line x1="176.000" y1="128.000" x2="148.000" y2="128.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
-<line x1="148.000" y1="128.000" x2="134.000" y2="108.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
+<line x1="170.200" y1="151.000" x2="148.000" y2="151.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
+<line x1="148.000" y1="151.000" x2="134.000" y2="108.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
 <line x1="134.000" y1="108.000" x2="128.000" y2="48.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
-<line x1="202.000" y1="138.000" x2="176.000" y2="138.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
-<line x1="176.000" y1="138.000" x2="176.000" y2="128.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
-<line x1="156.000" y1="142.000" x2="148.000" y2="142.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
-<line x1="148.000" y1="142.000" x2="148.000" y2="128.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
+<line x1="202.000" y1="142.000" x2="176.000" y2="142.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
+<line x1="176.000" y1="142.000" x2="176.000" y2="151.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
+<line x1="160.000" y1="117.000" x2="148.000" y2="117.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
+<line x1="148.000" y1="117.000" x2="148.000" y2="151.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
 <line x1="58.000" y1="144.000" x2="54.000" y2="144.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
 <line x1="54.000" y1="144.000" x2="54.000" y2="48.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
 <line x1="54.000" y1="48.000" x2="88.000" y2="48.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
@@ -184,6 +194,8 @@
 <line x1="78.000" y1="68.000" x2="78.000" y2="48.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
 <line x1="168.000" y1="120.000" x2="168.000" y2="114.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
 <line x1="168.000" y1="114.000" x2="168.000" y2="106.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
+<line x1="200.000" y1="122.000" x2="200.000" y2="114.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
+<line x1="200.000" y1="114.000" x2="168.000" y2="114.000" stroke="#7a5a3e" stroke-width="0.55" stroke-linecap="butt"/>
 <circle cx="58.000" cy="48.000" r="5.200" fill="#f0e6d6" stroke="#7a5a3e" stroke-width="0.4"/>
 <text x="58.000" y="48.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.0" fill="#7a5a3e" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">C</text>
 <circle cx="78.000" cy="48.000" r="5.200" fill="#f0e6d6" stroke="#7a5a3e" stroke-width="0.4"/>
@@ -194,10 +206,10 @@
 <text x="59.000" y="56.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="0.95" fill="#7a5a3e" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">SABÃO</text>
 <text x="128.000" y="56.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="0.95" fill="#7a5a3e" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">INSPEÇÃO</text>
 <text x="134.000" y="74.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#7a5a3e" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round" transform="rotate(-90 134.000 74.000)">→ FOSSA / FILTRO (IMPLANTAÇÃO)</text>
-<line x1="209.000" y1="248.000" x2="223.000" y2="248.000" stroke="#7b5ea7" stroke-width="0.45" stroke-linecap="butt" stroke-dasharray="1.0 0.7"/>
-<line x1="209.000" y1="188.000" x2="223.000" y2="188.000" stroke="#7b5ea7" stroke-width="0.45" stroke-linecap="butt" stroke-dasharray="1.0 0.7"/>
-<line x1="209.000" y1="86.000" x2="223.000" y2="86.000" stroke="#7b5ea7" stroke-width="0.45" stroke-linecap="butt" stroke-dasharray="1.0 0.7"/>
-<line x1="223.000" y1="248.000" x2="223.000" y2="50.000" stroke="#7b5ea7" stroke-width="0.45" stroke-linecap="butt" stroke-dasharray="1.0 0.7"/>
+<line x1="209.000" y1="262.000" x2="223.000" y2="262.000" stroke="#7b5ea7" stroke-width="0.45" stroke-linecap="butt" stroke-dasharray="1.0 0.7"/>
+<line x1="209.000" y1="204.000" x2="223.000" y2="204.000" stroke="#7b5ea7" stroke-width="0.45" stroke-linecap="butt" stroke-dasharray="1.0 0.7"/>
+<line x1="209.000" y1="100.000" x2="223.000" y2="100.000" stroke="#7b5ea7" stroke-width="0.45" stroke-linecap="butt" stroke-dasharray="1.0 0.7"/>
+<line x1="223.000" y1="262.000" x2="223.000" y2="50.000" stroke="#7b5ea7" stroke-width="0.45" stroke-linecap="butt" stroke-dasharray="1.0 0.7"/>
 <circle cx="223.000" cy="46.000" r="4.400" fill="#eee6f4" stroke="#7b5ea7" stroke-width="0.4"/>
 <text x="223.000" y="46.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="0.95" fill="#7b5ea7" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">CD</text>
 <text x="217.000" y="148.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.0" fill="#7b5ea7" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round" transform="rotate(-90 217.000 148.000)">DRENO AC 25 mm — 1%</text>
@@ -214,22 +226,21 @@
 <circle cx="50.000" cy="56.000" r="3.200" fill="#dce8ef" stroke="#4a7fa5" stroke-width="0.4"/>
 <circle cx="214.000" cy="56.000" r="3.200" fill="#dce8ef" stroke="#4a7fa5" stroke-width="0.4"/>
 <text x="55.000" y="61.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.0" fill="#4a7fa5" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round" transform="rotate(-90 55.000 61.000)">PLUVIAL → CISTERNA</text>
-<text x="99.000" y="204.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.0" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.22" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">SALA</text>
-<text x="128.600" y="245.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.6" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.22" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">HALL</text>
+<text x="98.000" y="223.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.0" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.22" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">SALA</text>
 <text x="100.000" y="146.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.0" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.22" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">COZINHA</text>
 <text x="99.000" y="103.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.0" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.22" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">LAVANDERIA</text>
-<text x="128.600" y="120.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.0" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.22" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">CIRCULAÇÃO</text>
-<text x="184.000" y="224.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.0" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.22" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">QUARTO 1</text>
-<text x="184.000" y="162.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.0" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.22" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">QUARTO 2</text>
-<text x="186.000" y="127.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.0" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.22" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">BANHEIRO</text>
-<text x="184.000" y="66.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.0" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.22" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">QUARTO 3</text>
+<text x="128.600" y="118.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.0" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.22" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">CIRCULAÇÃO</text>
+<text x="184.000" y="250.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.0" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.22" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">QUARTO 1</text>
+<text x="184.000" y="186.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.0" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.22" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">QUARTO 2</text>
+<text x="186.000" y="134.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.0" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.22" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">BANHEIRO</text>
+<text x="184.000" y="78.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.0" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.22" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">QUARTO 3</text>
 <text x="262.000" y="28.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.3" fill="#211f1c" text-anchor="start" font-weight="700" letter-spacing="0.3" dominant-baseline="middle">QUADRO DE PONTOS</text>
 <text x="262.000" y="35.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.6" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">Água fria</text>
 <text x="286.000" y="35.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">cozinha, banho, lavanderia, torneira externa</text>
 <text x="262.000" y="41.500" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.6" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">Água quente</text>
 <text x="286.000" y="41.500" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">cozinha e banho (solar + backup)</text>
 <text x="262.000" y="48.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.6" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">Esgoto</text>
-<text x="286.000" y="48.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">vaso, lavatório, box, pia, tanque, máquina</text>
+<text x="286.000" y="48.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">vaso, lavatório, box, banheira, pia, tanque, máquina</text>
 <text x="262.000" y="54.500" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.6" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">Pluvial</text>
 <text x="286.000" y="54.500" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">4 condutores → cisterna 5.000 L</text>
 <text x="262.000" y="61.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.6" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">AC</text>

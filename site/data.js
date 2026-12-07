@@ -2,7 +2,7 @@
 
 const CASA = {
   nome: "Casa Base",
-  area: 94.08,
+  area: 90.08,
   areaCoberta: 169.32,
   varanda: 60.24,
   carport: 15.0,
@@ -23,26 +23,28 @@ const CASA = {
 };
 
 const ROOMS = [
-  { id: "sala", nome: "Sala + hall", area: "17,51 m²", dims: "3,30 × 4,80 m", icon: "sofa",
+  { id: "sala", nome: "Sala + hall", area: "15,39 m²", dims: "3,30 × 4,80 m", icon: "sofa",
     nota: "Abertura ampla para a cozinha, janela para a varanda, TV na parede da circulação. Preveja 4 tomadas, ponto de rede, ventilador de teto e infra de AC na parede oeste." },
   { id: "cozinha", nome: "Cozinha", area: "10,56 m²", dims: "3,30 × 3,20 m", icon: "pan",
     nota: "Bancada em L, pia sob a janela oeste, fogão na bancada norte, geladeira junto à circulação. Circuito dedicado para forno/micro-ondas, exaustor e gás." },
   { id: "lavanderia", nome: "Lavanderia", area: "8,71 m²", dims: "3,30 × 2,64 m", icon: "wash",
     nota: "Máquina, tanque, freezer e despensa. Porta para o quintal, janela alta, caixa de sabão e ponto para pressurizador. A caixa d'água fica sobre esta laje." },
-  { id: "q1", nome: "Quarto 1", area: "10,92 m²", dims: "3,64 × 3,00 m", icon: "bed",
+  { id: "q1", nome: "Quarto 1", area: "9,20 m²", dims: "3,64 × 2,90 m (recorte do pátio)", icon: "bed",
     nota: "Cama de casal, armário e escrivaninha. Janela leste, ventilador de teto e infra de AC acima da janela. Quatro tomadas e ponto de TV/rede." },
-  { id: "q2", nome: "Quarto 2", area: "10,92 m²", dims: "3,64 × 3,00 m", icon: "bed",
+  { id: "q2", nome: "Quarto 2", area: "9,46 m²", dims: "3,64 × 2,60 m", icon: "bed",
     nota: "Cama de casal, armário e circulação. Janela leste, ventilador e infra de AC. Boa opção para quarto do casal por ficar no meio da casa, mais silencioso." },
-  { id: "q3", nome: "Quarto 3", area: "10,19 m²", dims: "3,64 × 2,80 m", icon: "bed",
+  { id: "q3", nome: "Quarto 3", area: "9,10 m²", dims: "3,64 × 2,50 m", icon: "bed",
     nota: "Cama de casal ou duas solteiras. Janela leste e janela de fundo, ventilação cruzada. Infra de AC e armário na parede de fundo." },
-  { id: "banho", nome: "Banheiro", area: "6,19 m²", dims: "3,64 × 1,70 m", icon: "drop",
-    nota: "Box 1,00 × 1,20 m, vaso, bancada e janela alta. Impermeabilização até 1,80 m no box, caimento de 1%, ralo sifonado e exaustor." },
-  { id: "circulacao", nome: "Circulação", area: "8,15 m²", dims: "0,90 × 9,06 m", icon: "arrow",
+  { id: "banho", nome: "Banheiro", area: "9,10 m²", dims: "3,64 × 2,50 m", icon: "drop",
+    nota: "Banheira 1,75 × 0,80 m, box 1,20 × 1,20 m, vaso, bancada dupla e janela alta. Impermeabilização até 1,80 m no box, caimento de 1%, ralo sifonado e exaustor." },
+  { id: "circulacao", nome: "Circulação", area: "8,33 m²", dims: "0,90 × 9,06 m", icon: "arrow",
     nota: "Espinha da casa, com clarabóia e porta para os fundos. Luz e ventilação no centro; tomadas para aspirador e luz three-way." },
   { id: "varanda", nome: "Varanda", area: "60,24 m²", dims: "2,20 m frente / 1,20 m lados / 1,50 m fundo", icon: "sun",
     nota: "Protege as paredes, sombreia as janelas e vira sala externa. Piso de concreto ou lajota, pontos de luz, tomadas, ventilador e espaço para rede/mesa." },
   { id: "carport", nome: "Carport", area: "15,00 m²", dims: "3,00 × 5,00 m", icon: "car",
-    nota: "Telheiro independente, mais baixo que a empena. Piso de concreto, luz, tomada, ponto para portão automático e previsão para carro elétrico." },
+    nota: "Telheiro independente, mais baixo que a empena. Piso de concreto, luz, tomada, ponto para portão automático e previsão para carro elétrico. Também funciona como terraço coberto." },
+  { id: "patio", nome: "Pátio de entrada", area: "4,00 m²", dims: "2,00 × 2,00 m", icon: "tree",
+    nota: "Recorte coberto na fachada, com clarabóia, árvore, banco e piso contínuo. Protege a porta da chuva, cria privacidade e transforma a entrada em espaço utilizável." },
 ];
 
 const CHAPTERS = [
@@ -259,7 +261,7 @@ const ORCAMENTO = {
   totalDireto: 292047.0,
   contingencia: 29204.7,
   totalGeral: 321251.7,
-  custoM2: 3414.67,
+  custoM2: 3566.29,
   etapas: [
     { nome: "Preliminares", valor: 14960.0, pct: 5.1 },
     { nome: "Fundação", valor: 36030.0, pct: 12.3 },

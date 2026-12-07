@@ -171,17 +171,18 @@ Menos é mais. Uma casa com cinco tipos de piso, três tons de madeira e quatro 
 
 ## Banheiro
 
-- box de vidro laminado;
+- box de vidro laminado com 1,20 × 1,20 m;
+- banheira de 1,75 × 0,80 m com dreno e selante;
 - porcelanato antiderrapante;
-- ralo sifonado;
+- ralo sifonado no box e no piso;
 - nicho para shampoo;
-- bancada com cuba;
+- bancada dupla com duas cubas;
 - espelho com iluminação;
 - exaustor;
 - barras de apoio (acessibilidade futura);
 - chuveiro com misturador.
 
-**Dica:** um banheiro de 6,2 m² com bom layout parece maior que um de 8 m² mal distribuído.
+**Dica:** o banheiro de 9,10 m² permite separar a área seca (bancada dupla) da área molhada (banheira e box) sem apertar a circulação.
 
 ## Iluminação
 

@@ -50,7 +50,7 @@ Bloco de concreto, areia, brita, madeira de reflorestamento, telha metálica, m�
 
 ### 6. Padronize
 
-Uma janela de 1,20 m repetida em três quartos é mais barata que três janelas diferentes. Um banheiro de 1,70 m de profundidade, um bloco de 14×19×39, uma porta de 0,80 m: a repetição reduz desperdício, erro e prazo.
+Uma janela de 1,20 m repetida em três quartos é mais barata que três janelas diferentes. Um banheiro de 2,50 m de profundidade, um bloco de 14×19×39, uma porta de 0,90 m: a repetição reduz desperdício, erro e prazo.
 
 ### 7. Desenhe para o clima
 
@@ -88,7 +88,7 @@ A planta base veio de uma referência simples: sala, cozinha, banheiro, três qu
 | Referência | Casa Base | Por quê |
 |---|---|---|
 | Sala 3,00 m de largura | Sala + hall 17,5 m² | Entrada com dignidade, sem corredor escuro. |
-| Um banheiro pequeno | Banheiro 6,2 m² com janela alta | Conforto e ventilação. |
+| Um banheiro completo | Banheiro 9,10 m² com banheira, box e bancada dupla | Conforto, ventilação e acessibilidade. |
 | Cozinha separada | Cozinha com abertura ampla para a sala | Sensação de espaço e luz. |
 | Lavanderia ausente | Lavanderia 8,7 m² com porta para o fundo | Roupa, freezer, despensa e acesso ao quintal. |
 | Sem varanda | Varanda perimetral | Proteção das paredes, lazer e sombra. |
@@ -99,7 +99,7 @@ A planta base veio de uma referência simples: sala, cozinha, banheiro, três qu
 
 ## As três decisões que mais mudam o custo
 
-1. **Tamanho da casa.** Cada metro quadrado custa. 94 m² bem resolvidos são melhores que 130 m² mal resolvidos. A varanda é área externa e custa menos que a área interna.
+1. **Tamanho da casa.** Cada metro quadrado custa. 90 m² bem resolvidos são melhores que 130 m² mal resolvidos. A varanda é área externa e custa menos que a área interna.
 2. **Sistema estrutural.** Alvenaria estrutural com bloco de concreto é econômica e rápida, mas exige projeto e mão de obra treinada. Alvenaria convencional é mais tolerante, porém mais lenta e com mais materiais.
 3. **Nível de acabamento.** Concreto polido + bloco pintado + madeira tratada entregam uma casa bonita por uma fração do custo de porcelanato grande, gesso e marcenaria sob medida. O acabamento pode ser incremental.
 
