@@ -4,3 +4,4 @@ __pycache__/
 Thumbs.db
 site/assets/*-print.html
 videos/
+.wrangler/
