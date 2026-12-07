@@ -5,6 +5,8 @@
 > Simples não é sinônimo de improvisado.  
 > A casa mais barata é a que é pensada antes de começar.
 
+**Site publicado:** https://robertdiasmelo.github.io/casa-base/
+
 Este repositório reúne um **anteprojeto completo**, um **manual de construção** e um **aplicativo-guia** para quem quer construir a própria casa com custo-benefício — sem abrir mão de projeto, conforto, segurança e durabilidade.
 
 ---
@@ -70,14 +72,10 @@ python3 tools/gerar_orcamento.py    # orçamento CSV, resumo e JSON
 python3 tools/build_site.py         # capítulos HTML, cópias, PDFs e índice
 ```
 
-### Deploy (manual)
+### Publicação
 
-O workflow `.github/workflows/deploy.yml` está pronto, mas configurado para execução **manual** (`workflow_dispatch`) até que as credenciais existam. Configure os segredos:
-
-- `CLOUDFLARE_API_TOKEN`
-- `CLOUDFLARE_ACCOUNT_ID`
-
-O projeto Cloudflare Pages deve se chamar `casa-base`. Depois, rode o workflow em **Actions → Deploy Casa Base → Run workflow**. O deploy publica a pasta `site/`.
+- **GitHub Pages:** o workflow `.github/workflows/pages.yml` publica a pasta `site/` automaticamente a cada push na `main`. Site: https://robertdiasmelo.github.io/casa-base/
+- **Cloudflare Pages (opcional):** o workflow `.github/workflows/deploy.yml` está pronto, mas em modo manual (`workflow_dispatch`). Configure os segredos `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID` e rode em **Actions → Deploy Casa Base → Run workflow**. O projeto Cloudflare deve se chamar `casa-base`.
 
 ## Aviso importante
 
