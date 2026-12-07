@@ -76,8 +76,8 @@ python3 tools/build_site.py         # capítulos HTML, cópias, PDFs e índice
 ### Publicação
 
 - **Cloudflare Pages (principal):** https://casa-base.pages.dev/  
-  Deploy manual: `bash tools/deploy_cloudflare.sh` (usa o login do Wrangler).  
-  Deploy automático: configure os segredos `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID` no GitHub e rode o workflow manual `Deploy Casa Base (Cloudflare Pages)`.
+  Deploy automático: todo push que alterar `site/**` dispara o workflow `Deploy Casa Base (Cloudflare Pages)`. O `CLOUDFLARE_ACCOUNT_ID` já está configurado; falta apenas o secret `CLOUDFLARE_API_TOKEN`.  
+  Deploy manual (fallback): `bash tools/deploy_cloudflare.sh`.
 - **GitHub Pages (espelho):** https://robertdiasmelo.github.io/casa-base/ — publicado automaticamente a cada push na `main` pelo workflow `.github/workflows/pages.yml`.
 
 ## Aviso importante
