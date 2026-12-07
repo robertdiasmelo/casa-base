@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orçamento e cronograma — Casa Base</title>
+<meta name="description" content="Custos, cenários, fluxo de caixa, caminho crítico e controle.">
+<meta name="theme-color" content="#f4efe6">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body class="manual-body">
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Casa Base — início">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M3 15 16 4l13 11" stroke="currentColor" stroke-width="1.8"/><path d="M7 14v14h18V14" stroke="currentColor" stroke-width="1.8"/><path d="M12 28v-8h8v8" stroke="currentColor" stroke-width="1.8"/></svg></span>
+      <span class="brand-text">CASA BASE</span>
+    </a>
+    <nav class="site-nav" aria-label="Navegação principal">
+      <a href="../index.html#projeto">Projeto</a>
+      <a href="../index.html#roteiro">Roteiro</a>
+      <a href="../index.html#orcamento">Orçamento</a>
+      <a href="../index.html#materiais">Materiais</a>
+      <a href="../index.html#decisoes">Decisões</a>
+      <a href="index.html">Manual</a>
+      <a class="nav-cta" href="../index.html#roteiro">Começar</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span></button>
+  </div>
+  <nav class="mobile-nav" id="menu-mobile" aria-label="Menu mobile" hidden>
+    <a href="../index.html#projeto">Projeto</a>
+    <a href="../index.html#roteiro">Roteiro</a>
+    <a href="../index.html#orcamento">Orçamento</a>
+    <a href="../index.html#materiais">Materiais</a>
+    <a href="../index.html#decisoes">Decisões</a>
+    <a href="index.html">Manual</a>
+    <a href="../index.html#baixar">Baixar</a>
+  </nav>
+</header>
+<main>
+<section class="manual-hero">
+  <div class="wrap">
+    <p class="eyebrow"><span class="dot"></span> Manual · capítulo 03</p>
+    <h1>Orçamento e cronograma</h1>
+    <p>Custos, cenários, fluxo de caixa, caminho crítico e controle.</p>
+  </div>
+</section>
+<div class="wrap manual-layout">
+  <aside class="manual-sidebar" aria-label="Capítulos do manual">
+    <h2>Capítulos</h2>
+    <a href="00-como-usar.html" class="">00 — Como usar este manual</a>
+<a href="01-terreno-e-implantacao.html" class="">01 — Terreno e implantação</a>
+<a href="02-o-projeto.html" class="">02 — O projeto</a>
+<a href="03-orcamento-e-cronograma.html" class="is-current">03 — Orçamento e cronograma</a>
+<a href="04-canteiro-e-seguranca.html" class="">04 — Canteiro e segurança</a>
+<a href="05-fundacao-radier.html" class="">05 — Fundação radier</a>
+<a href="06-alvenaria-estrutural.html" class="">06 — Alvenaria estrutural</a>
+<a href="07-cobertura.html" class="">07 — Cobertura</a>
+<a href="08-eletrica-e-climatizacao.html" class="">08 — Elétrica e climatização</a>
+<a href="09-hidraulica-e-sanitario.html" class="">09 — Hidráulica e sanitário</a>
+<a href="10-impermeabilizacao.html" class="">10 — Impermeabilização</a>
+<a href="11-acabamentos.html" class="">11 — Acabamentos</a>
+<a href="12-paisagismo.html" class="">12 — Paisagismo e exterior</a>
+<a href="13-autoconstrucao-e-mutirao.html" class="">13 — Autoconstrução e mutirão</a>
+<a href="14-legalizacao-e-manutencao.html" class="">14 — Legalização e manutenção</a>
+<a href="15-checklists-e-erros.html" class="">15 — Checklists, erros e mitos</a>
+  </aside>
+  <article class="manual-content">
+    <h2 id="o-orcamento-nao-e-um-numero-e-um-sistema">O orçamento não é um número; é um sistema</h2>
+<p>“Quanto custa construir?” é a pergunta errada. A pergunta certa é: <strong>quanto custa construir esta casa, neste terreno, com este projeto, neste padrão, neste prazo e com este dinheiro?</strong> O mesmo metro quadrado pode custar R$ 2.500 ou R$ 6.000 dependendo de estrutura, acabamento, mão de obra, região e nível de organização.</p>
+<p>O orçamento da Casa Base foi montado de baixo para cima: quantidade × preço unitário, por etapa. Ele é uma <strong>referência</strong> para você negociar, não uma promessa. Serve para saber onde o dinheiro vai, comparar propostas e tomar decisões antes de comprar.</p>
+<h2 id="o-orcamento-de-referencia">O orçamento de referência</h2>
+<p>Com base no anteprojeto de 94,08 m², varanda de 60,24 m² e carport de 15 m², em valores de <strong>dezembro/2026, região Sudeste</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Etapa</th>
+<th style="text-align: right;">Valor</th>
+<th style="text-align: right;">%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A. Preliminares</td>
+<td style="text-align: right;">R$ 14.960,00</td>
+<td style="text-align: right;">5,1%</td>
+</tr>
+<tr>
+<td>B. Fundação / radier</td>
+<td style="text-align: right;">R$ 36.030,00</td>
+<td style="text-align: right;">12,3%</td>
+</tr>
+<tr>
+<td>C. Alvenaria estrutural</td>
+<td style="text-align: right;">R$ 41.397,00</td>
+<td style="text-align: right;">14,2%</td>
+</tr>
+<tr>
+<td>D. Cobertura</td>
+<td style="text-align: right;">R$ 50.370,00</td>
+<td style="text-align: right;">17,2%</td>
+</tr>
+<tr>
+<td>E. Esquadrias</td>
+<td style="text-align: right;">R$ 20.200,00</td>
+<td style="text-align: right;">6,9%</td>
+</tr>
+<tr>
+<td>F. Elétrica</td>
+<td style="text-align: right;">R$ 20.200,00</td>
+<td style="text-align: right;">6,9%</td>
+</tr>
+<tr>
+<td>G. Hidráulica</td>
+<td style="text-align: right;">R$ 31.000,00</td>
+<td style="text-align: right;">10,6%</td>
+</tr>
+<tr>
+<td>H. Impermeabilização / forro</td>
+<td style="text-align: right;">R$ 14.280,00</td>
+<td style="text-align: right;">4,9%</td>
+</tr>
+<tr>
+<td>I. Acabamentos</td>
+<td style="text-align: right;">R$ 41.610,00</td>
+<td style="text-align: right;">14,2%</td>
+</tr>
+<tr>
+<td>J. Exterior / limpeza</td>
+<td style="text-align: right;">R$ 22.000,00</td>
+<td style="text-align: right;">7,5%</td>
+</tr>
+<tr>
+<td><strong>Total direto</strong></td>
+<td style="text-align: right;"><strong>R$ 292.047,00</strong></td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr>
+<td>Contingência 10%</td>
+<td style="text-align: right;">R$ 29.204,70</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td><strong>Total geral</strong></td>
+<td style="text-align: right;"><strong>R$ 321.251,70</strong></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Custo por m² da casa:</strong> R$ 3.414,67/m²</li>
+<li><strong>Custo por m² coberto:</strong> R$ 1.897,31/m²</li>
+<li><strong>Não inclui:</strong> terreno, projeto, taxas legais, móveis, eletrodomésticos, equipamentos de ar-condicionado, decoração e imprevistos acima da contingência.</li>
+</ul>
+<blockquote>
+<p>Os valores estão no arquivo <code>orcamento/orcamento.csv</code>, com quantidade, preço unitário e observação por item. Ajuste os preços para a sua região e a data da compra.</p>
+</blockquote>
+<h3 id="tres-cenarios">Três cenários</h3>
+<table>
+<thead>
+<tr>
+<th>Cenário</th>
+<th>Como é feito</th>
+<th style="text-align: right;">Faixa estimada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Econômico consciente</strong></td>
+<td>Você compra, coordena e faz parte do mutirão; acabamentos simples; materiais locais; paisagismo em fases.</td>
+<td style="text-align: right;">R$ 250–290 mil</td>
+</tr>
+<tr>
+<td><strong>Conforto</strong></td>
+<td>Mão de obra contratada; acabamentos médios; cozinha e banheiro melhores; paisagismo e solar desde o início.</td>
+<td style="text-align: right;">R$ 330–390 mil</td>
+</tr>
+<tr>
+<td><strong>Premium</strong></td>
+<td>Tudo contratado; acabamentos nobres; marcenaria sob medida; automação; paisagismo maduro.</td>
+<td style="text-align: right;">R$ 450–550 mil</td>
+</tr>
+</tbody>
+</table>
+<p>O cenário de referência é o <strong>econômico consciente</strong>. Ele não é “casa sem acabamento”: é casa com <strong>acabamento honesto</strong> — concreto polido, bloco pintado, madeira tratada, bancada simples, esquadria de alumínio. O luxo está no espaço, na luz, no conforto térmico e na qualidade da execução.</p>
+<h2 id="onde-o-dinheiro-vai-e-onde-economizar">Onde o dinheiro vai (e onde economizar)</h2>
+<p>Observe a distribuição:</p>
+<ul>
+<li><strong>Estrutura + cobertura + instalações + esquadrias + impermeabilização:</strong> cerca de <strong>68%</strong> do custo.</li>
+<li><strong>Acabamentos + exterior:</strong> cerca de <strong>32%</strong>.</li>
+</ul>
+<p>Isso confirma a regra: <strong>o dinheiro inteligente vai para o que não se vê</strong>. Se você tentar economizar na estrutura, na cobertura ou na impermeabilização, o barato vira caro. Se economizar no acabamento, a casa continua segura e bonita.</p>
+<h3 id="o-que-pode-esperar">O que pode esperar</h3>
+<ul>
+<li>móveis planejados;</li>
+<li>paisagismo completo;</li>
+<li>deck da varanda;</li>
+<li>solar fotovoltaico;</li>
+<li>automação;</li>
+<li>forro de madeira;</li>
+<li>bancadas nobres;</li>
+<li>closet;</li>
+<li>churrasqueira;</li>
+<li>piscina.</li>
+</ul>
+<h3 id="o-que-nao-pode-esperar">O que não pode esperar</h3>
+<ul>
+<li>projeto estrutural;</li>
+<li>radier e impermeabilização;</li>
+<li>cobertura e fixações;</li>
+<li>elétrica e hidráulica;</li>
+<li>drenos de AC;</li>
+<li>esquadrias;</li>
+<li>aterramento e DR/DPS;</li>
+<li>calhas e rufos.</li>
+</ul>
+<h2 id="como-montar-o-seu-orcamento">Como montar o seu orçamento</h2>
+<h3 id="1-quantidade">1. Quantidade</h3>
+<p>O projeto executivo e os quantitativos dão a quantidade. Sem projeto, a quantidade é chute. Para a fase de estudo, use os quantitativos deste manual e ajuste:</p>
+<ul>
+<li>área de parede = perímetro × altura + paredes internas − aberturas;</li>
+<li>blocos = área de parede × 12,5 × 1,05 (perda);</li>
+<li>concreto do radier = área × 0,12 + vigas;</li>
+<li>telha = área do telhado × 1,05 (perda e inclinação);</li>
+<li>tinta = área de parede × 2 demãos ÷ rendimento.</li>
+</ul>
+<h3 id="2-preco-unitario">2. Preço unitário</h3>
+<p>Pesquise <strong>três fontes</strong> para cada item relevante:</p>
+<ul>
+<li>fornecedor local de material;</li>
+<li>loja de grande rede (comparar frete);</li>
+<li>empreiteiro (mão de obra + material).</li>
+</ul>
+<p>Cuidado com preço “de tabela” e com promoção de material de baixa qualidade. Bloco, cimento, aço, telha e esquadria não são bons lugares para economizar por marca desconhecida.</p>
+<h3 id="3-mao-de-obra">3. Mão de obra</h3>
+<p>Modelos comuns:</p>
+<table>
+<thead>
+<tr>
+<th>Modelo</th>
+<th>Como funciona</th>
+<th>Risco</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Empreitada global</strong></td>
+<td>Um empreiteiro entrega a obra por preço fechado.</td>
+<td>Pode cortar qualidade ou pedir aditivo; exija escopo e memorial.</td>
+</tr>
+<tr>
+<td><strong>Mão de obra + material</strong></td>
+<td>Você compra o material e paga a mão de obra por etapa.</td>
+<td>Mais controle e mais trabalho; exige tempo e conhecimento.</td>
+</tr>
+<tr>
+<td><strong>Diária</strong></td>
+<td>Você paga por dia de pedreiro/servente.</td>
+<td>Barato no papel, caro no improviso; exige supervisão.</td>
+</tr>
+<tr>
+<td><strong>Administração</strong></td>
+<td>Você contrata um engenheiro para gerenciar.</td>
+<td>Custo extra, mas útil se você não tem tempo.</td>
+</tr>
+<tr>
+<td><strong>Mutirão</strong></td>
+<td>Você e amigos/família executam partes.</td>
+<td>Economia real, mas exige organização, segurança e tempo.</td>
+</tr>
+</tbody>
+</table>
+<p>Para quem vai construir com amigos, o modelo <strong>mão de obra + material por etapa</strong>, com um mestre de obra pago nas etapas críticas, costuma ser o melhor custo-benefício.</p>
+<h2 id="o-cronograma">O cronograma</h2>
+<p>Uma casa de 94 m², com equipe pequena e material disponível, leva cerca de <strong>8 a 12 meses</strong>. Em regime de fins de semana, <strong>12 a 18 meses</strong>. O cronograma abaixo é uma referência:</p>
+<table>
+<thead>
+<tr>
+<th>Fase</th>
+<th>Duração</th>
+<th style="text-align: right;">O que acontece</th>
+<th style="text-align: right;">% do custo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0. Projeto, aprovação e compras</td>
+<td>1–3 meses</td>
+<td style="text-align: right;">Projeto executivo, ART, alvará, cotações</td>
+<td style="text-align: right;">8%</td>
+</tr>
+<tr>
+<td>1. Canteiro e locação</td>
+<td>1–2 semanas</td>
+<td style="text-align: right;">Barracão, água, energia, gabarito</td>
+<td style="text-align: right;">2%</td>
+</tr>
+<tr>
+<td>2. Radier</td>
+<td>2–3 semanas</td>
+<td style="text-align: right;">Escavação, brita, lona, armadura, concretagem, cura</td>
+<td style="text-align: right;">11%</td>
+</tr>
+<tr>
+<td>3. Alvenaria e cintas</td>
+<td>4–6 semanas</td>
+<td style="text-align: right;">Blocos, graute, cintas, vergas</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr>
+<td>4. Cobertura</td>
+<td>2–3 semanas</td>
+<td style="text-align: right;">Estrutura, telha, calhas, rufos</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td>5. Instalações</td>
+<td>3–4 semanas</td>
+<td style="text-align: right;">Elétrica, hidráulica, gás, AC, solar</td>
+<td style="text-align: right;">17%</td>
+</tr>
+<tr>
+<td>6. Impermeabilização e forro</td>
+<td>2–3 semanas</td>
+<td style="text-align: right;">Banho, cozinha, lavanderia, forro</td>
+<td style="text-align: right;">7%</td>
+</tr>
+<tr>
+<td>7. Acabamentos</td>
+<td>6–10 semanas</td>
+<td style="text-align: right;">Piso, parede, pintura, esquadrias, cozinha, banho</td>
+<td style="text-align: right;">19%</td>
+</tr>
+<tr>
+<td>8. Exterior e limpeza</td>
+<td>2–4 semanas</td>
+<td style="text-align: right;">Muro, portão, paisagismo, limpeza</td>
+<td style="text-align: right;">5%</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>As fases 5 e 7 podem se sobrepor em partes; a estrutura e a cobertura são o <strong>caminho crítico</strong>. Atrasar telhado atrasa tudo.</p>
+</blockquote>
+<h3 id="o-caminho-critico">O caminho crítico</h3>
+<ol>
+<li>Projeto e aprovação.</li>
+<li>Radier.</li>
+<li>Alvenaria.</li>
+<li>Cobertura.</li>
+<li>Instalações e impermeabilização.</li>
+<li>Acabamentos.</li>
+<li>Limpeza e mudança.</li>
+</ol>
+<p>Tudo que não está nessa lista pode ser feito em paralelo ou depois: paisagismo, muro, deck, solar, móveis. <strong>Não comece acabamento antes de telhado e impermeabilização.</strong></p>
+<h3 id="cronograma-financeiro-s-curve">Cronograma financeiro (S-curve)</h3>
+<table>
+<thead>
+<tr>
+<th>Mês</th>
+<th style="text-align: right;">% acumulado</th>
+<th>Marco</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td style="text-align: right;">8%</td>
+<td>Projeto, taxas, canteiro</td>
+</tr>
+<tr>
+<td>1</td>
+<td style="text-align: right;">19%</td>
+<td>Radier concluído</td>
+</tr>
+<tr>
+<td>2</td>
+<td style="text-align: right;">28%</td>
+<td>Alvenaria em andamento</td>
+</tr>
+<tr>
+<td>3</td>
+<td style="text-align: right;">38%</td>
+<td>Alvenaria concluída</td>
+</tr>
+<tr>
+<td>4</td>
+<td style="text-align: right;">55%</td>
+<td>Cobertura concluída</td>
+</tr>
+<tr>
+<td>5</td>
+<td style="text-align: right;">65%</td>
+<td>Instalações</td>
+</tr>
+<tr>
+<td>6</td>
+<td style="text-align: right;">72%</td>
+<td>Impermeabilização e forro</td>
+</tr>
+<tr>
+<td>7</td>
+<td style="text-align: right;">82%</td>
+<td>Acabamentos</td>
+</tr>
+<tr>
+<td>8</td>
+<td style="text-align: right;">90%</td>
+<td>Acabamentos e esquadrias</td>
+</tr>
+<tr>
+<td>9</td>
+<td style="text-align: right;">96%</td>
+<td>Exterior</td>
+</tr>
+<tr>
+<td>10</td>
+<td style="text-align: right;">100%</td>
+<td>Limpeza e mudança</td>
+</tr>
+</tbody>
+</table>
+<p>Mantenha uma <strong>reserva de caixa</strong> para os meses de maior desembolso (radier, cobertura e acabamentos). Não use a reserva para comprar móveis.</p>
+<h2 id="fluxo-de-caixa-e-controle">Fluxo de caixa e controle</h2>
+<h3 id="o-que-controlar-toda-semana">O que controlar toda semana</h3>
+<ul>
+<li>o que foi comprado;</li>
+<li>o que foi entregue;</li>
+<li>o que foi pago;</li>
+<li>o que está em atraso;</li>
+<li>o que será pago na próxima semana;</li>
+<li>o saldo em conta;</li>
+<li>o saldo comprometido.</li>
+</ul>
+<p>Uma planilha simples resolve. O aplicativo da Casa Base tem uma calculadora e um roteiro; use o CSV para o controle fino.</p>
+<h3 id="boas-praticas">Boas práticas</h3>
+<ul>
+<li>Pague por <strong>etapa concluída e conferida</strong>, não por “adiantamento” sem garantia.</li>
+<li>Exija <strong>nota fiscal</strong> de material e serviço.</li>
+<li>Guarde <strong>ART/RRT</strong>, memoriais, notas e fotos.</li>
+<li>Não pague tudo no início; mantenha 10% final para ajustes.</li>
+<li>Compre em <strong>lotes</strong> para obter desconto, mas não compre o que não tem lugar para guardar.</li>
+<li>Negocie <strong>à vista</strong> com desconto, mas não comprometa a reserva.</li>
+<li>Compare <strong>frete, prazo e qualidade</strong>, não só o preço.</li>
+<li>Evite comprar por impulso em promoção; promoção de material errado é prejuízo.</li>
+</ul>
+<h2 id="como-economizar-de-verdade">Como economizar de verdade</h2>
+<ol>
+<li><strong>Projete antes.</strong> O maior desperdício é comprar errado.</li>
+<li><strong>Padronize.</strong> Medidas repetidas, esquadrias padrão, poucos tipos de piso.</li>
+<li><strong>Use material local.</strong> Bloco, areia, brita, madeira, telha.</li>
+<li><strong>Compre direto do fabricante</strong> para esquadrias, portas e telha, quando possível.</li>
+<li><strong>Alugue ferramentas caras</strong> (betoneira, compactador, andaime, polidora).</li>
+<li><strong>Faça você mesmo</strong> o que é seguro: pintura, paisagismo, limpeza, montagem de móveis, muro baixo, deck.</li>
+<li><strong>Faseie o acabamento.</strong> Morar com piso polido e parede pintada é melhor que dever.</li>
+<li><strong>Reaproveite formas e madeiramento.</strong></li>
+<li><strong>Reduza a varanda</strong> se o orçamento apertar; a casa continua boa.</li>
+<li><strong>Não mude o projeto</strong> durante a obra.</li>
+<li><strong>Evite curvas, sancas, gesso e marcenaria sob medida</strong> na primeira fase.</li>
+<li><strong>Negocie o frete</strong> e combine entrega no dia do uso.</li>
+<li><strong>Compre o aço e o cimento em quantidade</strong> com desconto, se tiver espaço seco.</li>
+<li><strong>Use o barro/entulho</strong> como aterro, não como lixo.</li>
+<li><strong>Contrate um mestre bem pago</strong> nas etapas críticas; ele economiza material e retrabalho.</li>
+</ol>
+<h2 id="onde-nao-economizar">Onde não economizar</h2>
+<ul>
+<li>estrutura e fundação;</li>
+<li>impermeabilização;</li>
+<li>cobertura e fixação;</li>
+<li>elétrica (fios, disjuntores, DR, DPS, aterramento);</li>
+<li>hidráulica (tubos, conexões, caimentos);</li>
+<li>esquadrias e vidros;</li>
+<li>mão de obra de alvenaria estrutural;</li>
+<li>calhas, rufos e condutores;</li>
+<li>drenos de AC e esgoto.</li>
+</ul>
+<blockquote>
+<p><strong>Barato no material errado é caro duas vezes: na compra e no conserto.</strong></p>
+</blockquote>
+<h2 id="financiamento-e-reserva">Financiamento e reserva</h2>
+<ul>
+<li><strong>Não financie 100%.</strong> O juro come a obra. Tenha uma parte em caixa.</li>
+<li>Financiamento bancário exige projeto, ART, orçamento e, muitas vezes, alvará.</li>
+<li>Consórcio pode render menos que a inflação da construção; leia as regras.</li>
+<li>Empréstimo de família/família: faça contrato escrito, com prazo e valor. Dinheiro e parentesco não combinam com “depois a gente acerta”.</li>
+<li><strong>Construção em nome próprio</strong> exige CNO/INSS e recolhimento sobre a mão de obra; informe-se com contador.</li>
+<li>Guarde <strong>10–15%</strong> de reserva e <strong>não a use</strong> para acabamentos.</li>
+</ul>
+<h2 id="como-comparar-propostas">Como comparar propostas</h2>
+<p>Peça sempre:</p>
+<ul>
+<li>escopo detalhado (o que está e o que não está incluído);</li>
+<li>memorial de materiais e marcas;</li>
+<li>prazo e cronograma;</li>
+<li>forma de pagamento;</li>
+<li>ART/RRT e responsável técnico;</li>
+<li>garantia e assistência;</li>
+<li>valor de aditivos (o que muda se alterar);</li>
+<li>equipe e referências.</li>
+</ul>
+<p>Compare <strong>escopo</strong>, não só preço. Uma proposta 20% mais barata que não inclui impermeabilização, calhas ou instalações não é mais barata.</p>
+<h2 id="o-erro-mais-caro-mudar-no-meio">O erro mais caro: mudar no meio</h2>
+<p>Mudar uma parede no papel custa uma borracha. Mudar na obra custa demolição, material, mão de obra, atraso e, às vezes, estrutura. <strong>Feche o projeto antes de começar.</strong> Se precisar mudar, pare, revise com o projetista, atualize o orçamento e só então execute.</p>
+<h2 id="checklist-de-orcamento">Checklist de orçamento</h2>
+<ul>
+<li>[ ] Orçamento por etapa, com quantidade e preço unitário.</li>
+<li>[ ] Três cotações para os itens acima de R$ 3.000.</li>
+<li>[ ] Escopo escrito de cada empreiteiro.</li>
+<li>[ ] Reserva de 10–15%.</li>
+<li>[ ] Cronograma com caminho crítico.</li>
+<li>[ ] Fluxo de caixa mensal.</li>
+<li>[ ] Contingência separada da conta do dia a dia.</li>
+<li>[ ] Notas fiscais e ART guardadas.</li>
+<li>[ ] Revisão mensal do orçado × realizado.</li>
+<li>[ ] Nenhuma compra de acabamento antes de telhado e impermeabilização.</li>
+</ul>
+<blockquote>
+<p><strong>Orçar é decidir antes. Controlar é decidir durante. As duas coisas evitam a dívida depois.</strong></p>
+</blockquote>
+<hr>
+<p>Próximo capítulo: <strong><a href="04-canteiro-e-seguranca.html">04 — Canteiro e segurança</a></strong></p>
+  </article>
+</div>
+<div class="wrap"><nav class="manual-nav" aria-label="Navegação entre capítulos"><a href="02-o-projeto.html">← 02 — O projeto</a><a class="next" href="04-canteiro-e-seguranca.html">04 — Canteiro e segurança →</a></nav></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand footer-brand" href="../index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M3 15 16 4l13 11" stroke="currentColor" stroke-width="1.8"/><path d="M7 14v14h18V14" stroke="currentColor" stroke-width="1.8"/><path d="M12 28v-8h8v8" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="brand-text">CASA BASE</span></a>
+      <p class="footer-note">Arquitetura essencial, construção consciente. Um anteprojeto para estudar, orçar e contratar — não substitui projeto executivo, estrutural e ART/RRT.</p>
+    </div>
+    <div class="footer-links">
+      <a href="../index.html#projeto">Projeto</a>
+      <a href="../index.html#roteiro">Roteiro</a>
+      <a href="../index.html#orcamento">Orçamento</a>
+      <a href="index.html">Manual</a>
+      <a href="../privacidade.html">Privacidade</a>
+    </div>
+    <div class="footer-meta">
+      <span>© 2026 Casa Base</span>
+      <span>Feito para quem vai construir.</span>
+    </div>
+  </div>
+</footer>
+<script src="../manual.js"></script>
+</body>
+</html>

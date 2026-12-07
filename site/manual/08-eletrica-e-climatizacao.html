@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elétrica e climatização — Casa Base</title>
+<meta name="description" content="Circuitos, DR/DPS, tomadas, infra de AC e área técnica.">
+<meta name="theme-color" content="#f4efe6">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body class="manual-body">
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Casa Base — início">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M3 15 16 4l13 11" stroke="currentColor" stroke-width="1.8"/><path d="M7 14v14h18V14" stroke="currentColor" stroke-width="1.8"/><path d="M12 28v-8h8v8" stroke="currentColor" stroke-width="1.8"/></svg></span>
+      <span class="brand-text">CASA BASE</span>
+    </a>
+    <nav class="site-nav" aria-label="Navegação principal">
+      <a href="../index.html#projeto">Projeto</a>
+      <a href="../index.html#roteiro">Roteiro</a>
+      <a href="../index.html#orcamento">Orçamento</a>
+      <a href="../index.html#materiais">Materiais</a>
+      <a href="../index.html#decisoes">Decisões</a>
+      <a href="index.html">Manual</a>
+      <a class="nav-cta" href="../index.html#roteiro">Começar</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span></button>
+  </div>
+  <nav class="mobile-nav" id="menu-mobile" aria-label="Menu mobile" hidden>
+    <a href="../index.html#projeto">Projeto</a>
+    <a href="../index.html#roteiro">Roteiro</a>
+    <a href="../index.html#orcamento">Orçamento</a>
+    <a href="../index.html#materiais">Materiais</a>
+    <a href="../index.html#decisoes">Decisões</a>
+    <a href="index.html">Manual</a>
+    <a href="../index.html#baixar">Baixar</a>
+  </nav>
+</header>
+<main>
+<section class="manual-hero">
+  <div class="wrap">
+    <p class="eyebrow"><span class="dot"></span> Manual · capítulo 08</p>
+    <h1>Elétrica e climatização</h1>
+    <p>Circuitos, DR/DPS, tomadas, infra de AC e área técnica.</p>
+  </div>
+</section>
+<div class="wrap manual-layout">
+  <aside class="manual-sidebar" aria-label="Capítulos do manual">
+    <h2>Capítulos</h2>
+    <a href="00-como-usar.html" class="">00 — Como usar este manual</a>
+<a href="01-terreno-e-implantacao.html" class="">01 — Terreno e implantação</a>
+<a href="02-o-projeto.html" class="">02 — O projeto</a>
+<a href="03-orcamento-e-cronograma.html" class="">03 — Orçamento e cronograma</a>
+<a href="04-canteiro-e-seguranca.html" class="">04 — Canteiro e segurança</a>
+<a href="05-fundacao-radier.html" class="">05 — Fundação radier</a>
+<a href="06-alvenaria-estrutural.html" class="">06 — Alvenaria estrutural</a>
+<a href="07-cobertura.html" class="">07 — Cobertura</a>
+<a href="08-eletrica-e-climatizacao.html" class="is-current">08 — Elétrica e climatização</a>
+<a href="09-hidraulica-e-sanitario.html" class="">09 — Hidráulica e sanitário</a>
+<a href="10-impermeabilizacao.html" class="">10 — Impermeabilização</a>
+<a href="11-acabamentos.html" class="">11 — Acabamentos</a>
+<a href="12-paisagismo.html" class="">12 — Paisagismo e exterior</a>
+<a href="13-autoconstrucao-e-mutirao.html" class="">13 — Autoconstrução e mutirão</a>
+<a href="14-legalizacao-e-manutencao.html" class="">14 — Legalização e manutenção</a>
+<a href="15-checklists-e-erros.html" class="">15 — Checklists, erros e mitos</a>
+  </aside>
+  <article class="manual-content">
+    <h2 id="a-casa-inteligente-e-a-que-foi-prevista">A casa inteligente é a que foi prevista</h2>
+<p>Elétrica não é “passar fio”. É dimensionar carga, separar circuitos, proteger pessoas e equipamentos, prever o futuro e deixar tudo acessível. Climatização não é “instalar ar-condicionado depois”: é prever o caminho do tubo, da água e da energia antes de fechar a parede.</p>
+<p>A Casa Base prevê:</p>
+<ul>
+<li>quadro de distribuição com folga;</li>
+<li>circuitos separados por uso;</li>
+<li>DR e DPS;</li>
+<li>aterramento;</li>
+<li>tomadas em quantidade e altura certas;</li>
+<li>infraestrutura completa de ar-condicionado na sala e nos três quartos;</li>
+<li>previsão de solar;</li>
+<li>iluminação interna e externa;</li>
+<li>tomadas na varanda, no carport e no jardim;</li>
+<li>automação opcional, sem exagero.</li>
+</ul>
+<h2 id="o-quadro-eletrico">O quadro elétrico</h2>
+<p>O quadro deve ter:</p>
+<ul>
+<li><strong>espaço para crescer</strong> (mínimo 24 vias; 32 é melhor);</li>
+<li><strong>disjuntor geral</strong> dimensionado para a carga;</li>
+<li><strong>DR</strong> (dispositivo diferencial residual) para tomadas e áreas molhadas;</li>
+<li><strong>DPS</strong> (proteção contra surtos) na entrada;</li>
+<li><strong>aterramento</strong> com haste e cabo;</li>
+<li><strong>identificação</strong> de cada circuito;</li>
+<li><strong>acesso</strong> fácil, fora de área molhada;</li>
+<li><strong>reserva</strong> para solar, AC e futuro.</li>
+</ul>
+<h3 id="cargas-da-casa-referencia">Cargas da casa (referência)</h3>
+<table>
+<thead>
+<tr>
+<th>Uso</th>
+<th style="text-align: right;">Potência aproximada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Iluminação</td>
+<td style="text-align: right;">1,2 kW</td>
+</tr>
+<tr>
+<td>Tomadas gerais</td>
+<td style="text-align: right;">3,0 kW</td>
+</tr>
+<tr>
+<td>Cozinha (forno/micro-ondas)</td>
+<td style="text-align: right;">2,5 kW</td>
+</tr>
+<tr>
+<td>Lavanderia (máquina/tanque)</td>
+<td style="text-align: right;">1,5 kW</td>
+</tr>
+<tr>
+<td>Chuveiro (backup)</td>
+<td style="text-align: right;">5,5 kW</td>
+</tr>
+<tr>
+<td>Ar-condicionado (4 splits)</td>
+<td style="text-align: right;">4,0 kW</td>
+</tr>
+<tr>
+<td>Bomba/pressurizador</td>
+<td style="text-align: right;">0,75 kW</td>
+</tr>
+<tr>
+<td>Portão/iluminação externa</td>
+<td style="text-align: right;">0,5 kW</td>
+</tr>
+<tr>
+<td><strong>Total instalado</strong></td>
+<td style="text-align: right;"><strong>≈ 19 kW</strong></td>
+</tr>
+<tr>
+<td><strong>Demanda provável</strong></td>
+<td style="text-align: right;"><strong>≈ 9–11 kW</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Uma entrada monofásica de 63 A / 220 V atende com folga; confirme com o eletricista e a concessionária. Se houver solar, carro elétrico ou mais AC, pode ser necessário trifásico.</p>
+<h2 id="circuitos">Circuitos</h2>
+<table>
+<thead>
+<tr>
+<th>Circuito</th>
+<th>Uso</th>
+<th style="text-align: right;">Disjuntor</th>
+<th>Cabo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L1</td>
+<td>Iluminação social</td>
+<td style="text-align: right;">10 A</td>
+<td>1,5 mm²</td>
+</tr>
+<tr>
+<td>L2</td>
+<td>Iluminação quartos</td>
+<td style="text-align: right;">10 A</td>
+<td>1,5 mm²</td>
+</tr>
+<tr>
+<td>T1</td>
+<td>Tomadas sala/hall</td>
+<td style="text-align: right;">16 A</td>
+<td>2,5 mm²</td>
+</tr>
+<tr>
+<td>T2</td>
+<td>Tomadas cozinha</td>
+<td style="text-align: right;">16 A</td>
+<td>2,5 mm²</td>
+</tr>
+<tr>
+<td>T3</td>
+<td>Lavanderia</td>
+<td style="text-align: right;">16 A</td>
+<td>2,5 mm²</td>
+</tr>
+<tr>
+<td>T4</td>
+<td>Banheiro</td>
+<td style="text-align: right;">16 A</td>
+<td>2,5 mm²</td>
+</tr>
+<tr>
+<td>T5</td>
+<td>Quartos</td>
+<td style="text-align: right;">16 A</td>
+<td>2,5 mm²</td>
+</tr>
+<tr>
+<td>AC-01</td>
+<td>Sala 12.000 BTU</td>
+<td style="text-align: right;">16 A</td>
+<td>2,5 mm²</td>
+</tr>
+<tr>
+<td>AC-02</td>
+<td>Q1 9.000 BTU</td>
+<td style="text-align: right;">16 A</td>
+<td>2,5 mm²</td>
+</tr>
+<tr>
+<td>AC-03</td>
+<td>Q2 9.000 BTU</td>
+<td style="text-align: right;">16 A</td>
+<td>2,5 mm²</td>
+</tr>
+<tr>
+<td>AC-04</td>
+<td>Q3 9.000 BTU</td>
+<td style="text-align: right;">16 A</td>
+<td>2,5 mm²</td>
+</tr>
+<tr>
+<td>CH</td>
+<td>Chuveiro backup</td>
+<td style="text-align: right;">32 A</td>
+<td>6,0 mm²</td>
+</tr>
+<tr>
+<td>PU</td>
+<td>Pressurizador</td>
+<td style="text-align: right;">16 A</td>
+<td>2,5 mm²</td>
+</tr>
+<tr>
+<td>PO</td>
+<td>Portão/externas</td>
+<td style="text-align: right;">16 A</td>
+<td>2,5 mm²</td>
+</tr>
+<tr>
+<td>SOL</td>
+<td>Solar/inversor</td>
+<td style="text-align: right;">20 A</td>
+<td>4,0 mm²</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Os valores são referência. O projeto elétrico executivo define bitolas, disjuntores e DR conforme a carga real e a NBR 5410.</p>
+</blockquote>
+<h2 id="alturas-de-tomadas-e-interruptores">Alturas de tomadas e interruptores</h2>
+<table>
+<thead>
+<tr>
+<th>Ponto</th>
+<th style="text-align: right;">Altura do piso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tomada geral</td>
+<td style="text-align: right;">0,30 m</td>
+</tr>
+<tr>
+<td>Tomada de bancada (cozinha/banho)</td>
+<td style="text-align: right;">1,10 m</td>
+</tr>
+<tr>
+<td>Tomada de TV</td>
+<td style="text-align: right;">1,30 m</td>
+</tr>
+<tr>
+<td>Tomada de ar-condicionado</td>
+<td style="text-align: right;">2,20–2,40 m</td>
+</tr>
+<tr>
+<td>Interruptor</td>
+<td style="text-align: right;">1,10 m</td>
+</tr>
+<tr>
+<td>Quadro</td>
+<td style="text-align: right;">1,40–1,60 m (centro)</td>
+</tr>
+<tr>
+<td>Campainha</td>
+<td style="text-align: right;">1,30 m</td>
+</tr>
+<tr>
+<td>Tomada externa</td>
+<td style="text-align: right;">1,10 m com tampa</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Dica:</strong> deixe tomadas nos quatro cantos da sala, dos quartos e da cozinha. A casa de 94 m² parece maior quando não falta tomada. Evite extensões e “benjamins”.</p>
+<h2 id="pontos-por-ambiente">Pontos por ambiente</h2>
+<h3 id="sala">Sala</h3>
+<ul>
+<li>4 tomadas (2,10 m de altura? não; 0,30 m e 1,30 m para TV);</li>
+<li>1 ponto de TV/network;</li>
+<li>2 pontos de luz (um central, um sobre a mesa);</li>
+<li>1 ventilador de teto;</li>
+<li>1 AC (infra);</li>
+<li>interruptores nas duas entradas;</li>
+<li>tomada na varanda.</li>
+</ul>
+<h3 id="cozinha">Cozinha</h3>
+<ul>
+<li>tomada para geladeira (1,30 m ou conforme);</li>
+<li>tomada para micro-ondas/forno (1,10 m);</li>
+<li>tomada para coifa/exaustor;</li>
+<li>tomadas de bancada (3–4);</li>
+<li>ponto para lava-louças (futuro);</li>
+<li>ponto para filtro/bebedouro;</li>
+<li>iluminação sobre a bancada;</li>
+<li><strong>circuito dedicado</strong> para forno/micro-ondas;</li>
+<li><strong>ponto de gás</strong> e exaustão.</li>
+</ul>
+<h3 id="lavanderia">Lavanderia</h3>
+<ul>
+<li>tomada para máquina de lavar (1,10 m);</li>
+<li>tomada para tanque/chuveiro? não;</li>
+<li>tomada para freezer;</li>
+<li>tomada para ferro;</li>
+<li>iluminação;</li>
+<li>ponto para pressurizador;</li>
+<li>QD próximo;</li>
+<li>ralo e dreno.</li>
+</ul>
+<h3 id="banheiro">Banheiro</h3>
+<ul>
+<li>tomada com DR (1,10 m, longe do box);</li>
+<li>iluminação sobre o espelho;</li>
+<li>exaustor;</li>
+<li>ponto para chuveiro elétrico (backup) com DR;</li>
+<li>ponto para secador/barbeador;</li>
+<li><strong>nunca</strong> tomada dentro do box.</li>
+</ul>
+<h3 id="quartos">Quartos</h3>
+<ul>
+<li>4 tomadas (2 de cada lado da cama + 1 na escrivaninha);</li>
+<li>ponto de TV/network;</li>
+<li>luz central + luz de leitura;</li>
+<li>ventilador de teto;</li>
+<li><strong>AC dedicado</strong> (infra);</li>
+<li>interruptor na porta.</li>
+</ul>
+<h3 id="circulacao">Circulação</h3>
+<ul>
+<li>luz a cada 2,5–3 m;</li>
+<li>luz na clarabóia;</li>
+<li>interruptor nos dois extremos (three-way);</li>
+<li>tomada para aspirador.</li>
+</ul>
+<h3 id="varandacarportexterior">Varanda/carport/exterior</h3>
+<ul>
+<li>luz na entrada, na varanda, no carport e no jardim;</li>
+<li>tomada na varanda (churrasqueira, ventilador);</li>
+<li>tomada no carport (carro, ferramentas);</li>
+<li>ponto para portão automático;</li>
+<li>ponto para bomba da cisterna;</li>
+<li>ponto para irrigação;</li>
+<li>ponto para câmeras;</li>
+<li>previsão para carro elétrico (opcional).</li>
+</ul>
+<h2 id="ar-condicionado-a-infraestrutura-que-evita-quebrar-a-casa">Ar-condicionado: a infraestrutura que evita quebrar a casa</h2>
+<h3 id="dimensionamento">Dimensionamento</h3>
+<table>
+<thead>
+<tr>
+<th>Ambiente</th>
+<th style="text-align: right;">Área</th>
+<th style="text-align: right;">Capacidade sugerida</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sala</td>
+<td style="text-align: right;">17,5 m²</td>
+<td style="text-align: right;">12.000 BTU</td>
+</tr>
+<tr>
+<td>Quarto 1</td>
+<td style="text-align: right;">10,9 m²</td>
+<td style="text-align: right;">9.000 BTU</td>
+</tr>
+<tr>
+<td>Quarto 2</td>
+<td style="text-align: right;">10,9 m²</td>
+<td style="text-align: right;">9.000 BTU</td>
+</tr>
+<tr>
+<td>Quarto 3</td>
+<td style="text-align: right;">10,2 m²</td>
+<td style="text-align: right;">9.000 BTU</td>
+</tr>
+</tbody>
+</table>
+<p>Considere sol, vidro, ocupação e isolamento. Um ambiente bem sombreado e ventilado pode usar uma capacidade menor; um quarto com janela oeste grande pode precisar de mais. O instalador deve fazer o cálculo de carga térmica.</p>
+<h3 id="posicao-das-evaporadoras">Posição das evaporadoras</h3>
+<ul>
+<li><strong>Sala:</strong> parede oeste, alta, acima da janela alta; sopra para o centro da sala.</li>
+<li><strong>Quartos:</strong> parede leste, acima da janela; sopra para o centro do quarto, sem bater na cama.</li>
+<li>Altura da evaporadora: <strong>2,40–2,60 m</strong>.</li>
+<li>Deixe <strong>15 cm</strong> de folga acima e <strong>10 cm</strong> nas laterais.</li>
+<li>Não posicione sobre a cabeceira da cama, cortina, armário ou porta.</li>
+<li>Evite fluxo direto sobre quem dorme; use o modo “swing” ou um defletor.</li>
+</ul>
+<h3 id="posicao-das-condensadoras">Posição das condensadoras</h3>
+<ul>
+<li><strong>Sala:</strong> varanda oeste, em suporte, com acesso para manutenção.</li>
+<li><strong>Quartos:</strong> área técnica nos fundos, no canto direito, com base de concreto, tela/muxarabi e dreno.</li>
+<li><strong>Área técnica:</strong> 1,20 × 1,20 m, com 3 condensadoras, afastadas 30 cm entre si e da parede, ventiladas, longe de janelas e com acesso.</li>
+<li><strong>Nunca</strong> em caixa fechada, forro, garagem fechada ou local sem ar.</li>
+<li><strong>Ruído:</strong> não posicione a condensadora atrás da janela do quarto de outra pessoa.</li>
+<li><strong>Dreno:</strong> caimento de 1%, sifão, caixa de condensado; nunca pingar na parede ou no vizinho.</li>
+</ul>
+<h3 id="infraestrutura">Infraestrutura</h3>
+<p>Cada ponto de AC precisa de:</p>
+<ul>
+<li><strong>sleeve de 70 mm</strong> na parede, com caimento para fora;</li>
+<li><strong>linha frigorígena</strong> 1/4" + 3/8" (ou conforme equipamento);</li>
+<li><strong>dreno de 25 mm</strong> com sifão;</li>
+<li><strong>eletroduto 3/4"</strong> para o cabo de força;</li>
+<li><strong>circuito dedicado 220 V</strong> com disjuntor 16 A e DR;</li>
+<li><strong>tomada/ponto de força</strong> próximo à evaporadora;</li>
+<li><strong>suporte</strong> para condensadora;</li>
+<li><strong>espaço</strong> para manutenção;</li>
+<li><strong>identificação</strong> do circuito no quadro;</li>
+<li><strong>fotos</strong> e medidas antes de fechar.</li>
+</ul>
+<h3 id="instalacao-futura">Instalação futura</h3>
+<p>A infraestrutura fica pronta na obra; os equipamentos entram depois:</p>
+<ul>
+<li>deixe as pontas dos tubos <strong>capadas e identificadas</strong>;</li>
+<li>deixe o cabo elétrico com folga de 1 m;</li>
+<li>deixe o dreno conectado à caixa;</li>
+<li>teste a passagem com ar/vácuo? O instalador fará;</li>
+<li>não deixe tubo aberto para entrar sujeira;</li>
+<li>guarde o mapa dos pontos.</li>
+</ul>
+<h3 id="custo">Custo</h3>
+<ul>
+<li>infraestrutura por ponto: <strong>R$ 500–800</strong> (sleeve, tubo, dreno, elétrica, suporte);</li>
+<li>equipamento 9.000 BTU: R$ 2.000–3.500;</li>
+<li>equipamento 12.000 BTU: R$ 2.500–4.000;</li>
+<li>instalação: R$ 400–800 por ponto;</li>
+<li>manutenção anual: R$ 150–300 por equipamento.</li>
+</ul>
+<p>A infraestrutura de 4 pontos no orçamento está em <strong>R$ 2.600</strong> (R$ 650/ponto), sem equipamentos. É o melhor investimento: evita quebrar parede, refazer pintura e passar tubo aparente.</p>
+<h2 id="solar-fotovoltaico">Solar fotovoltaico</h2>
+<ul>
+<li><strong>Telhado:</strong> prever área e estrutura; o plano leste/oeste é viável, mas o norte rende mais.</li>
+<li><strong>Inversor:</strong> local ventilado, próximo ao quadro, com disjuntor e DPS.</li>
+<li><strong>Cabeamento DC:</strong> eletroduto dedicado, identificado, com proteção.</li>
+<li><strong>Aterramento:</strong> equipotencialização.</li>
+<li><strong>Medidor:</strong> troca pela concessionária; solicite antes.</li>
+<li><strong>Dimensionamento:</strong> 4–6 kWp para uma casa eficiente; o payback varia de 4 a 7 anos.</li>
+<li><strong>Limpeza:</strong> 2–4 vezes ao ano; não use produto abrasivo.</li>
+</ul>
+<h2 id="automacao-so-o-que-faz-sentido">Automação: só o que faz sentido</h2>
+<ul>
+<li>iluminação externa com sensor;</li>
+<li>portão automático;</li>
+<li>câmeras;</li>
+<li>tomadas inteligentes;</li>
+<li>irrigação com timer;</li>
+<li>cortina motorizada (quarto/sala);</li>
+<li>não automatize o que você não usa; cada ponto custa e pode falhar.</li>
+</ul>
+<h2 id="inspecao-e-testes">Inspeção e testes</h2>
+<p>Antes de fechar a parede/forro:</p>
+<ul>
+<li>continuidade dos circuitos;</li>
+<li>resistência de isolamento;</li>
+<li>teste do DR (botão e aparelho);</li>
+<li>resistência de aterramento;</li>
+<li>identificação dos circuitos;</li>
+<li>fotos de todos os caminhos;</li>
+<li>teste dos pontos de AC (passagem, dreno, elétrica);</li>
+<li>conferência do quadro.</li>
+</ul>
+<p>Depois da instalação:</p>
+<ul>
+<li>teste de todos os pontos;</li>
+<li>teste do DR;</li>
+<li>teste do DPS;</li>
+<li>teste do portão, bomba, solar;</li>
+<li>manual e garantia dos equipamentos.</li>
+</ul>
+<h2 id="erros-comuns">Erros comuns</h2>
+<ol>
+<li>Não fazer projeto elétrico.</li>
+<li>Não usar DR/DPS.</li>
+<li>Não aterrar.</li>
+<li>Cabo subdimensionado.</li>
+<li>Poucas tomadas.</li>
+<li>AC sem circuito dedicado.</li>
+<li>Tubo de AC sem caimento.</li>
+<li>Dreno pingando na fachada.</li>
+<li>Condensadora em local fechado.</li>
+<li>Quadro sem folga.</li>
+<li>Emenda fora de caixa.</li>
+<li>Fio solto/emenda torcida.</li>
+<li>Não fotografar antes de fechar.</li>
+<li>Não identificar circuitos.</li>
+<li>Confiar em “gambiarra que funciona”.</li>
+</ol>
+<h2 id="checklist-eletrico-e-de-climatizacao">Checklist elétrico e de climatização</h2>
+<ul>
+<li>[ ] Projeto elétrico executivo.</li>
+<li>[ ] Carga e demanda calculadas.</li>
+<li>[ ] Quadro com folga, DR, DPS e aterramento.</li>
+<li>[ ] Circuitos separados e identificados.</li>
+<li>[ ] Tomadas e interruptores nas alturas certas.</li>
+<li>[ ] Pontos de AC em todos os ambientes previstos.</li>
+<li>[ ] Sleeves, linha, dreno e elétrica antes do forro.</li>
+<li>[ ] Condensadoras na área técnica ventilada.</li>
+<li>[ ] Infra solar.</li>
+<li>[ ] Pontos externos (varanda, carport, jardim, portão, bomba).</li>
+<li>[ ] Testes e fotos.</li>
+<li>[ ] Manual e garantias.</li>
+</ul>
+<blockquote>
+<p><strong>A melhor tomada é a que você não precisa instalar depois.</strong></p>
+</blockquote>
+<hr>
+<p>Próximo capítulo: <strong><a href="09-hidraulica-e-sanitario.html">09 — Hidráulica e sanitário</a></strong></p>
+  </article>
+</div>
+<div class="wrap"><nav class="manual-nav" aria-label="Navegação entre capítulos"><a href="07-cobertura.html">← 07 — Cobertura</a><a class="next" href="09-hidraulica-e-sanitario.html">09 — Hidráulica e sanitário →</a></nav></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand footer-brand" href="../index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M3 15 16 4l13 11" stroke="currentColor" stroke-width="1.8"/><path d="M7 14v14h18V14" stroke="currentColor" stroke-width="1.8"/><path d="M12 28v-8h8v8" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="brand-text">CASA BASE</span></a>
+      <p class="footer-note">Arquitetura essencial, construção consciente. Um anteprojeto para estudar, orçar e contratar — não substitui projeto executivo, estrutural e ART/RRT.</p>
+    </div>
+    <div class="footer-links">
+      <a href="../index.html#projeto">Projeto</a>
+      <a href="../index.html#roteiro">Roteiro</a>
+      <a href="../index.html#orcamento">Orçamento</a>
+      <a href="index.html">Manual</a>
+      <a href="../privacidade.html">Privacidade</a>
+    </div>
+    <div class="footer-meta">
+      <span>© 2026 Casa Base</span>
+      <span>Feito para quem vai construir.</span>
+    </div>
+  </div>
+</footer>
+<script src="../manual.js"></script>
+</body>
+</html>

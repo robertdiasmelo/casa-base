@@ -1,0 +1,544 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="594mm" viewBox="0 0 420 594" preserveAspectRatio="xMidYMid meet">
+<style>text{white-space:pre} .dim{font-family:'IBM Plex Mono', 'Courier New', monospace}</style>
+<defs><pattern id="p1" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="3.4" stroke="#d9cdb9" stroke-width="0.25"/></pattern><pattern id="p2" width="3.2" height="3.2" patternUnits="userSpaceOnUse"><path d="M 3.2 0 L 0 0 0 3.2" fill="none" stroke="#d5c8b3" stroke-width="0.25"/></pattern></defs>
+<rect x="0" y="0" width="420" height="594" fill="#f6f1e7"/>
+<rect x="24.000" y="278.000" width="128.000" height="44.000" rx="0" fill="url(#p1)" stroke="none" stroke-width="0.3" opacity="0.55"/>
+<rect x="212.000" y="278.000" width="28.000" height="44.000" rx="0" fill="url(#p1)" stroke="none" stroke-width="0.3" opacity="0.55"/>
+<rect x="24.000" y="54.000" width="24.000" height="224.000" rx="0" fill="url(#p1)" stroke="none" stroke-width="0.3" opacity="0.55"/>
+<rect x="216.000" y="54.000" width="24.000" height="224.000" rx="0" fill="url(#p1)" stroke="none" stroke-width="0.3" opacity="0.55"/>
+<rect x="24.000" y="24.000" width="216.000" height="30.000" rx="0" fill="url(#p1)" stroke="none" stroke-width="0.3" opacity="0.55"/>
+<rect x="152.000" y="278.000" width="60.000" height="100.000" rx="0" fill="url(#p2)" stroke="none" stroke-width="0.3" opacity="0.55"/>
+<rect x="48.000" y="54.000" width="168.000" height="224.000" rx="0" fill="#fbf8f1" stroke="none" stroke-width="0.3"/>
+<rect x="50.800" y="56.800" width="66.000" height="52.800" rx="0" fill="#eef0ea" stroke="none" stroke-width="0.3"/>
+<rect x="140.400" y="115.600" width="72.800" height="34.000" rx="0" fill="#eef0ea" stroke="none" stroke-width="0.3"/>
+<rect x="48.000" y="54.000" width="168.000" height="224.000" rx="0" fill="none" stroke="#211f1c" stroke-width="0.25"/>
+<rect x="24.000" y="24.000" width="216.000" height="298.000" rx="0" fill="none" stroke="#6d6357" stroke-width="0.25" stroke-dasharray="2.4 1.6"/>
+<rect x="152.000" y="278.000" width="60.000" height="100.000" rx="0" fill="none" stroke="#6d6357" stroke-width="0.25" stroke-dasharray="2.4 1.6"/>
+<rect x="48.000" y="275.200" width="168.000" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="48.000" y="54.000" width="168.000" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="48.000" y="54.000" width="2.800" height="224.000" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="213.200" y="54.000" width="2.800" height="224.000" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="50.800" y="176.400" width="66.000" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="50.800" y="109.600" width="66.000" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="116.800" y="56.800" width="2.800" height="181.200" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="137.600" y="56.800" width="2.800" height="218.400" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="140.400" y="212.400" width="72.800" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="140.400" y="149.600" width="72.800" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="140.400" y="112.800" width="72.800" height="2.800" rx="0" fill="#28241f" stroke="#28241f" stroke-width="0.15"/>
+<rect x="95.000" y="275.200" width="18.000" height="2.800" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="56.000" y="275.200" width="34.000" height="2.800" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="60.000" y="54.000" width="18.000" height="2.800" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="84.000" y="54.000" width="24.000" height="2.800" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="120.000" y="54.000" width="18.000" height="2.800" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="152.000" y="54.000" width="32.000" height="2.800" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="48.000" y="242.000" width="2.800" height="24.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="48.000" y="132.000" width="2.800" height="30.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="48.000" y="74.000" width="2.800" height="20.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="213.200" y="230.000" width="2.800" height="36.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="213.200" y="170.000" width="2.800" height="36.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="213.200" y="126.000" width="2.800" height="16.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="213.200" y="70.000" width="2.800" height="32.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="78.000" y="176.400" width="32.000" height="2.800" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="96.000" y="109.600" width="16.000" height="2.800" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="137.600" y="220.000" width="2.800" height="18.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="137.600" y="176.000" width="2.800" height="18.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="137.600" y="126.000" width="2.800" height="16.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<rect x="137.600" y="84.000" width="2.800" height="18.000" rx="0" fill="#f6f1e7" stroke="none" stroke-width="0.3"/>
+<line x1="95.000" y1="278.000" x2="95.000" y2="275.200" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="113.000" y1="278.000" x2="113.000" y2="275.200" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="95.800" y1="275.200" x2="95.800" y2="258.800" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<path d="M 112.200 275.200 A 16.400 16.400 0 0 0 95.800 258.800" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
+<line x1="56.000" y1="278.000" x2="56.000" y2="275.200" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="90.000" y1="278.000" x2="90.000" y2="275.200" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="56.000" y1="277.300" x2="90.000" y2="277.300" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="56.000" y1="276.600" x2="90.000" y2="276.600" stroke="#6d8992" stroke-width="0.38" stroke-linecap="butt"/>
+<line x1="56.000" y1="275.900" x2="90.000" y2="275.900" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="57.600" y1="276.600" x2="88.400" y2="276.600" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
+<line x1="60.000" y1="56.800" x2="60.000" y2="54.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="78.000" y1="56.800" x2="78.000" y2="54.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="60.800" y1="54.000" x2="60.800" y2="37.600" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<path d="M 77.200 54.000 A 16.400 16.400 0 0 0 60.800 37.600" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
+<line x1="84.000" y1="56.800" x2="84.000" y2="54.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="108.000" y1="56.800" x2="108.000" y2="54.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="84.000" y1="56.100" x2="108.000" y2="56.100" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="84.000" y1="55.400" x2="108.000" y2="55.400" stroke="#6d8992" stroke-width="0.38" stroke-linecap="butt"/>
+<line x1="84.000" y1="54.700" x2="108.000" y2="54.700" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="85.600" y1="55.400" x2="106.400" y2="55.400" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
+<line x1="120.000" y1="56.800" x2="120.000" y2="54.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="138.000" y1="56.800" x2="138.000" y2="54.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="120.800" y1="54.000" x2="120.800" y2="37.600" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<path d="M 137.200 54.000 A 16.400 16.400 0 0 0 120.800 37.600" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
+<line x1="152.000" y1="56.800" x2="152.000" y2="54.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="184.000" y1="56.800" x2="184.000" y2="54.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="152.000" y1="56.100" x2="184.000" y2="56.100" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="152.000" y1="55.400" x2="184.000" y2="55.400" stroke="#6d8992" stroke-width="0.38" stroke-linecap="butt"/>
+<line x1="152.000" y1="54.700" x2="184.000" y2="54.700" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="153.600" y1="55.400" x2="182.400" y2="55.400" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
+<line x1="48.000" y1="266.000" x2="50.800" y2="266.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="48.000" y1="242.000" x2="50.800" y2="242.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="48.700" y1="266.000" x2="48.700" y2="242.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="49.400" y1="266.000" x2="49.400" y2="242.000" stroke="#6d8992" stroke-width="0.38" stroke-linecap="butt"/>
+<line x1="50.100" y1="266.000" x2="50.100" y2="242.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="49.400" y1="264.400" x2="49.400" y2="243.600" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
+<line x1="48.000" y1="162.000" x2="50.800" y2="162.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="48.000" y1="132.000" x2="50.800" y2="132.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="48.700" y1="162.000" x2="48.700" y2="132.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="49.400" y1="162.000" x2="49.400" y2="132.000" stroke="#6d8992" stroke-width="0.38" stroke-linecap="butt"/>
+<line x1="50.100" y1="162.000" x2="50.100" y2="132.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="49.400" y1="160.400" x2="49.400" y2="133.600" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
+<line x1="48.000" y1="94.000" x2="50.800" y2="94.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="48.000" y1="74.000" x2="50.800" y2="74.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="48.700" y1="94.000" x2="48.700" y2="74.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="49.400" y1="94.000" x2="49.400" y2="74.000" stroke="#6d8992" stroke-width="0.38" stroke-linecap="butt"/>
+<line x1="50.100" y1="94.000" x2="50.100" y2="74.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="49.400" y1="92.400" x2="49.400" y2="75.600" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
+<line x1="213.200" y1="266.000" x2="216.000" y2="266.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="213.200" y1="230.000" x2="216.000" y2="230.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="213.900" y1="266.000" x2="213.900" y2="230.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="214.600" y1="266.000" x2="214.600" y2="230.000" stroke="#6d8992" stroke-width="0.38" stroke-linecap="butt"/>
+<line x1="215.300" y1="266.000" x2="215.300" y2="230.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="214.600" y1="264.400" x2="214.600" y2="231.600" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
+<line x1="213.200" y1="206.000" x2="216.000" y2="206.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="213.200" y1="170.000" x2="216.000" y2="170.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="213.900" y1="206.000" x2="213.900" y2="170.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="214.600" y1="206.000" x2="214.600" y2="170.000" stroke="#6d8992" stroke-width="0.38" stroke-linecap="butt"/>
+<line x1="215.300" y1="206.000" x2="215.300" y2="170.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="214.600" y1="204.400" x2="214.600" y2="171.600" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
+<line x1="213.200" y1="142.000" x2="216.000" y2="142.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="213.200" y1="126.000" x2="216.000" y2="126.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="213.900" y1="142.000" x2="213.900" y2="126.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="214.600" y1="142.000" x2="214.600" y2="126.000" stroke="#6d8992" stroke-width="0.38" stroke-linecap="butt"/>
+<line x1="215.300" y1="142.000" x2="215.300" y2="126.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="214.600" y1="140.400" x2="214.600" y2="127.600" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
+<line x1="213.200" y1="102.000" x2="216.000" y2="102.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="213.200" y1="70.000" x2="216.000" y2="70.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="213.900" y1="102.000" x2="213.900" y2="70.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="214.600" y1="102.000" x2="214.600" y2="70.000" stroke="#6d8992" stroke-width="0.38" stroke-linecap="butt"/>
+<line x1="215.300" y1="102.000" x2="215.300" y2="70.000" stroke="#6d6357" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="214.600" y1="100.400" x2="214.600" y2="71.600" stroke="#6d8992" stroke-width="0.18" stroke-linecap="butt" stroke-dasharray="0.8 0.7"/>
+<line x1="78.000" y1="179.200" x2="78.000" y2="176.400" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="110.000" y1="179.200" x2="110.000" y2="176.400" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="79.000" y1="178.220" x2="94.640" y2="178.220" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<line x1="93.360" y1="177.296" x2="109.000" y2="177.296" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<line x1="96.000" y1="112.400" x2="96.000" y2="109.600" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="112.000" y1="112.400" x2="112.000" y2="109.600" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="96.800" y1="109.600" x2="96.800" y2="93.200" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<path d="M 113.200 109.600 A 16.400 16.400 0 0 0 96.800 93.200" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
+<line x1="137.600" y1="238.000" x2="140.400" y2="238.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="137.600" y1="220.000" x2="140.400" y2="220.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="140.400" y1="237.200" x2="156.800" y2="237.200" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<path d="M 140.400 220.800 A 16.400 16.400 0 0 1 156.800 237.200" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
+<line x1="137.600" y1="194.000" x2="140.400" y2="194.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="137.600" y1="176.000" x2="140.400" y2="176.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="140.400" y1="193.200" x2="156.800" y2="193.200" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<path d="M 140.400 176.800 A 16.400 16.400 0 0 1 156.800 193.200" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
+<line x1="137.600" y1="142.000" x2="140.400" y2="142.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="137.600" y1="126.000" x2="140.400" y2="126.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="140.400" y1="141.200" x2="156.800" y2="141.200" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<path d="M 140.400 124.800 A 16.400 16.400 0 0 1 156.800 141.200" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
+<line x1="137.600" y1="102.000" x2="140.400" y2="102.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="137.600" y1="84.000" x2="140.400" y2="84.000" stroke="#211f1c" stroke-width="0.28" stroke-linecap="butt"/>
+<line x1="140.400" y1="101.200" x2="156.800" y2="101.200" stroke="#6d6357" stroke-width="0.45" stroke-linecap="butt"/>
+<path d="M 140.400 84.800 A 16.400 16.400 0 0 1 156.800 101.200" fill="none" stroke="#6d6357" stroke-width="0.22" stroke-linecap="butt" stroke-linejoin="miter" stroke-dasharray="1.1 1.0"/>
+<rect x="51.000" y="216.000" width="4.000" height="18.000" rx="0" fill="none" stroke="#b4552d" stroke-width="0.35" stroke-dasharray="1.2 0.9"/>
+<rect x="27.000" y="216.000" width="8.000" height="18.000" rx="0" fill="none" stroke="#b4552d" stroke-width="0.35" stroke-dasharray="1.2 0.9"/>
+<line x1="53.000" y1="225.000" x2="31.000" y2="225.000" stroke="#b4552d" stroke-width="0.28" stroke-linecap="butt" stroke-dasharray="1.1 0.8"/>
+<text x="53.000" y="228.600" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.5" fill="#b4552d" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">AC</text>
+<text x="31.000" y="228.600" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.15" fill="#b4552d" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">COND.</text>
+<rect x="209.000" y="240.000" width="4.000" height="16.000" rx="0" fill="none" stroke="#b4552d" stroke-width="0.35" stroke-dasharray="1.2 0.9"/>
+<text x="211.000" y="248.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.4" fill="#b4552d" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle" transform="rotate(-90 211.000 248.000)">AC</text>
+<line x1="213.000" y1="248.000" x2="215.200" y2="248.000" stroke="#b4552d" stroke-width="0.28" stroke-linecap="butt" stroke-dasharray="1.0 0.7"/>
+<rect x="209.000" y="180.000" width="4.000" height="16.000" rx="0" fill="none" stroke="#b4552d" stroke-width="0.35" stroke-dasharray="1.2 0.9"/>
+<text x="211.000" y="188.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.4" fill="#b4552d" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle" transform="rotate(-90 211.000 188.000)">AC</text>
+<line x1="213.000" y1="188.000" x2="215.200" y2="188.000" stroke="#b4552d" stroke-width="0.28" stroke-linecap="butt" stroke-dasharray="1.0 0.7"/>
+<rect x="209.000" y="78.000" width="4.000" height="16.000" rx="0" fill="none" stroke="#b4552d" stroke-width="0.35" stroke-dasharray="1.2 0.9"/>
+<text x="211.000" y="86.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.4" fill="#b4552d" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle" transform="rotate(-90 211.000 86.000)">AC</text>
+<line x1="213.000" y1="86.000" x2="215.200" y2="86.000" stroke="#b4552d" stroke-width="0.28" stroke-linecap="butt" stroke-dasharray="1.0 0.7"/>
+<line x1="215.200" y1="256.000" x2="215.200" y2="58.000" stroke="#b4552d" stroke-width="0.3" stroke-linecap="butt" stroke-dasharray="1.2 0.8"/>
+<line x1="215.200" y1="58.000" x2="214.000" y2="58.000" stroke="#b4552d" stroke-width="0.3" stroke-linecap="butt" stroke-dasharray="1.2 0.8"/>
+<text x="214.000" y="156.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.35" fill="#b4552d" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round" transform="rotate(-90 214.000 156.000)">LINHA FRIGORÍGENA NO FORRO → ÁREA TÉCNICA</text>
+<text x="214.000" y="52.400" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.2" fill="#b4552d" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">→ FUNDOS</text>
+<circle cx="68.000" cy="242.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="63.400" y1="242.000" x2="72.600" y2="242.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="68.000" y1="246.600" x2="68.000" y2="237.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="100.000" cy="194.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="95.400" y1="194.000" x2="104.600" y2="194.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="100.000" y1="198.600" x2="100.000" y2="189.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="80.000" cy="156.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="75.400" y1="156.000" x2="84.600" y2="156.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="80.000" y1="160.600" x2="80.000" y2="151.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="96.000" cy="126.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="91.400" y1="126.000" x2="100.600" y2="126.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="96.000" y1="130.600" x2="96.000" y2="121.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="82.000" cy="82.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="77.400" y1="82.000" x2="86.600" y2="82.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="82.000" y1="86.600" x2="82.000" y2="77.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="128.600" cy="210.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="124.000" y1="210.000" x2="133.200" y2="210.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="128.600" y1="214.600" x2="128.600" y2="205.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="128.600" cy="154.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="124.000" y1="154.000" x2="133.200" y2="154.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="128.600" y1="158.600" x2="128.600" y2="149.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="128.600" cy="104.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="124.000" y1="104.000" x2="133.200" y2="104.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="128.600" y1="108.600" x2="128.600" y2="99.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="176.000" cy="248.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="171.400" y1="248.000" x2="180.600" y2="248.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="176.000" y1="252.600" x2="176.000" y2="243.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="176.000" cy="184.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="171.400" y1="184.000" x2="180.600" y2="184.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="176.000" y1="188.600" x2="176.000" y2="179.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="176.000" cy="86.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="171.400" y1="86.000" x2="180.600" y2="86.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="176.000" y1="90.600" x2="176.000" y2="81.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="164.000" cy="134.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="159.400" y1="134.000" x2="168.600" y2="134.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="164.000" y1="138.600" x2="164.000" y2="129.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="64.000" cy="302.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="59.400" y1="302.000" x2="68.600" y2="302.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="64.000" y1="306.600" x2="64.000" y2="297.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="124.000" cy="302.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="119.400" y1="302.000" x2="128.600" y2="302.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="124.000" y1="306.600" x2="124.000" y2="297.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="36.000" cy="178.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="31.400" y1="178.000" x2="40.600" y2="178.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="36.000" y1="182.600" x2="36.000" y2="173.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="228.000" cy="178.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="223.400" y1="178.000" x2="232.600" y2="178.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="228.000" y1="182.600" x2="228.000" y2="173.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="128.000" cy="38.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="123.400" y1="38.000" x2="132.600" y2="38.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="128.000" y1="42.600" x2="128.000" y2="33.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="182.000" cy="338.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="177.400" y1="338.000" x2="186.600" y2="338.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="182.000" y1="342.600" x2="182.000" y2="333.400" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="72.000" cy="-46.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="67.400" y1="-46.000" x2="76.600" y2="-46.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="72.000" y1="-41.400" x2="72.000" y2="-50.600" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="220.000" cy="-46.000" r="3.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="215.400" y1="-46.000" x2="224.600" y2="-46.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="220.000" y1="-41.400" x2="220.000" y2="-50.600" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<circle cx="80.000" cy="224.000" r="4.000" fill="none" stroke="#8a6b1f" stroke-width="0.3"/>
+<line x1="80.000" y1="224.000" x2="84.400" y2="224.000" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<line x1="80.000" y1="224.000" x2="77.800" y2="220.189" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<line x1="80.000" y1="224.000" x2="77.800" y2="227.811" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<circle cx="176.000" cy="248.000" r="4.000" fill="none" stroke="#8a6b1f" stroke-width="0.3"/>
+<line x1="176.000" y1="248.000" x2="180.400" y2="248.000" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<line x1="176.000" y1="248.000" x2="173.800" y2="244.189" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<line x1="176.000" y1="248.000" x2="173.800" y2="251.811" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<circle cx="176.000" cy="184.000" r="4.000" fill="none" stroke="#8a6b1f" stroke-width="0.3"/>
+<line x1="176.000" y1="184.000" x2="180.400" y2="184.000" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<line x1="176.000" y1="184.000" x2="173.800" y2="180.189" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<line x1="176.000" y1="184.000" x2="173.800" y2="187.811" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<circle cx="176.000" cy="86.000" r="4.000" fill="none" stroke="#8a6b1f" stroke-width="0.3"/>
+<line x1="176.000" y1="86.000" x2="180.400" y2="86.000" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<line x1="176.000" y1="86.000" x2="173.800" y2="82.189" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<line x1="176.000" y1="86.000" x2="173.800" y2="89.811" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<circle cx="92.000" cy="300.000" r="4.000" fill="none" stroke="#8a6b1f" stroke-width="0.3"/>
+<line x1="92.000" y1="300.000" x2="96.400" y2="300.000" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<line x1="92.000" y1="300.000" x2="89.800" y2="296.189" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<line x1="92.000" y1="300.000" x2="89.800" y2="303.811" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<circle cx="113.200" cy="257.000" r="2.600" fill="#f6f1e7" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="113.200" y1="257.000" x2="117.600" y2="253.400" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<circle cx="136.400" cy="257.000" r="2.600" fill="#f6f1e7" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="136.400" y1="257.000" x2="140.800" y2="253.400" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<circle cx="54.400" cy="175.000" r="2.600" fill="#f6f1e7" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="54.400" y1="175.000" x2="58.800" y2="171.400" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<circle cx="54.400" cy="112.000" r="2.600" fill="#f6f1e7" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="54.400" y1="112.000" x2="58.800" y2="108.400" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<circle cx="136.400" cy="144.000" r="2.600" fill="#f6f1e7" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="136.400" y1="144.000" x2="140.800" y2="140.400" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<circle cx="136.400" cy="80.000" r="2.600" fill="#f6f1e7" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="136.400" y1="80.000" x2="140.800" y2="76.400" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<circle cx="136.400" cy="219.000" r="2.600" fill="#f6f1e7" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="136.400" y1="219.000" x2="140.800" y2="215.400" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<circle cx="136.400" cy="167.000" r="2.600" fill="#f6f1e7" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="136.400" y1="167.000" x2="140.800" y2="163.400" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<circle cx="113.000" cy="111.000" r="2.600" fill="#f6f1e7" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="113.000" y1="111.000" x2="117.400" y2="107.400" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<circle cx="119.000" cy="96.000" r="2.600" fill="#f6f1e7" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="119.000" y1="96.000" x2="123.400" y2="92.400" stroke="#8a6b1f" stroke-width="0.4" stroke-linecap="butt"/>
+<rect x="51.000" y="224.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="53.000" y1="228.000" x2="53.000" y2="224.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="55.000" y1="228.000" x2="55.000" y2="224.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="54.000" y="230.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="111.000" y="208.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="113.000" y1="212.000" x2="113.000" y2="208.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="115.000" y1="212.000" x2="115.000" y2="208.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="114.000" y="214.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="51.000" y="184.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="53.000" y1="188.000" x2="53.000" y2="184.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="55.000" y1="188.000" x2="55.000" y2="184.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="54.000" y="190.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="51.000" y="164.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="53.000" y1="168.000" x2="53.000" y2="164.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="55.000" y1="168.000" x2="55.000" y2="164.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="54.000" y="170.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="51.000" y="128.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="53.000" y1="132.000" x2="53.000" y2="128.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="55.000" y1="132.000" x2="55.000" y2="128.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="54.000" y="134.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="102.200" y="163.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="104.200" y1="167.000" x2="104.200" y2="163.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="106.200" y1="167.000" x2="106.200" y2="163.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="105.200" y="169.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="102.200" y="138.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="104.200" y1="142.000" x2="104.200" y2="138.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="106.200" y1="142.000" x2="106.200" y2="138.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="105.200" y="144.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="107.000" y="166.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#5b6650" stroke-width="0.35"/>
+<line x1="109.000" y1="170.000" x2="109.000" y2="166.000" stroke="#5b6650" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="111.000" y1="170.000" x2="111.000" y2="166.000" stroke="#5b6650" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="110.000" y="172.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#5b6650" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">G</text>
+<rect x="96.000" y="115.600" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#b4552d" stroke-width="0.35"/>
+<line x1="98.000" y1="119.600" x2="98.000" y2="115.600" stroke="#b4552d" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="100.000" y1="119.600" x2="100.000" y2="115.600" stroke="#b4552d" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="99.000" y="122.400" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#b4552d" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">F</text>
+<rect x="52.000" y="96.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="54.000" y1="100.000" x2="54.000" y2="96.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="56.000" y1="100.000" x2="56.000" y2="96.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="55.000" y="102.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="66.000" y="96.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="68.000" y1="100.000" x2="68.000" y2="96.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="70.000" y1="100.000" x2="70.000" y2="96.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="69.000" y="102.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="102.000" y="65.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#b4552d" stroke-width="0.35"/>
+<line x1="104.000" y1="69.000" x2="104.000" y2="65.000" stroke="#b4552d" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="106.000" y1="69.000" x2="106.000" y2="65.000" stroke="#b4552d" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="105.000" y="71.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#b4552d" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">F</text>
+<rect x="109.000" y="98.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="111.000" y1="102.000" x2="111.000" y2="98.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="113.000" y1="102.000" x2="113.000" y2="98.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="112.000" y="104.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="141.000" y="143.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="143.000" y1="147.000" x2="143.000" y2="143.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="145.000" y1="147.000" x2="145.000" y2="143.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="144.000" y="149.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="202.000" y="144.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#b4552d" stroke-width="0.35"/>
+<line x1="204.000" y1="148.000" x2="204.000" y2="144.000" stroke="#b4552d" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="206.000" y1="148.000" x2="206.000" y2="144.000" stroke="#b4552d" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="205.000" y="150.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#b4552d" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">CH</text>
+<rect x="140.000" y="265.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="142.000" y1="269.000" x2="142.000" y2="265.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="144.000" y1="269.000" x2="144.000" y2="265.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="143.000" y="271.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="204.000" y="220.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="206.000" y1="224.000" x2="206.000" y2="220.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="208.000" y1="224.000" x2="208.000" y2="220.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="207.000" y="226.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="140.000" y="222.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="142.000" y1="226.000" x2="142.000" y2="222.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="144.000" y1="226.000" x2="144.000" y2="222.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="143.000" y="228.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="140.000" y="201.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="142.000" y1="205.000" x2="142.000" y2="201.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="144.000" y1="205.000" x2="144.000" y2="201.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="143.000" y="207.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="204.000" y="156.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="206.000" y1="160.000" x2="206.000" y2="156.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="208.000" y1="160.000" x2="208.000" y2="156.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="207.000" y="162.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="140.000" y="99.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="142.000" y1="103.000" x2="142.000" y2="99.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="144.000" y1="103.000" x2="144.000" y2="99.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="143.000" y="105.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="204.000" y="65.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.35"/>
+<line x1="206.000" y1="69.000" x2="206.000" y2="65.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="208.000" y1="69.000" x2="208.000" y2="65.000" stroke="#2f6f7a" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="207.000" y="71.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#2f6f7a" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">T</text>
+<rect x="46.000" y="185.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="48.000" y1="189.000" x2="48.000" y2="185.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="50.000" y1="189.000" x2="50.000" y2="185.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="49.000" y="191.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#8a6b1f" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">EX</text>
+<rect x="230.000" y="160.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="232.000" y1="164.000" x2="232.000" y2="160.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="234.000" y1="164.000" x2="234.000" y2="160.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="233.000" y="166.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#8a6b1f" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">EX</text>
+<rect x="125.000" y="37.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="127.000" y1="41.000" x2="127.000" y2="37.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="129.000" y1="41.000" x2="129.000" y2="37.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="128.000" y="43.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#8a6b1f" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">EX</text>
+<rect x="152.000" y="283.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#b4552d" stroke-width="0.35"/>
+<line x1="154.000" y1="287.000" x2="154.000" y2="283.000" stroke="#b4552d" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="156.000" y1="287.000" x2="156.000" y2="283.000" stroke="#b4552d" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="155.000" y="289.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#b4552d" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">EV</text>
+<rect x="179.000" y="285.000" width="6.000" height="4.000" rx="0" fill="#f6f1e7" stroke="#8a6b1f" stroke-width="0.35"/>
+<line x1="181.000" y1="289.000" x2="181.000" y2="285.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="183.000" y1="289.000" x2="183.000" y2="285.000" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="182.000" y="291.800" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.05" fill="#8a6b1f" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">PO</text>
+<rect x="114.400" y="81.000" width="8.000" height="12.000" rx="0" fill="#f6f1e7" stroke="#211f1c" stroke-width="0.45"/>
+<text x="118.400" y="87.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.4" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">QD</text>
+<line x1="122.400" y1="87.000" x2="135.000" y2="87.000" stroke="#8a6b1f" stroke-width="0.35" stroke-linecap="butt" stroke-dasharray="1.2 0.8"/>
+<text x="136.400" y="87.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.2" fill="#8a6b1f" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">RAMAL</text>
+<rect x="206.000" y="274.000" width="6.000" height="3.600" rx="0" fill="#f6f1e7" stroke="#211f1c" stroke-width="0.35"/>
+<text x="209.000" y="282.400" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.1" fill="#6d6357" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">MEDIDOR</text>
+<text x="99.000" y="204.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.1" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.25" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">SALA</text>
+<text x="128.600" y="245.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.7" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.25" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">HALL</text>
+<text x="100.000" y="140.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.1" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.25" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">COZINHA</text>
+<text x="99.000" y="88.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.1" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.25" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">LAVANDERIA</text>
+<text x="128.600" y="120.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.1" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.25" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">CIRCULAÇÃO</text>
+<text x="184.000" y="224.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.1" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.25" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">QUARTO 1</text>
+<text x="184.000" y="162.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.1" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.25" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">QUARTO 2</text>
+<text x="186.000" y="127.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.1" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.25" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">BANHEIRO</text>
+<text x="184.000" y="66.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.1" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0.25" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">QUARTO 3</text>
+<text x="88.000" y="316.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.6" fill="#6d6357" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round">VARANDA</text>
+<text x="194.000" y="338.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.5" fill="#6d6357" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle" stroke="#f6f1e7" stroke-width="1.0" paint-order="stroke" stroke-linejoin="round" transform="rotate(-90 194.000 338.000)">CARPORT</text>
+<text x="262.000" y="28.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.3" fill="#211f1c" text-anchor="start" font-weight="700" letter-spacing="0.3" dominant-baseline="middle">QUADRO DE CARGAS (PREVISÃO)</text>
+<line x1="262.000" y1="32.000" x2="400.000" y2="32.000" stroke="#211f1c" stroke-width="0.35" stroke-linecap="butt"/>
+<text x="262.000" y="35.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.55" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">L1</text>
+<text x="279.000" y="35.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Iluminação social</text>
+<text x="370.000" y="35.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">10 A</text>
+<text x="390.000" y="35.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">1,5</text>
+<text x="262.000" y="39.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.55" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">L2</text>
+<text x="279.000" y="39.500" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Iluminação quartos</text>
+<text x="370.000" y="39.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">10 A</text>
+<text x="390.000" y="39.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">1,5</text>
+<text x="262.000" y="44.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.55" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">T1</text>
+<text x="279.000" y="44.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Tomadas sala / hall</text>
+<text x="370.000" y="44.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">16 A</text>
+<text x="390.000" y="44.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">2,5</text>
+<text x="262.000" y="48.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.55" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">T2</text>
+<text x="279.000" y="48.500" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Tomadas cozinha</text>
+<text x="370.000" y="48.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">16 A</text>
+<text x="390.000" y="48.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">2,5</text>
+<text x="262.000" y="53.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.55" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">T3</text>
+<text x="279.000" y="53.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Lavanderia</text>
+<text x="370.000" y="53.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">16 A</text>
+<text x="390.000" y="53.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">2,5</text>
+<text x="262.000" y="57.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.55" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">T4</text>
+<text x="279.000" y="57.500" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Banho</text>
+<text x="370.000" y="57.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">16 A</text>
+<text x="390.000" y="57.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">2,5</text>
+<text x="262.000" y="62.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.55" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">T5</text>
+<text x="279.000" y="62.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Quartos</text>
+<text x="370.000" y="62.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">16 A</text>
+<text x="390.000" y="62.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">2,5</text>
+<text x="262.000" y="66.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.55" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">AC-01</text>
+<text x="279.000" y="66.500" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Sala 12.000 BTU</text>
+<text x="370.000" y="66.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">16 A</text>
+<text x="390.000" y="66.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">2,5</text>
+<text x="262.000" y="71.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.55" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">AC-02</text>
+<text x="279.000" y="71.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Q1 9.000 BTU</text>
+<text x="370.000" y="71.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">16 A</text>
+<text x="390.000" y="71.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">2,5</text>
+<text x="262.000" y="75.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.55" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">AC-03</text>
+<text x="279.000" y="75.500" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Q2 9.000 BTU</text>
+<text x="370.000" y="75.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">16 A</text>
+<text x="390.000" y="75.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">2,5</text>
+<text x="262.000" y="80.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.55" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">AC-04</text>
+<text x="279.000" y="80.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Q3 9.000 BTU</text>
+<text x="370.000" y="80.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">16 A</text>
+<text x="390.000" y="80.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">2,5</text>
+<text x="262.000" y="84.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.55" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">CH</text>
+<text x="279.000" y="84.500" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Chuveiro (backup)</text>
+<text x="370.000" y="84.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">32 A</text>
+<text x="390.000" y="84.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">6,0</text>
+<text x="262.000" y="89.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.55" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">PU</text>
+<text x="279.000" y="89.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Pressurizador</text>
+<text x="370.000" y="89.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">16 A</text>
+<text x="390.000" y="89.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">2,5</text>
+<text x="262.000" y="93.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.55" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">PO</text>
+<text x="279.000" y="93.500" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Portão / externas</text>
+<text x="370.000" y="93.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">16 A</text>
+<text x="390.000" y="93.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">2,5</text>
+<text x="262.000" y="98.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.55" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">SOL</text>
+<text x="279.000" y="98.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Solar / inversor</text>
+<text x="370.000" y="98.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">20 A</text>
+<text x="390.000" y="98.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">4,0</text>
+<line x1="262.000" y1="100.000" x2="400.000" y2="100.000" stroke="#211f1c" stroke-width="0.35" stroke-linecap="butt"/>
+<text x="262.000" y="103.500" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.35" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Disjuntor geral 63 A • DR 40 A/30 mA • DPS • aterramento</text>
+<text x="262.000" y="107.100" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.35" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Carga instalada ≈ 14,5 kW • demanda ≈ 9,0 kW</text>
+<text x="262.000" y="116.500" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.3" fill="#211f1c" text-anchor="start" font-weight="700" letter-spacing="0.3" dominant-baseline="middle">CLIMATIZAÇÃO — PRÉ-INSTALAÇÃO</text>
+<line x1="262.000" y1="120.500" x2="400.000" y2="120.500" stroke="#8f8476" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="262.000" y="123.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">AC-01</text>
+<text x="279.000" y="123.500" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.5" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Sala</text>
+<text x="334.000" y="123.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">12.000</text>
+<text x="354.000" y="123.500" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Varanda oeste</text>
+<text x="262.000" y="128.300" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">AC-02</text>
+<text x="279.000" y="128.300" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.5" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Quarto 1</text>
+<text x="334.000" y="128.300" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">9.000</text>
+<text x="354.000" y="128.300" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Área técnica</text>
+<text x="262.000" y="133.100" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">AC-03</text>
+<text x="279.000" y="133.100" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.5" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Quarto 2</text>
+<text x="334.000" y="133.100" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">9.000</text>
+<text x="354.000" y="133.100" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Área técnica</text>
+<text x="262.000" y="137.900" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">AC-04</text>
+<text x="279.000" y="137.900" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.5" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Quarto 3</text>
+<text x="334.000" y="137.900" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#211f1c" text-anchor="end" font-weight="400" letter-spacing="0" dominant-baseline="middle">9.000</text>
+<text x="354.000" y="137.900" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Área técnica</text>
+<line x1="262.000" y1="140.200" x2="400.000" y2="140.200" stroke="#8f8476" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="262.000" y="143.700" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.35" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Linha 1/4&quot; + 3/8&quot; • dreno 25 mm • sleeve 70 mm</text>
+<text x="262.000" y="147.300" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.35" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Circuito dedicado 220 V • DR • disjuntor 16 A</text>
+<text x="262.000" y="157.700" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.3" fill="#211f1c" text-anchor="start" font-weight="700" letter-spacing="0.3" dominant-baseline="middle">LEGENDA</text>
+<circle cx="265.000" cy="164.700" r="1.200" fill="#f7e6b8" stroke="#8a6b1f" stroke-width="0.3"/>
+<line x1="263.800" y1="164.700" x2="266.200" y2="164.700" stroke="#8a6b1f" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="265.000" y1="163.500" x2="265.000" y2="165.900" stroke="#8a6b1f" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="270.000" y="164.700" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Ponto de luz</text>
+<circle cx="265.000" cy="170.700" r="1.200" fill="none" stroke="#8a6b1f" stroke-width="0.3"/>
+<line x1="263.900" y1="169.700" x2="266.100" y2="171.700" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="263.900" y1="171.700" x2="266.100" y2="169.700" stroke="#8a6b1f" stroke-width="0.3" stroke-linecap="butt"/>
+<text x="270.000" y="170.700" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Ventilador de teto</text>
+<circle cx="265.000" cy="176.700" r="0.800" fill="#f6f1e7" stroke="#8a6b1f" stroke-width="0.3"/>
+<line x1="265.000" y1="176.700" x2="266.400" y2="177.700" stroke="#8a6b1f" stroke-width="0.35" stroke-linecap="butt"/>
+<text x="270.000" y="176.700" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Interruptor</text>
+<rect x="263.500" y="181.500" width="3.000" height="2.400" rx="0" fill="#f6f1e7" stroke="#2f6f7a" stroke-width="0.3"/>
+<line x1="264.600" y1="181.500" x2="264.600" y2="183.900" stroke="#2f6f7a" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="270.000" y="182.700" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Tomada 2P+T</text>
+<rect x="263.200" y="187.500" width="3.600" height="2.400" rx="0" fill="none" stroke="#b4552d" stroke-width="0.35" stroke-dasharray="0.9 0.7"/>
+<text x="270.000" y="188.700" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">AC — previsão / infra</text>
+<rect x="263.500" y="193.500" width="3.000" height="2.400" rx="0" fill="#f6f1e7" stroke="#211f1c" stroke-width="0.3"/>
+<text x="270.000" y="194.700" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Quadro de distribuição</text>
+<text x="262.000" y="300.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.3" fill="#211f1c" text-anchor="start" font-weight="700" letter-spacing="0.3" dominant-baseline="middle">DIAGRAMA UNIFILAR (SIMPLIFICADO)</text>
+<rect x="272.000" y="310.000" width="44.000" height="10.000" rx="0" fill="#f6f1e7" stroke="#211f1c" stroke-width="0.35"/>
+<text x="294.000" y="315.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.6" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">RAMAL 63 A</text>
+<line x1="294.000" y1="320.000" x2="294.000" y2="328.000" stroke="#211f1c" stroke-width="0.4" stroke-linecap="butt"/>
+<rect x="272.000" y="328.000" width="44.000" height="14.000" rx="0" fill="#f6f1e7" stroke="#211f1c" stroke-width="0.45"/>
+<text x="294.000" y="335.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.7" fill="#211f1c" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">QD 24/32</text>
+<line x1="294.000" y1="342.000" x2="294.000" y2="350.000" stroke="#211f1c" stroke-width="0.4" stroke-linecap="butt"/>
+<rect x="276.000" y="350.000" width="36.000" height="9.000" rx="0" fill="#f6f1e7" stroke="#b4552d" stroke-width="0.35"/>
+<text x="294.000" y="354.500" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.5" fill="#b4552d" text-anchor="middle" font-weight="400" letter-spacing="0" dominant-baseline="middle">DR 40A / DPS</text>
+<line x1="294.000" y1="359.000" x2="294.000" y2="367.000" stroke="#211f1c" stroke-width="0.4" stroke-linecap="butt"/>
+<line x1="276.000" y1="367.000" x2="312.000" y2="367.000" stroke="#211f1c" stroke-width="0.6" stroke-linecap="butt"/>
+<line x1="276.000" y1="367.000" x2="276.000" y2="375.000" stroke="#211f1c" stroke-width="0.35" stroke-linecap="butt"/>
+<text x="276.000" y="379.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.4" fill="#6d6357" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">L</text>
+<line x1="285.000" y1="367.000" x2="285.000" y2="375.000" stroke="#211f1c" stroke-width="0.35" stroke-linecap="butt"/>
+<text x="285.000" y="379.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.4" fill="#6d6357" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">T</text>
+<line x1="294.000" y1="367.000" x2="294.000" y2="375.000" stroke="#211f1c" stroke-width="0.35" stroke-linecap="butt"/>
+<text x="294.000" y="379.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.4" fill="#b4552d" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">AC</text>
+<line x1="303.000" y1="367.000" x2="303.000" y2="375.000" stroke="#211f1c" stroke-width="0.35" stroke-linecap="butt"/>
+<text x="303.000" y="379.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.4" fill="#6d6357" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">CH</text>
+<line x1="312.000" y1="367.000" x2="312.000" y2="375.000" stroke="#211f1c" stroke-width="0.35" stroke-linecap="butt"/>
+<text x="312.000" y="379.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.4" fill="#6d6357" text-anchor="middle" font-weight="700" letter-spacing="0" dominant-baseline="middle">PU</text>
+<text x="262.000" y="392.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.35" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">AC: 4 circuitos dedicados 220 V; condensadoras na área técnica.</text>
+<text x="262.000" y="390.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="2.3" fill="#211f1c" text-anchor="start" font-weight="700" letter-spacing="0.3" dominant-baseline="middle">NOTAS DE EXECUÇÃO</text>
+<text x="262.000" y="398.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">1. A infraestrutura de AC deve ser executada antes do forro:</text>
+<text x="262.000" y="402.200" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">   eletroduto, linha frigorígena, dreno e sleeve de 70 mm.</text>
+<text x="262.000" y="406.400" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">2. Cada evaporadora tem circuito dedicado 220 V, DR e</text>
+<text x="262.000" y="410.600" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">   disjuntor; a condensadora é alimentada pela evaporadora.</text>
+<text x="262.000" y="414.800" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">3. A linha frigorígena sobe para o forro e corre até a área</text>
+<text x="262.000" y="419.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">   técnica nos fundos; não cortar parede estrutural na horizontal.</text>
+<text x="262.000" y="423.200" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">4. Dreno com caimento mínimo de 1% e sifão; nunca deixar</text>
+<text x="262.000" y="427.400" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">   pingar na parede ou no piso.</text>
+<text x="262.000" y="431.600" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">5. Condensadoras em local ventilado, com 30 cm de folga,</text>
+<text x="262.000" y="435.800" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">   longe de janelas e com acesso para manutenção.</text>
+<text x="262.000" y="440.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">6. Prever aterramento, DPS e DR; conferir carga total.</text>
+<text x="262.000" y="444.200" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">7. Projeto elétrico executivo e instalação por profissional</text>
+<text x="262.000" y="448.400" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">   habilitado, com ART e teste de continuidade.</text>
+<rect x="232.000" y="486.000" width="176.000" height="94.000" rx="0" fill="none" stroke="#211f1c" stroke-width="0.5"/>
+<line x1="232.000" y1="501.000" x2="408.000" y2="501.000" stroke="#211f1c" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="341.120" y1="501.000" x2="341.120" y2="580.000" stroke="#211f1c" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="232.000" y1="565.000" x2="408.000" y2="565.000" stroke="#211f1c" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="236.000" y="492.200" font-family="Georgia, 'Times New Roman', serif" font-size="7.2" fill="#211f1c" text-anchor="start" font-weight="700" letter-spacing="0.35" dominant-baseline="middle">CASA BASE</text>
+<text x="236.000" y="497.400" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.85" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0.35" dominant-baseline="middle">ARQUITETURA ESSENCIAL • CONSTRUÇÃO CONSCIENTE</text>
+<text x="236.000" y="508.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="3.4" fill="#211f1c" text-anchor="start" font-weight="700" letter-spacing="0.45" dominant-baseline="middle">ELÉTRICA E CLIMATIZAÇÃO — PREVISÃO</text>
+<text x="236.000" y="514.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="2.3" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">ESCALA 1:50</text>
+<text x="236.000" y="520.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="2.1" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">AC EM SALA + 3 QUARTOS • INFRA COMPLETA</text>
+<text x="236.000" y="526.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.9" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">CARGAS E CIRCUITOS INDICATIVOS • PROJETO EXECUTIVO OBRIGATÓRIO</text>
+<text x="345.120" y="508.000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.8" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0.3" dominant-baseline="middle">PRANCHA</text>
+<text x="345.120" y="515.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="4.6" fill="#211f1c" text-anchor="start" font-weight="700" letter-spacing="0" dominant-baseline="middle">06/08</text>
+<text x="345.120" y="522.000" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="1.8" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">01 — DEZ/2026</text>
+<text x="236.000" y="570.800" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#b4552d" text-anchor="start" font-weight="700" letter-spacing="0.15" dominant-baseline="middle">ANTEPROJETO PARA ESTUDO. NÃO EXECUTAR SEM PROJETO EXECUTIVO, ESTRUTURAL E ART/RRT.</text>
+<text x="236.000" y="574.800" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.55" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Verifique recuos, taxas de ocupação e legislação municipal antes de construir.</text>
+<text x="236.000" y="577.400" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1.45" fill="#6d6357" text-anchor="start" font-weight="400" letter-spacing="0" dominant-baseline="middle">Desenho gerado para o manual Casa Base • dezembro/2026 • dimensões em metros.</text>
+</svg>

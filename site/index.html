@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa Base — um manual para construir bem com o que você tem</title>
+  <meta name="description" content="Anteprojeto completo, manual e ferramenta para construir uma casa segura, bonita e econômica: 94 m², 3 quartos, varanda perimetral, radier, alvenaria estrutural e infra de ar-condicionado.">
+  <meta name="theme-color" content="#f4efe6">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <noscript><div class="wrap" style="padding:14px 0;border-bottom:1px solid var(--line);font-size:.85rem">Ative o JavaScript para usar o roteiro e as calculadoras. O manual completo está em <a href="manual/index.html" style="text-decoration:underline">manual/index.html</a>.</div></noscript>
+
+  <header class="site-header" id="topo">
+    <div class="wrap header-inner">
+      <a class="brand" href="#topo" aria-label="Casa Base — início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M3 15 16 4l13 11" stroke="currentColor" stroke-width="1.8"/><path d="M7 14v14h18V14" stroke="currentColor" stroke-width="1.8"/><path d="M12 28v-8h8v8" stroke="currentColor" stroke-width="1.8"/></svg>
+        </span>
+        <span class="brand-text">CASA BASE</span>
+      </a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="#projeto">Projeto</a>
+        <a href="#roteiro">Roteiro</a>
+        <a href="#orcamento">Orçamento</a>
+        <a href="#materiais">Materiais</a>
+        <a href="#decisoes">Decisões</a>
+        <a href="#manual">Manual</a>
+        <a class="nav-cta" href="#roteiro">Começar</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile">
+        <span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="menu-mobile" aria-label="Menu mobile" hidden>
+      <a href="#projeto">Projeto</a>
+      <a href="#roteiro">Roteiro</a>
+      <a href="#orcamento">Orçamento</a>
+      <a href="#materiais">Materiais</a>
+      <a href="#decisoes">Decisões</a>
+      <a href="#manual">Manual</a>
+      <a href="#baixar">Baixar</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="dot"></span> Anteprojeto · manual · ferramenta</p>
+          <h1>Uma casa boa não começa com acabamento. Começa com <em>decisão</em>.</h1>
+          <p class="lead">94 m², três quartos, varanda perimetral e pé direito de 3,20 m. Um projeto completo para construir com segurança, conforto e custo-benefício — do terreno ao habite-se.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#roteiro">Começar o roteiro <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#projeto">Explorar o projeto</a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>Área da casa</dt><dd>94,08 m²</dd></div>
+            <div><dt>Quartos</dt><dd>3</dd></div>
+            <div><dt>Pé direito</dt><dd>3,20 m</dd></div>
+            <div><dt>Área coberta</dt><dd>169,32 m²</dd></div>
+          </dl>
+        </div>
+        <figure class="hero-media reveal">
+          <div class="media-frame">
+            <img src="assets/svg/fachada-hero.svg" alt="Estudo de fachada da Casa Base: casa térrea com telhado em duas águas, varanda, ripado de madeira, vidro e carport." loading="eager">
+            <span class="media-badge">Anteprojeto</span>
+          </div>
+          <figcaption>Estudo de fachada — sul · madeira, vidro, aço e bloco aparente.</figcaption>
+        </figure>
+      </div>
+      <div class="hero-foot wrap">
+        <p>Um projeto para quem quer construir sem fortuna — e sem improviso.</p>
+        <a href="#manifesto" class="scroll-cue">Role para entender <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <!-- MANIFESTO -->
+    <section class="manifesto" id="manifesto">
+      <div class="wrap">
+        <p class="eyebrow light reveal">O princípio</p>
+        <blockquote class="manifesto-quote reveal">Simples não é sinônimo de improvisado.</blockquote>
+        <p class="manifesto-sub reveal">Projeto não é luxo de quem tem dinheiro. É o que evita que você gaste como se tivesse. A Casa Base nasceu para provar que uma casa simples, bem pensada, pode ser mais bonita, segura e durável que muita casa cara sem projeto.</p>
+        <div class="principles">
+          <article class="principle reveal">
+            <span class="principle-num">01</span>
+            <h3>Gaste no que não se vê</h3>
+            <p>Fundação, estrutura, cobertura, impermeabilização, elétrica e hidráulica. O acabamento pode esperar; a estrutura, não.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="principle-num">02</span>
+            <h3>Planeje o todo, construa em fases</h3>
+            <p>Um plano único, executado no ritmo do caixa. A casa essencial primeiro; o paisagismo, o deck e a solar depois.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="principle-num">03</span>
+            <h3>Desenhe para o clima</h3>
+            <p>Beiral, varanda, ventilação cruzada, pé direito alto e telhado ventilado valem mais que ar-condicionado ligado o dia inteiro.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETO -->
+    <section class="section" id="projeto">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="dot"></span> O projeto</p>
+            <h2>Uma planta que resolve o essencial. E o que vem depois.</h2>
+          </div>
+          <p class="section-intro">Três quartos, banheiro, lavanderia, cozinha integrada e uma varanda que protege a casa inteira. As pranchas são um anteprojeto para estudar, orçar e contratar o projeto executivo.</p>
+        </header>
+
+        <div class="project-grid">
+          <div class="plan-card reveal">
+            <div class="plan-toolbar">
+              <div class="plan-tabs" role="tablist" aria-label="Pranchas do projeto">
+                <button class="plan-tab is-active" role="tab" aria-selected="true" data-src="assets/svg/planta-baixa.svg" data-title="Planta baixa — térreo" data-desc="Casa de 94,08 m² com varanda perimetral, carport e áreas molhadas agrupadas.">Planta</button>
+                <button class="plan-tab" role="tab" aria-selected="false" data-src="assets/svg/planta-cobertura.svg" data-title="Planta de cobertura" data-desc="Duas águas, estrutura metálica, beirais de 1,20/2,20 m, calhas, clarabóia e previsão solar.">Cobertura</button>
+                <button class="plan-tab" role="tab" aria-selected="false" data-src="assets/svg/planta-implantacao.svg" data-title="Planta de implantação" data-desc="Lote de 12 × 24 m, recuos, carport, cisterna, fossa e área técnica de AC.">Implantação</button>
+                <button class="plan-tab" role="tab" aria-selected="false" data-src="assets/svg/cortes.svg" data-title="Cortes A-A e B-B" data-desc="Pé direito de 3,20 m, radier, telhado em duas águas e infra de AC.">Cortes</button>
+                <button class="plan-tab" role="tab" aria-selected="false" data-src="assets/svg/fachadas.svg" data-title="Fachadas frontal e lateral" data-desc="Bloco aparente, ripado de madeira, vidro laminado, aço e paisagismo.">Fachadas</button>
+                <button class="plan-tab" role="tab" aria-selected="false" data-src="assets/svg/planta-eletrica.svg" data-title="Elétrica e climatização" data-desc="Circuitos, DR/DPS, tomadas e infraestrutura de AC em sala e três quartos.">Elétrica</button>
+                <button class="plan-tab" role="tab" aria-selected="false" data-src="assets/svg/planta-hidraulica.svg" data-title="Hidráulica e sanitário" data-desc="Água, esgoto, pluvial, cisterna, solar, gás e drenos de AC.">Hidráulica</button>
+                <button class="plan-tab" role="tab" aria-selected="false" data-src="assets/svg/detalhes.svg" data-title="Detalhes construtivos" data-desc="Radier, janela com sleeve de AC, banheiro impermeabilizado e beiral ventilado.">Detalhes</button>
+              </div>
+              <div class="plan-actions">
+                <button class="icon-btn" type="button" id="plan-expand" aria-label="Ampliar planta">⤢</button>
+                <a class="icon-btn" href="assets/svg/planta-baixa.svg" download aria-label="Baixar prancha em SVG">↓</a>
+              </div>
+            </div>
+            <div class="plan-stage" id="plan-stage">
+              <img id="plan-image" src="assets/svg/planta-baixa.svg" alt="Planta baixa da Casa Base" loading="lazy">
+            </div>
+            <div class="plan-footer">
+              <div>
+                <strong id="plan-title">Planta baixa — térreo</strong>
+                <span id="plan-desc">Casa de 94,08 m² com varanda perimetral, carport e áreas molhadas agrupadas.</span>
+                <span class="plan-hint">Explore a prancha · clique para ampliar.</span>
+              </div>
+              <a class="text-link" href="assets/pranchas-casa-base.pdf" target="_blank" rel="noopener">Pranchas em PDF <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+
+          <aside class="room-panel reveal" aria-label="Ambientes da casa">
+            <div class="room-panel-head">
+              <span class="mono-label">Programa</span>
+              <h3>10 ambientes, uma lógica.</h3>
+              <p>Clique em um ambiente para ver o que prever antes de construir.</p>
+            </div>
+            <div class="room-list" id="room-list"></div>
+            <div class="room-total">
+              <span>Área útil</span><strong>83,15 m²</strong>
+              <span>Área construída</span><strong>94,08 m²</strong>
+            </div>
+          </aside>
+        </div>
+
+        <div class="spec-strip reveal">
+          <div><span class="mono-label">Fundação</span><strong>Radier 12 cm</strong><p>Concreto 25 MPa, tela Q-138, cinta de borda e piso polido.</p></div>
+          <div><span class="mono-label">Estrutura</span><strong>Alvenaria 14 cm</strong><p>Bloco de concreto 14×19×39, modulação, graute e cintas.</p></div>
+          <div><span class="mono-label">Cobertura</span><strong>Duas águas</strong><p>Estrutura de aço, telha sanduíche PVDF, beiral e ventilação.</p></div>
+          <div><span class="mono-label">Climatização</span><strong>4 pontos de AC</strong><p>Sala + 3 quartos; linha, dreno, elétrica e área técnica.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROTEIRO -->
+    <section class="section section-soft" id="roteiro">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="dot"></span> O roteiro</p>
+            <h2>Do zero ao habite-se, sem pular etapa.</h2>
+          </div>
+          <p class="section-intro">Marque o que já foi feito. O progresso fica salvo no seu navegador. A ordem importa: projeto, terreno, orçamento e canteiro antes do primeiro bloco.</p>
+        </header>
+
+        <div class="roadmap reveal">
+          <div class="roadmap-top">
+            <div class="progress-block">
+              <div class="progress-head"><span class="mono-label">Progresso da obra</span><strong id="progress-pct">0%</strong></div>
+              <div class="progress-track" role="progressbar" aria-label="Progresso do roteiro" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-track"><span id="progress-bar"></span></div>
+              <p class="progress-note" id="progress-note">Comece pela fase 00 — Decidir.</p>
+            </div>
+            <div class="next-step" id="next-step">
+              <span class="mono-label">Próximo passo</span>
+              <strong>Definir o programa e o orçamento</strong>
+              <button class="text-link" type="button" id="next-step-btn">Ir para a fase <span aria-hidden="true">→</span></button>
+            </div>
+            <button class="btn btn-small btn-ghost" type="button" id="reset-progress">Reiniciar</button>
+          </div>
+
+          <div class="phase-rail" id="phase-rail" role="tablist" aria-label="Fases da obra"></div>
+          <p class="rail-hint">Arraste para o lado para ver todas as fases.</p>
+          <div class="phase-panel" id="phase-panel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORÇAMENTO -->
+    <section class="section section-dark" id="orcamento">
+      <div class="wrap">
+        <header class="section-head light reveal">
+          <div>
+            <p class="eyebrow light"><span class="dot"></span> O orçamento</p>
+            <h2>Quanto custa a Casa Base?</h2>
+          </div>
+          <p class="section-intro light">A referência é R$ 292 mil diretos + 10% de contingência. Ajuste o padrão, a região e o quanto você vai fazer com as próprias mãos.</p>
+        </header>
+
+        <div class="budget-grid">
+          <form class="budget-form reveal" id="budget-form">
+            <div class="preset-row" role="group" aria-label="Cenários de orçamento">
+              <button type="button" class="preset is-active" data-preset="economico">Econômico consciente</button>
+              <button type="button" class="preset" data-preset="conforto">Conforto</button>
+              <button type="button" class="preset" data-preset="premium">Premium</button>
+            </div>
+            <label class="field">
+              <span>Padrão de acabamento</span>
+              <select id="standard">
+                <option value="1">Econômico consciente</option>
+                <option value="1.25">Conforto</option>
+                <option value="1.55">Premium</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Fator regional <output id="region-out">100%</output></span>
+              <input type="range" id="region" min="85" max="125" value="100" step="1">
+              <small>85% (interior/mercado mais barato) a 125% (capital/mercado aquecido).</small>
+            </label>
+            <label class="field">
+              <span>Economia com mutirão <output id="diy-out">0%</output></span>
+              <input type="range" id="diy" min="0" max="25" value="0" step="1">
+              <small>Pintura, paisagismo, limpeza e apoio. Estrutura e instalações continuam profissionais.</small>
+            </label>
+            <label class="field">
+              <span>Contingência <output id="cont-out">10%</output></span>
+              <input type="range" id="contingency" min="5" max="15" value="10" step="1">
+              <small>Reserva para imprevistos. Não use para acabamento.</small>
+            </label>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="button" id="copy-budget">Copiar resumo</button>
+              <a class="btn btn-ghost light" href="assets/orcamento.csv" download>Baixar CSV</a>
+            </div>
+            <p class="form-note">Base dez/2026, Sudeste. Não inclui terreno, projeto, taxas legais, móveis, eletrodomésticos e equipamentos de ar-condicionado. Valores de referência — cote na sua região.</p>
+          </form>
+
+          <div class="budget-result reveal" aria-live="polite">
+            <span class="mono-label">Total estimado</span>
+            <p class="budget-total" id="budget-total">R$ 321.252</p>
+            <p class="budget-m2"><span id="budget-m2">R$ 3.415</span> por m² da casa</p>
+            <div class="budget-rows">
+              <div><span>Total direto</span><strong id="budget-direct">R$ 292.047</strong></div>
+              <div><span>Contingência</span><strong id="budget-cont">R$ 29.205</strong></div>
+              <div><span>Área de referência</span><strong>94,08 m²</strong></div>
+            </div>
+            <div class="bars" id="budget-bars" aria-label="Distribuição do orçamento por etapa"></div>
+            <p class="budget-caption">Onde o dinheiro vai: estrutura, cobertura e instalações concentram a maior parte. É onde não se deve economizar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MATERIAIS -->
+    <section class="section" id="materiais">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="dot"></span> Materiais</p>
+            <h2>Quantidade certa. Desperdício menor.</h2>
+          </div>
+          <p class="section-intro">Uma estimativa rápida para conversar com o fornecedor. Os números partem do projeto e incluem perdas. O projeto executivo e os quantitativos prevalecem.</p>
+        </header>
+
+        <div class="materials-grid">
+          <form class="materials-form reveal" id="materials-form">
+            <label class="field">
+              <span>Área de parede <output id="wall-out">210 m²</output></span>
+              <input type="range" id="wall-area" min="120" max="320" value="210" step="5">
+            </label>
+            <label class="field">
+              <span>Área de telhado <output id="roof-out">174 m²</output></span>
+              <input type="range" id="roof-area" min="100" max="240" value="174" step="2">
+            </label>
+            <label class="field">
+              <span>Área do piso <output id="floor-out">94 m²</output></span>
+              <input type="range" id="floor-area" min="60" max="160" value="94" step="2">
+            </label>
+            <label class="field">
+              <span>Área molhada <output id="wet-out">25 m²</output></span>
+              <input type="range" id="wet-area" min="10" max="50" value="25" step="1">
+            </label>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="button" id="copy-materials">Copiar lista</button>
+            </div>
+            <p class="form-note">Blocos 14×19×39, argamassa 1 cm, radier 12 cm, tela Q-138, telha sanduíche, tinta 2 demãos e porcelanato antiderrapante.</p>
+          </form>
+          <div class="materials-result reveal">
+            <div class="material-list" id="material-list"></div>
+            <p class="materials-note">A lista não inclui ferragens, conexões, acabamentos de detalhe, esquadrias e equipamentos. Use o orçamento completo para isso.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DECISÕES -->
+    <section class="section section-soft" id="decisoes">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="dot"></span> Decisões</p>
+            <h2>As escolhas que mudam o custo — e a vida na casa.</h2>
+          </div>
+          <p class="section-intro">Não existe solução universal. Existe a melhor escolha para o seu terreno, o seu clima, o seu dinheiro e a sua mão de obra.</p>
+        </header>
+        <div class="decision-grid" id="decision-grid"></div>
+      </div>
+    </section>
+
+    <!-- MANUAL -->
+    <section class="section" id="manual">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="dot"></span> O manual</p>
+            <h2>16 capítulos para ler antes de comprar o primeiro bloco.</h2>
+          </div>
+          <p class="section-intro">Do terreno à manutenção. Linguagem direta, checklists, custos e o que ninguém te conta sobre obra.</p>
+        </header>
+        <div class="manual-tools reveal">
+          <label class="search-field">
+            <span class="sr-only">Buscar no manual</span>
+            <input type="search" id="manual-search" placeholder="Buscar: radier, telhado, AC, orçamento…">
+          </label>
+          <a class="text-link" href="manual/index.html">Ver índice completo <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="chapter-grid" id="chapter-grid"></div>
+      </div>
+    </section>
+
+    <!-- DOWNLOADS -->
+    <section class="section section-dark" id="baixar">
+      <div class="wrap">
+        <header class="section-head light reveal">
+          <div>
+            <p class="eyebrow light"><span class="dot"></span> Baixar</p>
+            <h2>Leve o projeto para a obra.</h2>
+          </div>
+          <p class="section-intro light">Manual completo, pranchas, orçamento e desenhos. Imprima, mostre ao pedreiro, leve para a prefeitura.</p>
+        </header>
+        <div class="download-grid reveal">
+          <a class="download-card" href="assets/manual-casa-base.pdf" download>
+            <span class="mono-label">PDF</span><strong>Manual completo</strong>
+            <span>16 capítulos, checklists e tabelas.</span><em>Baixar →</em>
+          </a>
+          <a class="download-card" href="assets/pranchas-casa-base.pdf" download>
+            <span class="mono-label">PDF</span><strong>Pranchas do projeto</strong>
+            <span>Planta, cobertura, cortes, fachadas, elétrica, hidráulica e detalhes.</span><em>Baixar →</em>
+          </a>
+          <a class="download-card" href="assets/orcamento.csv" download>
+            <span class="mono-label">CSV</span><strong>Orçamento detalhado</strong>
+            <span>Item, quantidade, preço unitário e total por etapa.</span><em>Baixar →</em>
+          </a>
+          <a class="download-card" href="assets/svg/planta-baixa.svg" download>
+            <span class="mono-label">SVG</span><strong>Planta baixa</strong>
+            <span>Vetorial, pronta para impressão e edição.</span><em>Baixar →</em>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section contact-section" id="contato">
+      <div class="wrap contact-grid">
+        <div class="reveal">
+          <p class="eyebrow"><span class="dot"></span> Próximo passo</p>
+          <h2>O melhor momento para projetar é antes de comprar o cimento.</h2>
+        </div>
+        <div class="contact-card reveal">
+          <p>Comece pelo roteiro, leia o capítulo do terreno e leve a planta para um arquiteto e um engenheiro. Se tiver dúvida, escreva.</p>
+          <a class="btn btn-primary" href="#roteiro">Abrir o roteiro</a>
+          <a class="text-link" href="mailto:crobertdmelo+casabase@gmail.com">crobertdmelo+casabase@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#topo"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M3 15 16 4l13 11" stroke="currentColor" stroke-width="1.8"/><path d="M7 14v14h18V14" stroke="currentColor" stroke-width="1.8"/><path d="M12 28v-8h8v8" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="brand-text">CASA BASE</span></a>
+        <p class="footer-note">Arquitetura essencial, construção consciente. Um anteprojeto para estudar, orçar e contratar — não substitui projeto executivo, estrutural e ART/RRT.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#projeto">Projeto</a>
+        <a href="#roteiro">Roteiro</a>
+        <a href="#orcamento">Orçamento</a>
+        <a href="manual/index.html">Manual</a>
+        <a href="privacidade.html">Privacidade</a>
+      </div>
+      <div class="footer-meta">
+        <span>© <span id="year">2026</span> Casa Base</span>
+        <span>Feito para quem vai construir.</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="room-dialog" aria-labelledby="room-dialog-title">
+    <button class="modal-close" type="button" aria-label="Fechar">×</button>
+    <span class="mono-label" id="room-dialog-tag">Ambiente</span>
+    <h3 id="room-dialog-title">Sala</h3>
+    <p class="modal-meta" id="room-dialog-meta"></p>
+    <p id="room-dialog-note"></p>
+  </dialog>
+
+  <dialog class="modal modal-plan" id="plan-dialog" aria-labelledby="plan-dialog-title">
+    <button class="modal-close" type="button" aria-label="Fechar">×</button>
+    <span class="mono-label">Prancha</span>
+    <h3 id="plan-dialog-title">Planta baixa</h3>
+    <a class="text-link plan-dialog-link" id="plan-dialog-link" href="assets/svg/planta-baixa.svg" target="_blank" rel="noopener">Abrir SVG em nova aba <span aria-hidden="true">↗</span></a>
+    <div class="plan-modal-body"><img id="plan-dialog-img" src="assets/svg/planta-baixa.svg" alt="Prancha ampliada"></div>
+  </dialog>
+
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

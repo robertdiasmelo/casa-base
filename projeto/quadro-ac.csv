@@ -1,0 +1,5 @@
+codigo,ambiente,area_m2,capacidade_btu,evaporadora,condensadora,circuito,disjuntor,cabo_mm2,linha,dreno,observacao
+AC-01,Sala + hall,17.51,12000,"Parede oeste, acima da janela alta","Varanda oeste, suporte","AC-01",16A,2.5,"1/4 + 3/8",25 mm,"Condensadora na varanda oeste"
+AC-02,Quarto 1,10.92,9000,"Parede leste, acima da janela","Área técnica aos fundos","AC-02",16A,2.5,"1/4 + 3/8",25 mm,"Linha no forro até a área técnica"
+AC-03,Quarto 2,10.92,9000,"Parede leste, acima da janela","Área técnica aos fundos","AC-03",16A,2.5,"1/4 + 3/8",25 mm,"Linha no forro até a área técnica"
+AC-04,Quarto 3,10.19,9000,"Parede leste, acima da janela","Área técnica aos fundos","AC-04",16A,2.5,"1/4 + 3/8",25 mm,"Linha no forro até a área técnica"

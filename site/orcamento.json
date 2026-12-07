@@ -1,0 +1,568 @@
+{
+  "base": "dez/2026 — Sudeste",
+  "areaCasa": 94.08,
+  "areaCoberta": 169.32,
+  "itens": [
+    {
+      "etapa": "A. Preliminares",
+      "item": "Limpeza e preparo do terreno",
+      "unidade": "m²",
+      "quantidade": 120,
+      "preco_unitario": 8.0,
+      "total": 960.0,
+      "observacao": "Roçada, destoco, limpeza"
+    },
+    {
+      "etapa": "A. Preliminares",
+      "item": "Locação da obra (gabarito + laser)",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 1800.0,
+      "total": 1800.0,
+      "observacao": "Eixos, nível e prumo"
+    },
+    {
+      "etapa": "A. Preliminares",
+      "item": "Canteiro: barracão, água, energia, banheiro",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 4500.0,
+      "total": 4500.0,
+      "observacao": "Aluguel/adaptação"
+    },
+    {
+      "etapa": "A. Preliminares",
+      "item": "Andaimes e equipamentos (locação)",
+      "unidade": "mês",
+      "quantidade": 3,
+      "preco_unitario": 900.0,
+      "total": 2700.0,
+      "observacao": "Montagem e retirada"
+    },
+    {
+      "etapa": "A. Preliminares",
+      "item": "Terraplenagem e compactação",
+      "unidade": "m²",
+      "quantidade": 100,
+      "preco_unitario": 25.0,
+      "total": 2500.0,
+      "observacao": "Ajuste de cota"
+    },
+    {
+      "etapa": "A. Preliminares",
+      "item": "Sondagem SPT",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 2500.0,
+      "total": 2500.0,
+      "observacao": "3 a 5 furos"
+    },
+    {
+      "etapa": "B. Fundação / radier",
+      "item": "Lastro de brita",
+      "unidade": "m³",
+      "quantidade": 12,
+      "preco_unitario": 120.0,
+      "total": 1440.0,
+      "observacao": "10 cm, compactado"
+    },
+    {
+      "etapa": "B. Fundação / radier",
+      "item": "Lona / barreira de vapor 200 µm",
+      "unidade": "m²",
+      "quantidade": 110,
+      "preco_unitario": 8.0,
+      "total": 880.0,
+      "observacao": "Sobre a brita"
+    },
+    {
+      "etapa": "B. Fundação / radier",
+      "item": "Formas e madeiramento",
+      "unidade": "m²",
+      "quantidade": 40,
+      "preco_unitario": 55.0,
+      "total": 2200.0,
+      "observacao": "Bordas e cinta"
+    },
+    {
+      "etapa": "B. Fundação / radier",
+      "item": "Concreto 25 MPa",
+      "unidade": "m³",
+      "quantidade": 14,
+      "preco_unitario": 420.0,
+      "total": 5880.0,
+      "observacao": "Radier + cinta"
+    },
+    {
+      "etapa": "B. Fundação / radier",
+      "item": "Aço CA-50/60 + tela Q-138",
+      "unidade": "kg",
+      "quantidade": 400,
+      "preco_unitario": 10.0,
+      "total": 4000.0,
+      "observacao": "Armadura e tela"
+    },
+    {
+      "etapa": "B. Fundação / radier",
+      "item": "Impermeabilização do radier (áreas molhadas)",
+      "unidade": "m²",
+      "quantidade": 35,
+      "preco_unitario": 90.0,
+      "total": 3150.0,
+      "observacao": "Manta/membrana"
+    },
+    {
+      "etapa": "B. Fundação / radier",
+      "item": "Mão de obra radier",
+      "unidade": "m²",
+      "quantidade": 94,
+      "preco_unitario": 120.0,
+      "total": 11280.0,
+      "observacao": "Concretagem e acabamento"
+    },
+    {
+      "etapa": "B. Fundação / radier",
+      "item": "Piso polido (acabamento)",
+      "unidade": "m²",
+      "quantidade": 80,
+      "preco_unitario": 90.0,
+      "total": 7200.0,
+      "observacao": "Polimento e selante"
+    },
+    {
+      "etapa": "C. Alvenaria estrutural",
+      "item": "Bloco de concreto 14×19×39 (6 MPa)",
+      "unidade": "un",
+      "quantidade": 2800,
+      "preco_unitario": 4.0,
+      "total": 11200.0,
+      "observacao": "Com 5% de perda"
+    },
+    {
+      "etapa": "C. Alvenaria estrutural",
+      "item": "Argamassa industrializada AC-II",
+      "unidade": "m³",
+      "quantidade": 4.5,
+      "preco_unitario": 420.0,
+      "total": 1890.0,
+      "observacao": "Assentamento"
+    },
+    {
+      "etapa": "C. Alvenaria estrutural",
+      "item": "Graute",
+      "unidade": "m³",
+      "quantidade": 2.5,
+      "preco_unitario": 480.0,
+      "total": 1200.0,
+      "observacao": "Cantos, encontros, aberturas"
+    },
+    {
+      "etapa": "C. Alvenaria estrutural",
+      "item": "Aço para graute/cintas",
+      "unidade": "kg",
+      "quantidade": 450,
+      "preco_unitario": 10.0,
+      "total": 4500.0,
+      "observacao": "CA-50"
+    },
+    {
+      "etapa": "C. Alvenaria estrutural",
+      "item": "Concreto cintas/vergas",
+      "unidade": "m³",
+      "quantidade": 2.8,
+      "preco_unitario": 440.0,
+      "total": 1232.0,
+      "observacao": "Cintas e vergas"
+    },
+    {
+      "etapa": "C. Alvenaria estrutural",
+      "item": "Formas para cintas",
+      "unidade": "m²",
+      "quantidade": 45,
+      "preco_unitario": 55.0,
+      "total": 2475.0,
+      "observacao": "Madeira/plástico"
+    },
+    {
+      "etapa": "C. Alvenaria estrutural",
+      "item": "Mão de obra alvenaria",
+      "unidade": "m²",
+      "quantidade": 210,
+      "preco_unitario": 90.0,
+      "total": 18900.0,
+      "observacao": "Pedreiro + servente"
+    },
+    {
+      "etapa": "D. Cobertura",
+      "item": "Estrutura metálica galvanizada",
+      "unidade": "kg",
+      "quantidade": 1200,
+      "preco_unitario": 14.0,
+      "total": 16800.0,
+      "observacao": "Tesouras, terças, pilares"
+    },
+    {
+      "etapa": "D. Cobertura",
+      "item": "Telha metálica sanduíche 30 mm PVDF",
+      "unidade": "m²",
+      "quantidade": 174,
+      "preco_unitario": 105.0,
+      "total": 18270.0,
+      "observacao": "Termoacústica"
+    },
+    {
+      "etapa": "D. Cobertura",
+      "item": "Calhas, rufos, condutores e fixações",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 4500.0,
+      "total": 4500.0,
+      "observacao": "Chapa galvanizada"
+    },
+    {
+      "etapa": "D. Cobertura",
+      "item": "Clarabóia 0,80 × 0,80",
+      "unidade": "un",
+      "quantidade": 1,
+      "preco_unitario": 1800.0,
+      "total": 1800.0,
+      "observacao": "Sobre a circulação"
+    },
+    {
+      "etapa": "D. Cobertura",
+      "item": "Mão de obra de montagem",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 9000.0,
+      "total": 9000.0,
+      "observacao": "Equipe de serralheria"
+    },
+    {
+      "etapa": "E. Esquadrias",
+      "item": "Janelas de alumínio + vidro laminado",
+      "unidade": "m²",
+      "quantidade": 18,
+      "preco_unitario": 650.0,
+      "total": 11700.0,
+      "observacao": "10 janelas"
+    },
+    {
+      "etapa": "E. Esquadrias",
+      "item": "Portas internas semi-ocas + ferragens",
+      "unidade": "un",
+      "quantidade": 6,
+      "preco_unitario": 750.0,
+      "total": 4500.0,
+      "observacao": "0,80/0,90 m"
+    },
+    {
+      "etapa": "E. Esquadrias",
+      "item": "Porta de entrada maciça",
+      "unidade": "un",
+      "quantidade": 1,
+      "preco_unitario": 2200.0,
+      "total": 2200.0,
+      "observacao": "Madeira tratada"
+    },
+    {
+      "etapa": "E. Esquadrias",
+      "item": "Porta de serviço de alumínio",
+      "unidade": "un",
+      "quantidade": 2,
+      "preco_unitario": 900.0,
+      "total": 1800.0,
+      "observacao": "Lavanderia/fundos"
+    },
+    {
+      "etapa": "F. Elétrica",
+      "item": "Materiais elétricos (fios, conduítes, caixas, tomadas)",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 8500.0,
+      "total": 8500.0,
+      "observacao": "Conforme projeto"
+    },
+    {
+      "etapa": "F. Elétrica",
+      "item": "Quadro de distribuição + DR/DPS",
+      "unidade": "un",
+      "quantidade": 1,
+      "preco_unitario": 1800.0,
+      "total": 1800.0,
+      "observacao": "24/32 vias"
+    },
+    {
+      "etapa": "F. Elétrica",
+      "item": "Mão de obra elétrica",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 6500.0,
+      "total": 6500.0,
+      "observacao": "Eletricista habilitado"
+    },
+    {
+      "etapa": "F. Elétrica",
+      "item": "Infra de AC (sleeves, linha, dreno, elétrica)",
+      "unidade": "ponto",
+      "quantidade": 4,
+      "preco_unitario": 650.0,
+      "total": 2600.0,
+      "observacao": "Sala + 3 quartos"
+    },
+    {
+      "etapa": "F. Elétrica",
+      "item": "Aterramento",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 800.0,
+      "total": 800.0,
+      "observacao": "Haste + cabos"
+    },
+    {
+      "etapa": "G. Hidráulica",
+      "item": "Materiais água fria/quente (PVC/PEX)",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 4500.0,
+      "total": 4500.0,
+      "observacao": "Inclui registros"
+    },
+    {
+      "etapa": "G. Hidráulica",
+      "item": "Materiais esgoto/pluvial",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 4000.0,
+      "total": 4000.0,
+      "observacao": "PVC 40/100"
+    },
+    {
+      "etapa": "G. Hidráulica",
+      "item": "Louças e metais",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 4500.0,
+      "total": 4500.0,
+      "observacao": "Bacia, cuba, chuveiro"
+    },
+    {
+      "etapa": "G. Hidráulica",
+      "item": "Caixa d'água 1.000 L + base",
+      "unidade": "un",
+      "quantidade": 1,
+      "preco_unitario": 1200.0,
+      "total": 1200.0,
+      "observacao": "Sobre a lavanderia"
+    },
+    {
+      "etapa": "G. Hidráulica",
+      "item": "Cisterna 5.000 L + filtro + bomba",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 4800.0,
+      "total": 4800.0,
+      "observacao": "Águas pluviais"
+    },
+    {
+      "etapa": "G. Hidráulica",
+      "item": "Fossa séptica + filtro + sumidouro",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 4500.0,
+      "total": 4500.0,
+      "observacao": "Sem rede pública"
+    },
+    {
+      "etapa": "G. Hidráulica",
+      "item": "Gás (tubos, abrigo, registro)",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 1500.0,
+      "total": 1500.0,
+      "observacao": "Botijão externo"
+    },
+    {
+      "etapa": "G. Hidráulica",
+      "item": "Mão de obra hidráulica",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 6000.0,
+      "total": 6000.0,
+      "observacao": "Encanador habilitado"
+    },
+    {
+      "etapa": "H. Impermeab. / forro",
+      "item": "Impermeabilização banho/cozinha/lavanderia",
+      "unidade": "m²",
+      "quantidade": 35,
+      "preco_unitario": 110.0,
+      "total": 3850.0,
+      "observacao": "Manta/membrana"
+    },
+    {
+      "etapa": "H. Impermeab. / forro",
+      "item": "Impermeabilização de detalhes e rufos",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 1500.0,
+      "total": 1500.0,
+      "observacao": "Janelas, beirais"
+    },
+    {
+      "etapa": "H. Impermeab. / forro",
+      "item": "Forro drywall + isolamento",
+      "unidade": "m²",
+      "quantidade": 94,
+      "preco_unitario": 95.0,
+      "total": 8930.0,
+      "observacao": "Lã de PET"
+    },
+    {
+      "etapa": "I. Acabamentos",
+      "item": "Porcelanato/cerâmica áreas molhadas",
+      "unidade": "m²",
+      "quantidade": 25,
+      "preco_unitario": 90.0,
+      "total": 2250.0,
+      "observacao": "Antiderrapante"
+    },
+    {
+      "etapa": "I. Acabamentos",
+      "item": "Pintura interna/externa (massa + tinta)",
+      "unidade": "m²",
+      "quantidade": 420,
+      "preco_unitario": 28.0,
+      "total": 11760.0,
+      "observacao": "Acrílica premium"
+    },
+    {
+      "etapa": "I. Acabamentos",
+      "item": "Bancadas e armários da cozinha",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 12000.0,
+      "total": 12000.0,
+      "observacao": "Sob medida simples"
+    },
+    {
+      "etapa": "I. Acabamentos",
+      "item": "Bancada e armário do banheiro",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 3500.0,
+      "total": 3500.0,
+      "observacao": "MDF/compacto"
+    },
+    {
+      "etapa": "I. Acabamentos",
+      "item": "Metais, espelhos e acessórios",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 2500.0,
+      "total": 2500.0,
+      "observacao": "Acabamento"
+    },
+    {
+      "etapa": "I. Acabamentos",
+      "item": "Varanda: piso de concreto/lajota",
+      "unidade": "m²",
+      "quantidade": 60,
+      "preco_unitario": 110.0,
+      "total": 6600.0,
+      "observacao": "Polido ou lajota"
+    },
+    {
+      "etapa": "I. Acabamentos",
+      "item": "Carport: piso + telheiro",
+      "unidade": "m²",
+      "quantidade": 15,
+      "preco_unitario": 200.0,
+      "total": 3000.0,
+      "observacao": "Concreto + metal"
+    },
+    {
+      "etapa": "J. Exterior / limpeza",
+      "item": "Muro, portões e calçada",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 12000.0,
+      "total": 12000.0,
+      "observacao": "Alvenaria + metal"
+    },
+    {
+      "etapa": "J. Exterior / limpeza",
+      "item": "Paisagismo, jardim de chuva e irrigação",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 8000.0,
+      "total": 8000.0,
+      "observacao": "Nativas"
+    },
+    {
+      "etapa": "J. Exterior / limpeza",
+      "item": "Limpeza final e mudança",
+      "unidade": "vb",
+      "quantidade": 1,
+      "preco_unitario": 2000.0,
+      "total": 2000.0,
+      "observacao": "Pós-obra"
+    }
+  ],
+  "etapas": [
+    {
+      "nome": "A. Preliminares",
+      "valor": 14960.0,
+      "pct": 5.1
+    },
+    {
+      "nome": "B. Fundação / radier",
+      "valor": 36030.0,
+      "pct": 12.3
+    },
+    {
+      "nome": "C. Alvenaria estrutural",
+      "valor": 41397.0,
+      "pct": 14.2
+    },
+    {
+      "nome": "D. Cobertura",
+      "valor": 50370.0,
+      "pct": 17.2
+    },
+    {
+      "nome": "E. Esquadrias",
+      "valor": 20200.0,
+      "pct": 6.9
+    },
+    {
+      "nome": "F. Elétrica",
+      "valor": 20200.0,
+      "pct": 6.9
+    },
+    {
+      "nome": "G. Hidráulica",
+      "valor": 31000.0,
+      "pct": 10.6
+    },
+    {
+      "nome": "H. Impermeab. / forro",
+      "valor": 14280.0,
+      "pct": 4.9
+    },
+    {
+      "nome": "I. Acabamentos",
+      "valor": 41610.0,
+      "pct": 14.2
+    },
+    {
+      "nome": "J. Exterior / limpeza",
+      "valor": 22000.0,
+      "pct": 7.5
+    }
+  ],
+  "totalDireto": 292047.0,
+  "contingencia": 29204.7,
+  "totalGeral": 321251.7,
+  "custoM2Casa": 3414.67,
+  "custoM2Coberto": 1897.31
+}

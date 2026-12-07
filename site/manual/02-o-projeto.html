@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O projeto — Casa Base</title>
+<meta name="description" content="Arquitetura, estrutura, compatibilização, contratação e ART.">
+<meta name="theme-color" content="#f4efe6">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body class="manual-body">
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Casa Base — início">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M3 15 16 4l13 11" stroke="currentColor" stroke-width="1.8"/><path d="M7 14v14h18V14" stroke="currentColor" stroke-width="1.8"/><path d="M12 28v-8h8v8" stroke="currentColor" stroke-width="1.8"/></svg></span>
+      <span class="brand-text">CASA BASE</span>
+    </a>
+    <nav class="site-nav" aria-label="Navegação principal">
+      <a href="../index.html#projeto">Projeto</a>
+      <a href="../index.html#roteiro">Roteiro</a>
+      <a href="../index.html#orcamento">Orçamento</a>
+      <a href="../index.html#materiais">Materiais</a>
+      <a href="../index.html#decisoes">Decisões</a>
+      <a href="index.html">Manual</a>
+      <a class="nav-cta" href="../index.html#roteiro">Começar</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span></button>
+  </div>
+  <nav class="mobile-nav" id="menu-mobile" aria-label="Menu mobile" hidden>
+    <a href="../index.html#projeto">Projeto</a>
+    <a href="../index.html#roteiro">Roteiro</a>
+    <a href="../index.html#orcamento">Orçamento</a>
+    <a href="../index.html#materiais">Materiais</a>
+    <a href="../index.html#decisoes">Decisões</a>
+    <a href="index.html">Manual</a>
+    <a href="../index.html#baixar">Baixar</a>
+  </nav>
+</header>
+<main>
+<section class="manual-hero">
+  <div class="wrap">
+    <p class="eyebrow"><span class="dot"></span> Manual · capítulo 02</p>
+    <h1>O projeto</h1>
+    <p>Arquitetura, estrutura, compatibilização, contratação e ART.</p>
+  </div>
+</section>
+<div class="wrap manual-layout">
+  <aside class="manual-sidebar" aria-label="Capítulos do manual">
+    <h2>Capítulos</h2>
+    <a href="00-como-usar.html" class="">00 — Como usar este manual</a>
+<a href="01-terreno-e-implantacao.html" class="">01 — Terreno e implantação</a>
+<a href="02-o-projeto.html" class="is-current">02 — O projeto</a>
+<a href="03-orcamento-e-cronograma.html" class="">03 — Orçamento e cronograma</a>
+<a href="04-canteiro-e-seguranca.html" class="">04 — Canteiro e segurança</a>
+<a href="05-fundacao-radier.html" class="">05 — Fundação radier</a>
+<a href="06-alvenaria-estrutural.html" class="">06 — Alvenaria estrutural</a>
+<a href="07-cobertura.html" class="">07 — Cobertura</a>
+<a href="08-eletrica-e-climatizacao.html" class="">08 — Elétrica e climatização</a>
+<a href="09-hidraulica-e-sanitario.html" class="">09 — Hidráulica e sanitário</a>
+<a href="10-impermeabilizacao.html" class="">10 — Impermeabilização</a>
+<a href="11-acabamentos.html" class="">11 — Acabamentos</a>
+<a href="12-paisagismo.html" class="">12 — Paisagismo e exterior</a>
+<a href="13-autoconstrucao-e-mutirao.html" class="">13 — Autoconstrução e mutirão</a>
+<a href="14-legalizacao-e-manutencao.html" class="">14 — Legalização e manutenção</a>
+<a href="15-checklists-e-erros.html" class="">15 — Checklists, erros e mitos</a>
+  </aside>
+  <article class="manual-content">
+    <h2 id="projeto-nao-e-desenho-e-decisao">Projeto não é desenho; é decisão</h2>
+<p>Um projeto de casa é um conjunto de decisões que se antecipam ao canteiro:</p>
+<ul>
+<li>onde a casa fica no lote;</li>
+<li>quanto ela mede e como os ambientes se conectam;</li>
+<li>qual estrutura segura a casa;</li>
+<li>onde passam os tubos, os fios e o ar;</li>
+<li>como a água da chuva sai;</li>
+<li>como o sol entra e o calor sai;</li>
+<li>quanto custa e em quanto tempo é feito.</li>
+</ul>
+<p>O desenho é a linguagem; a decisão é o produto. Quem constrói sem projeto não economiza: <strong>transfere o custo para o futuro</strong>, com retrabalho, desperdício, infiltração e dívida.</p>
+<h3 id="o-custo-de-nao-projetar">O custo de não projetar</h3>
+<p>Um erro de projeto custa pouco no papel e muito no concreto:</p>
+<table>
+<thead>
+<tr>
+<th>Erro</th>
+<th>Custo típico</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Janela no lugar errado</td>
+<td>Quebrar parede, refazer esquadria, repintar</td>
+</tr>
+<tr>
+<td>Falta de tomada</td>
+<td>Quebrar acabamento, remendar, perder a garantia</td>
+</tr>
+<tr>
+<td>Banheiro sem caimento</td>
+<td>Trocar piso, impermeabilizar de novo, mofo</td>
+</tr>
+<tr>
+<td>Telhado sem beiral</td>
+<td>Infiltração, pintura precoce, mofo</td>
+</tr>
+<tr>
+<td>Parede estrutural cortada</td>
+<td>Reforço, laudo, risco de colapso</td>
+</tr>
+<tr>
+<td>Falta de previsão de AC</td>
+<td>Quebrar parede, passar tubo aparente, gastar mais</td>
+</tr>
+<tr>
+<td>Fundação subdimensionada</td>
+<td>Trincas, recalque, reforço caro</td>
+</tr>
+<tr>
+<td>Material comprado errado</td>
+<td>Devolução, frete, atraso, desperdício</td>
+</tr>
+<tr>
+<td>Mudança durante a obra</td>
+<td>Retrabalho e prazo; o “gratuito” nunca é</td>
+</tr>
+</tbody>
+</table>
+<p>A conta é simples: um projeto custa <strong>3% a 6%</strong> do valor da obra; um retrabalho estrutural ou uma infiltração mal resolvida custa <strong>10% a 30%</strong>. O projeto é o seguro mais barato da construção.</p>
+<h2 id="o-pacote-de-projetos-de-uma-casa">O pacote de projetos de uma casa</h2>
+<p>Uma casa precisa de vários projetos que conversam entre si:</p>
+<ol>
+<li><strong>Arquitetônico</strong> — planta, cortes, fachadas, cobertura, implantação, detalhes, memoriais.</li>
+<li><strong>Estrutural</strong> — fundação (radier), alvenaria estrutural, cintas, vergas, cobertura, fixações.</li>
+<li><strong>Elétrico</strong> — cargas, circuitos, quadros, tomadas, iluminação, aterramento, DR/DPS, previsão de AC e solar.</li>
+<li><strong>Hidráulico e sanitário</strong> — água fria, água quente, esgoto, pluvial, cisterna, fossa, gás, drenos de AC.</li>
+<li><strong>Climatização</strong> — carga térmica, posição das evaporadoras e condensadoras, linha frigorígena, dreno, elétrica.</li>
+<li><strong>Impermeabilização</strong> — sistemas, detalhes, caimentos, testes.</li>
+<li><strong>Paisagismo</strong> — espécies, drenagem, iluminação, irrigação, manutenção.</li>
+<li><strong>Interiores</strong> — marcenaria, iluminação, materiais, se o orçamento permitir.</li>
+<li><strong>Compatibilização</strong> — conferir se tubo, viga, esquadria, forro e móvel não brigam.</li>
+<li><strong>Legal</strong> — aprovação na prefeitura, ART/RRT, alvará, habite-se.</li>
+</ol>
+<p>O arquiteto coordena o pacote; o engenheiro estrutural assina a estrutura; o eletricista e o encanador assinam as instalações. Em uma casa simples, você pode contratar um <strong>projeto completo</strong> com um escritório ou montar o time: arquiteto + engenheiro + projetistas. O importante é que os projetos se falem.</p>
+<blockquote>
+<p><strong>Regra:</strong> nenhum projeto começa sem o arquitetônico minimamente definido; nenhuma parede é levantada sem o estrutural; nenhum forro é fechado sem elétrica, hidráulica, AC e impermeabilização compatibilizados.</p>
+</blockquote>
+<h2 id="o-anteprojeto-casa-base">O anteprojeto Casa Base</h2>
+<p>O ponto de partida foi a planta do vídeo de referência: sala, cozinha, banheiro, três quartos, lavanderia e garagem. O anteprojeto manteve a lógica e resolveu os pontos fracos:</p>
+<h3 id="areas">Áreas</h3>
+<table>
+<thead>
+<tr>
+<th>Ambiente</th>
+<th style="text-align: right;">Área</th>
+<th>Dimensões</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sala + hall</td>
+<td style="text-align: right;">17,51 m²</td>
+<td>3,30 × 4,80 m + hall 0,90 × 1,86 m</td>
+</tr>
+<tr>
+<td>Cozinha</td>
+<td style="text-align: right;">10,56 m²</td>
+<td>3,30 × 3,20 m</td>
+</tr>
+<tr>
+<td>Lavanderia</td>
+<td style="text-align: right;">8,71 m²</td>
+<td>3,30 × 2,64 m</td>
+</tr>
+<tr>
+<td>Circulação</td>
+<td style="text-align: right;">8,15 m²</td>
+<td>0,90 × 9,06 m</td>
+</tr>
+<tr>
+<td>Quarto 1</td>
+<td style="text-align: right;">10,92 m²</td>
+<td>3,64 × 3,00 m</td>
+</tr>
+<tr>
+<td>Quarto 2</td>
+<td style="text-align: right;">10,92 m²</td>
+<td>3,64 × 3,00 m</td>
+</tr>
+<tr>
+<td>Banheiro</td>
+<td style="text-align: right;">6,19 m²</td>
+<td>3,64 × 1,70 m</td>
+</tr>
+<tr>
+<td>Quarto 3</td>
+<td style="text-align: right;">10,19 m²</td>
+<td>3,64 × 2,80 m</td>
+</tr>
+<tr>
+<td><strong>Área útil</strong></td>
+<td style="text-align: right;"><strong>83,15 m²</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>Paredes</td>
+<td style="text-align: right;">10,93 m²</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Área construída</strong></td>
+<td style="text-align: right;"><strong>94,08 m²</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>Varanda</td>
+<td style="text-align: right;">60,24 m²</td>
+<td>2,20 m frente / 1,20 m lados / 1,50 m fundo</td>
+</tr>
+<tr>
+<td>Carport</td>
+<td style="text-align: right;">15,00 m²</td>
+<td>3,00 × 5,00 m</td>
+</tr>
+<tr>
+<td><strong>Área coberta total</strong></td>
+<td style="text-align: right;"><strong>169,32 m²</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="o-que-mudou-em-relacao-a-referencia">O que mudou em relação à referência</h3>
+<ul>
+<li><strong>Corredor com 0,90 m</strong> em vez de 1,00 m: ganho de 10 cm nos quartos, sem perder circulação.</li>
+<li><strong>Banheiro com 1,70 m de profundidade e janela alta</strong>: ventilação e luz natural, sem perder privacidade.</li>
+<li><strong>Lavanderia com porta para o quintal</strong>: roupa, freezer, despensa e acesso à cisterna.</li>
+<li><strong>Cozinha com abertura de 1,60 m para a sala</strong>: luz e convivência; porta de correr opcional para conter cheiro.</li>
+<li><strong>Varanda perimetral</strong>: protege as paredes, sombreia as janelas e vira área de estar.</li>
+<li><strong>Telhado aparente em duas águas</strong>: beiral generoso, cara de casa e espaço ventilado.</li>
+<li><strong>Pé direito de 3,20 m</strong>: conforto térmico e amplitude; a varanda tem pé direito ainda maior.</li>
+<li><strong>Infra de AC</strong>: evaporadoras na sala e nos quartos, linha frigorígena no forro, drenos e condensadoras na área técnica.</li>
+<li><strong>Cisterna, solar, fossa e jardim de chuva</strong>: casa mais resiliente e conta menor.</li>
+</ul>
+<h3 id="o-que-o-anteprojeto-ainda-nao-e">O que o anteprojeto ainda não é</h3>
+<p>O anteprojeto define a <strong>intenção</strong>. O projeto executivo precisa definir:</p>
+<ul>
+<li>espessura e armadura do radier, cintas, vergas e contraventamentos;</li>
+<li>modulação da alvenaria estrutural e planta de primeira fiada;</li>
+<li>posição exata de cada ponto elétrico, hidráulico e de AC;</li>
+<li>detalhes de impermeabilização, rufos, calhas, beirais e esquadrias;</li>
+<li>memorial descritivo, quantitativos e orçamento;</li>
+<li>aprovação na prefeitura e ART/RRT.</li>
+</ul>
+<h2 id="alvenaria-estrutural-a-escolha-que-mais-impacta">Alvenaria estrutural: a escolha que mais impacta</h2>
+<p>A alvenaria estrutural em bloco de concreto é a recomendação deste manual para uma casa térrea:</p>
+<p><strong>Vantagens:</strong>
+- economia de concreto e aço em relação ao sistema convencional;
+- rapidez: a parede já é estrutura e vedação;
+- superfície de bloco aparente pode dispensar reboco (com execução cuidadosa);
+- boa inércia térmica e acústica;
+- menos resíduo.</p>
+<p><strong>Cuidados:</strong>
+- exige <strong>projeto estrutural</strong> e modulação; não é “levantar parede”;
+- não pode ser quebrada depois; todas as aberturas precisam estar no projeto;
+- a mão de obra precisa ser treinada em prumo, nível, graute e amarração;
+- instalações devem ser previstas em shafts, forro ou radier; não se corta parede estrutural na horizontal;
+- blocos com dimensões regulares e boa resistência (fbk ≥ 6 MPa; 8 MPa é melhor).</p>
+<h3 id="comparacao-rapida">Comparação rápida</h3>
+<table>
+<thead>
+<tr>
+<th>Critério</th>
+<th>Alvenaria estrutural</th>
+<th>Alvenaria convencional</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Custo da estrutura</td>
+<td>Menor</td>
+<td>Maior (pilares, vigas, lajes)</td>
+</tr>
+<tr>
+<td>Velocidade</td>
+<td>Maior</td>
+<td>Menor</td>
+</tr>
+<tr>
+<td>Tolerância a mudanças</td>
+<td>Baixa</td>
+<td>Média</td>
+</tr>
+<tr>
+<td>Exigência de projeto</td>
+<td>Alta</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>Mão de obra</td>
+<td>Treinada</td>
+<td>Mais disponível</td>
+</tr>
+<tr>
+<td>Acabamento</td>
+<td>Bloco aparente ou reboco</td>
+<td>Reboco</td>
+</tr>
+<tr>
+<td>Melhor para</td>
+<td>Casa térrea, projeto fechado</td>
+<td>Reformas, vãos grandes, segundo pavimento</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Se você não tem projeto estrutural, não faça alvenaria estrutural.</strong> O sistema é seguro quando calculado e executado; é perigoso quando improvisado.</p>
+<h3 id="modulacao">Modulação</h3>
+<p>O bloco 14×19×39 cm com junta de 1 cm forma módulos de 40 cm. A casa de 8,40 m e 11,20 m é múltipla de 0,20 m, o que facilita a modulação. O projeto executivo deve definir:</p>
+<ul>
+<li>planta de primeira fiada (onde cada bloco começa);</li>
+<li>amarração nos cantos e encontros;</li>
+<li>graute e armadura nos cantos, encontros e aberturas;</li>
+<li>cintas de amarração no topo das paredes;</li>
+<li>vergas e contravergas nas janelas;</li>
+<li>cintas sobre portas;</li>
+<li>pontos de graute para instalações;</li>
+<li>abertura de shafts e passagens.</li>
+</ul>
+<h2 id="cobertura-a-decisao-estetica-e-termica">Cobertura: a decisão estética e térmica</h2>
+<p>O projeto usa <strong>duas águas</strong> com estrutura metálica e telha metálica termoacústica. Por quê:</p>
+<ul>
+<li>o telhado aparente dá “cara de casa” e permite beirais generosos;</li>
+<li>a estrutura de aço vence o vão de 8,40 m com pouco volume e alinhamento perfeito;</li>
+<li>a telha sanduíche tem isolamento térmico e acústico embutido;</li>
+<li>a pintura PVDF não fica manchada como a telha de concreto;</li>
+<li>a inclinação de 25% resolve chuva e estética;</li>
+<li>o espaço do forro ventilado reduz o calor.</li>
+</ul>
+<p><strong>Alternativas:</strong> telha cerâmica esmaltada (bonita, mais pesada, exige estrutura mais robusta); telha de concreto (barata, mas mancha e cria musgo); fibrocimento (barata, mas quebradiça e manchada); telha ecológica (varia). A decisão está detalhada no capítulo 7.</p>
+<h2 id="eletrica-e-climatizacao-prever-e-mais-barato-que-quebrar">Elétrica e climatização: prever é mais barato que quebrar</h2>
+<p>O projeto elétrico não é uma lista de tomadas. É um <strong>sistema</strong>:</p>
+<ul>
+<li>quadro de distribuição com espaço para crescer;</li>
+<li>circuitos separados para iluminação, tomadas, cozinha, lavanderia, banheiro, AC, chuveiro, bomba e portão;</li>
+<li>DR (proteção contra choque) e DPS (proteção contra raio);</li>
+<li>aterramento;</li>
+<li>infra de AC em todos os quartos e na sala;</li>
+<li>previsão de solar;</li>
+<li>tomadas externas e iluminação de jardim;</li>
+<li>passagem de tubos antes do forro.</li>
+</ul>
+<p>A infraestrutura de AC é o exemplo perfeito: se você não prevê, o tubo fica aparente, o dreno pinga na parede, a tomada não tem circuito e a condensadora fica no lugar errado. Prevista, custa pouco; depois, custa caro.</p>
+<h2 id="hidraulica-agrupe-as-areas-molhadas">Hidráulica: agrupe as áreas molhadas</h2>
+<p>A casa agrupa cozinha, lavanderia e banheiro no mesmo lado para reduzir tubulação e facilitar manutenção. O projeto deve prever:</p>
+<ul>
+<li>água fria e quente;</li>
+<li>esgoto com caimento e caixas de inspeção;</li>
+<li>caixa de gordura (cozinha) e caixa de sabão (lavanderia);</li>
+<li>pluvial separado do esgoto;</li>
+<li>cisterna com filtro e bomba;</li>
+<li>solar térmico com boiler e backup;</li>
+<li>gás com abrigo ventilado;</li>
+<li>dreno de AC com caimento e caixa de condensado;</li>
+<li>shafts e paredes de vedação para tubos, sem cortar estrutura.</li>
+</ul>
+<h2 id="como-contratar-o-projeto">Como contratar o projeto</h2>
+<h3 id="o-que-pedir">O que pedir</h3>
+<ul>
+<li><strong>Escopo escrito:</strong> o que está incluído e o que não está.</li>
+<li><strong>Entregáveis:</strong> plantas, cortes, fachadas, detalhes, memoriais, quantitativos, arquivos PDF/DWG.</li>
+<li><strong>Compatibilização:</strong> elétrica, hidráulica, estrutura, AC, gás, solar.</li>
+<li><strong>ART/RRT</strong> de cada profissional.</li>
+<li><strong>Aprovação na prefeitura</strong> (se incluída no contrato).</li>
+<li><strong>Visitas à obra:</strong> quantas e em que fases.</li>
+<li><strong>Prazo e parcelas.</strong></li>
+<li><strong>Sigilo e propriedade do projeto.</strong></li>
+<li><strong>Alterações:</strong> quantas revisões estão incluídas; quanto custa cada extra.</li>
+</ul>
+<h3 id="perguntas-para-o-arquiteto">Perguntas para o arquiteto</h3>
+<ol>
+<li>Você já projetou casa térrea em alvenaria estrutural?</li>
+<li>Como você resolve a ventilação e a proteção solar?</li>
+<li>Você entrega o detalhamento de impermeabilização e esquadrias?</li>
+<li>Você compatibiliza com estrutura, elétrica, hidráulica e AC?</li>
+<li>Quem faz o estrutural? Tem ART?</li>
+<li>Você acompanha a obra? Quantas visitas?</li>
+<li>Qual o prazo e o custo total do pacote?</li>
+<li>Como você evita mudanças durante a obra?</li>
+</ol>
+<h3 id="perguntas-para-o-engenheiro-estrutural">Perguntas para o engenheiro estrutural</h3>
+<ol>
+<li>O radier foi calculado para o solo do meu lote (SPT)?</li>
+<li>A alvenaria está modulada com o arquitetônico?</li>
+<li>As cintas, vergas e grautes estão detalhados?</li>
+<li>A cobertura metálica está calculada para vento e fixação?</li>
+<li>As aberturas e shafts estão compatíveis?</li>
+<li>Há ART e memorial de cálculo?</li>
+<li>Qual o acompanhamento previsto na execução?</li>
+</ol>
+<h3 id="quanto-custa-projetar">Quanto custa projetar</h3>
+<p>Para uma casa simples de 94 m², uma referência de mercado:</p>
+<ul>
+<li><strong>arquitetônico + executivo:</strong> 2% a 4% do custo da obra;</li>
+<li><strong>estrutural:</strong> 0,8% a 1,5%;</li>
+<li><strong>elétrico + hidráulico:</strong> 0,8% a 1,5% cada;</li>
+<li><strong>climatização/impermeabilização:</strong> 0,3% a 0,8%;</li>
+<li><strong>aprovação e ART:</strong> taxas e honorários à parte.</li>
+</ul>
+<p>Um pacote completo costuma ficar entre <strong>3% e 6%</strong> do valor da obra. Para uma obra de R$ 280 mil, isso é R$ 8,4 mil a R$ 16,8 mil. É menos que uma cozinha planejada — e evita prejuízos muito maiores.</p>
+<blockquote>
+<p><strong>Não contrate o projeto mais barato sem escopo.</strong> Um desenho bonito sem detalhamento, sem estrutura e sem compatibilização não é projeto; é ilustração.</p>
+</blockquote>
+<h2 id="como-economizar-no-projeto-sem-perder-qualidade">Como economizar no projeto sem perder qualidade</h2>
+<ul>
+<li><strong>Geometria simples:</strong> retângulos, poucos ângulos, vãos padronizados.</li>
+<li><strong>Modulação:</strong> medidas múltiplas de 0,20 m; esquadrias padrão.</li>
+<li><strong>Materiais locais:</strong> bloco, telha, esquadria e acabamento que a região conhece.</li>
+<li><strong>Projeto completo de uma vez:</strong> mudar depois é caro.</li>
+<li><strong>Fases:</strong> projeto executivo do essencial agora; interiores depois.</li>
+<li><strong>Um bom arquiteto + um bom engenheiro</strong> valem mais que três projetos desconectados.</li>
+<li><strong>Não economize em:</strong> estrutura, impermeabilização, elétrica, hidráulica, cobertura, esquadrias.</li>
+<li><strong>Pode economizar em:</strong> gesso decorativo, móveis planejados, paisagismo inicial, revestimentos importados, automação.</li>
+</ul>
+<h2 id="cronologia-do-projeto">Cronologia do projeto</h2>
+<table>
+<thead>
+<tr>
+<th>Etapa</th>
+<th>Prazo típico</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Programa e estudo preliminar</td>
+<td>2–4 semanas</td>
+</tr>
+<tr>
+<td>Anteprojeto e orçamento</td>
+<td>2–4 semanas</td>
+</tr>
+<tr>
+<td>Projeto executivo e compatibilização</td>
+<td>4–8 semanas</td>
+</tr>
+<tr>
+<td>Aprovação na prefeitura</td>
+<td>1–4 meses</td>
+</tr>
+<tr>
+<td>Licitação/orçamento fino</td>
+<td>2–4 semanas</td>
+</tr>
+<tr>
+<td>Obra</td>
+<td>8–14 meses</td>
+</tr>
+</tbody>
+</table>
+<p>O projeto e a aprovação podem correr em paralelo com a compra de materiais e a organização do canteiro — mas <strong>nunca</strong> com a estrutura.</p>
+<h2 id="checklist-de-entregaveis-do-projeto">Checklist de entregáveis do projeto</h2>
+<ul>
+<li>[ ] Planta baixa com medidas, áreas, esquadrias e móveis.</li>
+<li>[ ] Planta de implantação com recuos, acessos e drenagem.</li>
+<li>[ ] Planta de cobertura com caimentos, calhas e condutores.</li>
+<li>[ ] Cortes longitudinais e transversais com níveis.</li>
+<li>[ ] Fachadas com materiais e alturas.</li>
+<li>[ ] Planta de alvenaria estrutural e primeira fiada.</li>
+<li>[ ] Projeto de radier com armadura e detalhes.</li>
+<li>[ ] Projeto de cobertura com estrutura, fixação e contraventamento.</li>
+<li>[ ] Planta elétrica com circuitos, cargas, DR/DPS e AC.</li>
+<li>[ ] Planta hidráulica com água, esgoto, pluvial, gás e drenos de AC.</li>
+<li>[ ] Projeto de impermeabilização com detalhes.</li>
+<li>[ ] Memorial descritivo e quantitativos.</li>
+<li>[ ] Orçamento e cronograma.</li>
+<li>[ ] ART/RRT de todos os profissionais.</li>
+<li>[ ] Aprovação na prefeitura e alvará.</li>
+<li>[ ] Caderno de detalhes e “as built” ao final.</li>
+</ul>
+<h2 id="os-10-erros-de-projeto-que-mais-custam">Os 10 erros de projeto que mais custam</h2>
+<ol>
+<li>Não fazer projeto estrutural.</li>
+<li>Não modular a alvenaria.</li>
+<li>Não compatibilizar tubos, vigas e esquadrias.</li>
+<li>Não prever beiral e drenagem.</li>
+<li>Não detalhar impermeabilização.</li>
+<li>Não prever AC, solar e gás.</li>
+<li>Não prever tomadas e quadros com folga.</li>
+<li>Não definir níveis e caimentos.</li>
+<li>Mudar o projeto durante a obra.</li>
+<li>Não guardar “as built” e memoriais para a manutenção.</li>
+</ol>
+<h2 id="o-papel-do-dono-da-obra">O papel do dono da obra</h2>
+<p>O projeto não dispensa o dono. Você é o cliente, o fiscal e o guardião das decisões:</p>
+<ul>
+<li>leia o projeto antes de assinar;</li>
+<li>pergunte o que não entendeu;</li>
+<li>visite a obra em cada fase;</li>
+<li>não mude sem revisão do projetista;</li>
+<li>guarde notas fiscais, ART, memoriais e fotos;</li>
+<li>confira medidas e prumos;</li>
+<li>não deixe o pedreiro “resolver no olho” o que está no papel.</li>
+</ul>
+<blockquote>
+<p><strong>A obra é uma tradução do projeto. Se o projeto é vago, a obra vira interpretação — e interpretação custa caro.</strong></p>
+</blockquote>
+<hr>
+<p>Próximo capítulo: <strong><a href="03-orcamento-e-cronograma.html">03 — Orçamento e cronograma</a></strong></p>
+  </article>
+</div>
+<div class="wrap"><nav class="manual-nav" aria-label="Navegação entre capítulos"><a href="01-terreno-e-implantacao.html">← 01 — Terreno e implantação</a><a class="next" href="03-orcamento-e-cronograma.html">03 — Orçamento e cronograma →</a></nav></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand footer-brand" href="../index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M3 15 16 4l13 11" stroke="currentColor" stroke-width="1.8"/><path d="M7 14v14h18V14" stroke="currentColor" stroke-width="1.8"/><path d="M12 28v-8h8v8" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="brand-text">CASA BASE</span></a>
+      <p class="footer-note">Arquitetura essencial, construção consciente. Um anteprojeto para estudar, orçar e contratar — não substitui projeto executivo, estrutural e ART/RRT.</p>
+    </div>
+    <div class="footer-links">
+      <a href="../index.html#projeto">Projeto</a>
+      <a href="../index.html#roteiro">Roteiro</a>
+      <a href="../index.html#orcamento">Orçamento</a>
+      <a href="index.html">Manual</a>
+      <a href="../privacidade.html">Privacidade</a>
+    </div>
+    <div class="footer-meta">
+      <span>© 2026 Casa Base</span>
+      <span>Feito para quem vai construir.</span>
+    </div>
+  </div>
+</footer>
+<script src="../manual.js"></script>
+</body>
+</html>
